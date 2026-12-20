@@ -26,13 +26,9 @@
     <meta name="author" content="{{ . }}" />
     {{ end }}
 
-    {{ if (.Store.Get "params").enable_open_graph }}
-        {{ partial "opengraph.html" . }}
-    {{ end }}
-
-    {{ if (.Store.Get "params").enable_twitter_cards }}
-        {{ partial "twitter_cards.html" . }}
-    {{ end }}
+    {{/* Link previews: our own tags with a preview image, in place of Hugo's built-in
+         opengraph.html and twitter_cards.html (those had no image and used the whole page text). */}}
+    {{ partial "link_preview.html" . }}
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

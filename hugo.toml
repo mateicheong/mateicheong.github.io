@@ -37,3 +37,17 @@ disableKinds = ["taxonomy", "RSS"]
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+# Make static/images also readable as assets, so Hugo can build link preview images
+# from the logos (layouts/_partials/link_preview.html). Re-declaring a mount replaces
+# Hugo's default for that folder, so the normal assets and static mounts are listed too.
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static/images"
+    target = "assets/images"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
