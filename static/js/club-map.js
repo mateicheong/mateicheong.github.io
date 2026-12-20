@@ -56,12 +56,13 @@
       container: canvas,
       style: STYLE_URL,
       bounds: clubBounds,
-      attributionControl: { compact: true },
+      // No buttons on the map: zoom with the wheel, double-click or pinch.
+      // The required map credits are shown as a line under the map (see the club_map shortcode).
+      attributionControl: false,
       dragRotate: false,
       pitchWithRotate: false
     });
     map.touchZoomRotate.disableRotation();
-    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-left");
 
     function fitToClubs() {
       map.setMaxBounds(null);
@@ -118,15 +119,6 @@
         return { type: "Feature", id: i, properties: { i: i, colour: c.colour }, geometry: { type: "Point", coordinates: [c.lng, c.lat] } };
       })
     };
-
-    // On narrow screens, fold the credits behind the (i) button once the map has loaded,
-    // so they don't cover the zoom buttons. Tapping (i) shows them again.
-    map.once("idle", function () {
-      if (canvas.clientWidth < 640) {
-        var attrib = canvas.querySelector(".maplibregl-ctrl-attrib.maplibregl-compact");
-        if (attrib) attrib.classList.remove("maplibregl-compact-show");
-      }
-    });
 
     map.on("load", function () {
       map.getStyle().layers.forEach(function (layer) {

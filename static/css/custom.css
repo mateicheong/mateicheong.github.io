@@ -2419,10 +2419,28 @@ html[data-theme="dark"] .club-position-chart--cs-chateauguay .club-position-char
   position: relative;
   width: 100%;
   box-sizing: border-box;
-  margin: 24px 0 32px;
+  margin: 24px 0 0;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
   overflow: hidden;
+}
+
+/* Required map credits, shown under the map instead of an (i) button on it */
+.club-map__credit {
+  margin: 6px 2px 32px;
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: right;
+  color: rgba(237, 237, 237, 0.5);
+}
+
+.club-map__credit a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.club-map__credit a:hover {
+  text-decoration: underline;
 }
 
 .club-map__canvas {
