@@ -2571,3 +2571,38 @@ html[data-theme="dark"] .club-position-chart--cs-chateauguay .club-position-char
 .club-map a.club-map__card-link:hover {
   text-decoration: underline;
 }
+
+/* Club card on narrow maps (phones): a panel across the top of the map */
+.club-map__panel {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  z-index: 3;
+  padding: 12px 40px 12px 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #ededed;
+  background: #1c1816;
+  border: 1px solid var(--club-colour, #555);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+}
+
+.club-map__panel[hidden] {
+  display: none;
+}
+
+.club-map__panel-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  padding: 0 6px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #aaa;
+  cursor: pointer;
+}

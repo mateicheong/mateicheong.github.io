@@ -77,10 +77,34 @@
       new ResizeObserver(function () { map.resize(); fitToClubs(); }).observe(canvas);
     }
 
+    // Wide maps: the card floats next to the club. Narrow maps (phones): a floating card
+    // doesn't fit, so it shows as a panel across the top of the map instead.
+    var NARROW = 520;
     var popup = null;
+    var panel = el("div", "club-map__panel");
+    panel.hidden = true;
+    var panelClose = el("button", "club-map__panel-close", "\u00d7");
+    panelClose.type = "button";
+    panelClose.setAttribute("aria-label", "Close");
+    panelClose.addEventListener("click", function () { panel.hidden = true; });
+    wrap.appendChild(panel);
+
+    function closeCards() {
+      if (popup) { popup.remove(); popup = null; }
+      panel.hidden = true;
+    }
+
     function openCard(i) {
       var club = clubs[i];
-      if (popup) popup.remove();
+      closeCards();
+      if (canvas.clientWidth < NARROW) {
+        panel.textContent = "";
+        panel.style.setProperty("--club-colour", club.colour);
+        panel.appendChild(cardFor(club));
+        panel.appendChild(panelClose);
+        panel.hidden = false;
+        return;
+      }
       popup = new maplibregl.Popup({ offset: 22, maxWidth: "290px", className: "club-map__popup" })
         .setLngLat([club.lng, club.lat])
         .setDOMContent(cardFor(club))
