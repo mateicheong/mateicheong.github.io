@@ -2455,10 +2455,11 @@ html[data-theme="dark"] .club-position-chart--cs-chateauguay .club-position-char
   font-family: inherit;
 }
 
+/* The marker box is the logo only, centred on the club's point; the name hangs below it
+   without changing the marker's size, so the logo stays centred at every zoom level. */
 .club-map__marker {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  position: relative;
+  display: block;
   padding: 0;
   border: 0;
   background: none;
@@ -2467,6 +2468,7 @@ html[data-theme="dark"] .club-position-chart--cs-chateauguay .club-position-char
 }
 
 .club-map .club-map__marker img {
+  display: block;
   margin: 0;
   width: 22px;
   height: 22px;
@@ -2492,6 +2494,10 @@ html[data-theme="dark"] .club-position-chart--cs-chateauguay .club-position-char
 
 .club-map__marker span {
   display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
   margin-top: 2px;
   font-size: 11px;
   font-weight: 600;

@@ -167,7 +167,7 @@
       marker.appendChild(img);
       marker.appendChild(el("span", null, c.name));
       marker.addEventListener("click", function (ev) { ev.stopPropagation(); openCard(i); });
-      new maplibregl.Marker({ element: marker, anchor: "top", offset: [0, -11] }).setLngLat([c.lng, c.lat]).addTo(map);
+      new maplibregl.Marker({ element: marker, anchor: "center" }).setLngLat([c.lng, c.lat]).addTo(map);
     });
 
     // Bigger logos, then names, as you zoom in (keeps the Montréal area readable when zoomed out).
