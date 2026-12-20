@@ -26,12 +26,12 @@ disableKinds = ["taxonomy", "RSS"]
 # Navigation menu
 [[menu.main]]
     name = "Clubs"
-    url = "/club/"
+    url = "/clubs/"
     weight = 1
 
 [[menu.main]]
   name = "Seasons"
-  url = "/season/"
+  url = "/seasons/"
   weight = 2
 
 [caches]
