@@ -1,0 +1,184 @@
+# Clubs shown on the homepage map ({{< club_map >}}).
+# colour: the dark-mode .club-chip--* text colour from static/css/custom.css
+# lat/lng: approximate location of the club's city or stadium
+# The map's furthest zoom-out is the smallest view that shows every club here.
+clubs:
+  - name: Petite-Bourgogne
+    url: /clubs/petite-bourgogne/
+    logo: petite_bourgogne.png
+    colour: "#9F2042"
+    city: Montréal
+    stadium: Stade Oscar Peterson
+    capacity: "11,340"
+    lat: 45.4840
+    lng: -73.5760
+
+  - name: Draveurs
+    url: /clubs/draveurs_sherbrooke/
+    logo: draveurs.png
+    colour: "#2E6E5F"
+    city: Sherbrooke
+    stadium: Stade de l'Université Sherbrooke
+    capacity: "12,500"
+    lat: 45.3790
+    lng: -71.9290
+
+  - name: Navigateurs
+    url: /clubs/navigateurs_rimouski/
+    logo: navigateurs.png
+    colour: "#2D58A7"
+    city: Rimouski
+    stadium: Stade Ernest-Lepage
+    capacity: "5,870"
+    lat: 48.4490
+    lng: -68.5230
+
+  - name: Deux-Rives
+    url: /clubs/deux-rives/
+    logo: deux_rives.png
+    colour: "#6767BA"
+    city: Vaudreuil-Dorion
+    stadium: Jardins Dorion
+    capacity: "5,460"
+    lat: 45.4000
+    lng: -74.0330
+
+  - name: Hawkesbury United
+    url: /clubs/hawkesbury_united/
+    logo: hawkesbury_united.png
+    colour: "#FCE5CF"
+    city: Hawkesbury, Ontario
+    stadium: Robert Harley Stadium
+    capacity: "3,380"
+    lat: 45.6076
+    lng: -74.6052
+
+  - name: Club du Fjord
+    url: /clubs/club_du_fjord/
+    logo: fjord.png
+    colour: "#067EBB"
+    city: Saguenay
+    stadium: Stade Saguenay
+    capacity: "8,810"
+    lat: 48.4280
+    lng: -71.0686
+
+  - name: Rouyn-Noranda
+    url: /clubs/rouyn_noranda/
+    logo: rouyn_noranda.png
+    colour: "#F93529"
+    city: Rouyn-Noranda
+    stadium: Place Osisko
+    capacity: "5,340"
+    lat: 48.2366
+    lng: -79.0231
+
+  - name: Laval Nord
+    url: /clubs/laval_nord/
+    logo: laval.png
+    colour: "#D8F8D8"
+    city: Laval
+    stadium: Parc Cartier
+    capacity: "10,240"
+    lat: 45.5700
+    lng: -73.7200
+
+  - name: CF Saint-Jean
+    url: /clubs/cf_saint_jean/
+    logo: saint_jean.png
+    colour: "#F6B74E"
+    city: Saint-Jean-sur-Richelieu
+    stadium: Stade Dupond Fort
+    capacity: "7,890"
+    lat: 45.3071
+    lng: -73.2626
+
+  - name: Lévis
+    url: /clubs/lévis/
+    logo: levis.png
+    colour: "#76CCD2"
+    city: Lévis
+    stadium: Stade de la Chaudière
+    capacity: "8,430"
+    lat: 46.8033
+    lng: -71.1779
+
+  - name: Zénith
+    url: /clubs/zénith/
+    logo: zenith.png
+    colour: "#F7E4B1"
+    city: Lac-Mégantic
+    stadium: Stade Fernand-Grenier
+    capacity: "2,940"
+    lat: 45.5770
+    lng: -70.8830
+
+  - name: Athlétique de Montréal
+    url: /clubs/athlétique_de_montréal/
+    logo: athletique_de_montreal.png
+    colour: "#FFFFFF"
+    city: Montréal
+    stadium: Olympic Stadium
+    capacity: "72,000"
+    lat: 45.5579
+    lng: -73.5516
+
+  - name: Kichi Sibi
+    url: /clubs/kichi_sibi_gatineau/
+    logo: kichi_sibi.png
+    colour: "#8B97D6"
+    city: Gatineau
+    stadium: Stade de la Cité
+    capacity: "11,190"
+    lat: 45.4765
+    lng: -75.7013
+
+  - name: Locomotive
+    url: /clubs/locomotive/
+    logo: locomotive.png
+    colour: "#FF2C4D"
+    city: Saint-Jérôme
+    stadium: Stade Desjardins
+    capacity: "7,340"
+    lat: 45.7800
+    lng: -74.0036
+
+  - name: AS Drummond
+    url: /clubs/as_drummond/
+    logo: asdrummond.png
+    colour: "#FFC400"
+    city: Drummondville
+    stadium: Stade Marchand
+    capacity: "6,960"
+    lat: 45.8833
+    lng: -72.4833
+
+  - name: Bastions
+    url: /clubs/bastions_de_quebec/
+    logo: bastions.png
+    colour: "#EDE0C4"
+    city: Québec City
+    stadium: Stade Beauport
+    capacity: "17,620"
+    lat: 46.8600
+    lng: -71.1900
+
+  - name: CS Châteauguay
+    url: /clubs/cs_chateauguay/
+    logo: chateauguay.png
+    colour: "#C8B060"
+    city: Châteauguay
+    stadium: Stade du Lac Saint-Louis
+    capacity: "5,920"
+    lat: 45.3800
+    lng: -73.7500
+
+  - name: Métabéroutin
+    url: /clubs/metaberoutin/
+    logo: metaberoutin.png
+    colour: "#FC722A"
+    city: Trois-Rivières
+    stadium: Stade Martin-Bergeron
+    capacity: "8,960"
+    lat: 46.3430
+    lng: -72.5430

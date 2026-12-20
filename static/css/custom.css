@@ -2413,3 +2413,161 @@ html[data-theme="dark"] .club-position-chart--cs-chateauguay .club-position-char
 .top-scorers-table .top-scorers-table__club {
   text-align: center;
 }
+
+/* ---------- Homepage club map ({{< club_map >}}, static/js/club-map.js) ---------- */
+.club-map {
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 24px 0 32px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.club-map__canvas {
+  width: 100%;
+  aspect-ratio: 16 / 9.5;
+  min-height: 300px;
+  background: #1a1512;
+}
+
+/* MapLibre sets its own font; use the site's (Satoshi). */
+.club-map .maplibregl-map {
+  font-family: inherit;
+}
+
+.club-map__marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.club-map .club-map__marker img {
+  margin: 0;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.8));
+  transition: transform 0.15s;
+}
+
+.club-map--mid .club-map__marker img {
+  width: 30px;
+  height: 30px;
+}
+
+.club-map--near .club-map__marker img {
+  width: 34px;
+  height: 34px;
+}
+
+.club-map__marker:hover img,
+.club-map__marker:focus-visible img {
+  transform: scale(1.2);
+}
+
+.club-map__marker span {
+  display: none;
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #ededed;
+  text-shadow: 0 0 3px #000, 0 0 3px #000;
+  white-space: nowrap;
+}
+
+.club-map--near .club-map__marker span {
+  display: block;
+}
+
+/* Club card */
+.club-map .club-map__popup .maplibregl-popup-content {
+  min-width: 220px;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #ededed;
+  background: #1c1816;
+  border: 1px solid var(--club-colour, #555);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+}
+
+.club-map .club-map__popup .maplibregl-popup-tip {
+  border-top-color: var(--club-colour, #555);
+  border-bottom-color: var(--club-colour, #555);
+}
+
+.club-map .club-map__popup .maplibregl-popup-close-button {
+  color: #aaa;
+  font-size: 18px;
+}
+
+.club-map__card-head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.club-map .club-map__card-head img {
+  flex: 0 0 auto;
+  margin: 0;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.club-map__card-name {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--club-colour);
+}
+
+.club-map__card-city {
+  display: block;
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.club-map__card-stadium {
+  padding-top: 8px;
+  border-top: 1px solid #333;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.club-map__card-label {
+  display: block;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.club-map__card-value {
+  display: block;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.club-map a.club-map__card-link {
+  display: inline-block;
+  margin-top: 9px;
+  font-size: 13px;
+  color: var(--club-colour);
+  text-decoration: none;
+}
+
+.club-map a.club-map__card-link:hover {
+  text-decoration: underline;
+}

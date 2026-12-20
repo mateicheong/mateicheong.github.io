@@ -1,0 +1,12 @@
+{{/*
+  Map of La Ligue clubs (homepage). Usage: {{< club_map >}}
+  Club data: data/club_map.yaml. Script: static/js/club-map.js. Styles: .club-map in static/css/custom.css.
+  Map library: MapLibre GL (unpkg). Map tiles: OpenFreeMap "dark" style (free, no key; keep the attribution).
+*/}}
+{{- $clubs := site.Data.club_map.clubs -}}
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
+<script defer src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script defer src="{{ printf "%s?v=20261220b" (relURL "js/club-map.js") }}"></script>
+<div class="club-map" role="region" aria-label="Map of La Ligue clubs">
+<div class="club-map__canvas" data-clubs="{{ $clubs | jsonify }}"></div>
+</div>

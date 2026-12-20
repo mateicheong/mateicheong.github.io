@@ -104,6 +104,8 @@ This website acts as a wiki for <a href="/competitions/la-ligue/">La Ligue</a>, 
  
 </div>
 
+{{< club_map >}}
+
 ## Competitions
 
 <a href="/seasons/2025/" class="home-season-card">
