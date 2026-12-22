@@ -1,15 +1,16 @@
 {{/*
   Collection: the data for one club season card. Context: dict "club" (club ID) "year" (string).
   Returns a card dict for collection/card.html. Data: data/seasons.yaml.
-  Rarity comes from the league finish: 1st Legendary, 2nd-5th Epic, 6th-12th Rare, 13th-18th Common.
+  Rarity: league champions and Coupe du Québec winners are Legendary; La Supercoupe
+  winners are at least Epic. Otherwise by league finish: 2nd-5th Epic, 6th-12th Rare, 13th-18th Common.
 */}}
 {{- $club := partial "collection/club.html" .club -}}
 {{- $s := index (index site.Data.seasons .club) .year -}}
 {{- if not $s }}{{ errorf "collection: no %s season for %q in data/seasons.yaml" .year .club }}{{ end -}}
 
 {{- $rarity := "common" -}}
-{{- if eq $s.league 1 }}{{ $rarity = "legendary" -}}
-{{- else if le $s.league 5 }}{{ $rarity = "epic" -}}
+{{- if or (eq $s.league 1) (eq $s.cup "Won") }}{{ $rarity = "legendary" -}}
+{{- else if or (le $s.league 5) (eq $s.supercoupe "Won") }}{{ $rarity = "epic" -}}
 {{- else if le $s.league 12 }}{{ $rarity = "rare" }}{{ end -}}
 
 {{- $stats := slice (dict "label" "La Ligue" "value" (partial "collection/ordinal.html" $s.league)) -}}
