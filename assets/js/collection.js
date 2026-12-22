@@ -3,7 +3,7 @@
 
   - Shows owned cards, empty slots and progress counts.
   - Packs: one new pack every 10 minutes, up to 10 stored (the timer pauses while full),
-    5 cards a pack, at least one of them Rare or better. New visitors start with 10 packs.
+    5 cards a pack. New visitors start with 10 packs.
   - Points: every pack opened gives points, and duplicates turn into points automatically.
     Points buy any missing card (click an empty slot).
 
@@ -20,12 +20,11 @@
   var START_PACKS = 10;               // packs a new visitor starts with
   var PACK_INTERVAL = 10 * 60 * 1000; // one new pack every 10 minutes
   var CARDS_PER_PACK = 5;
-  // % per card in a pack. Rare, Epic and Legendary are deliberately scarcer than their share of all
-  // cards, so pulling one feels special. If the first four cards of a pack are all Common, the last one is
-  // drawn from Rare, Epic and Legendary only (same proportions), so Legendary is about one every 15 packs.
-  var ODDS = { common: 81, rare: 12.5, epic: 5.5, legendary: 1 };
+  // % per card (5 cards a pack). Chosen so that about 10% of packs have an Epic and 2% a Legendary;
+  // about half have a Rare. No guaranteed Rare: tried on 2026-12-21 and removed, too many Epics.
+  var ODDS = { common: 85, rare: 12.5, epic: 2.1, legendary: 0.4 };
   var DUPLICATE_POINTS = { common: 5, rare: 15, epic: 40, legendary: 100 };
-  var BUY_COST = { common: 20, rare: 50, epic: 120, legendary: 300 };
+  var BUY_COST = { common: 40, rare: 100, epic: 250, legendary: 600 };
   var PACK_POINTS = 20;               // points for every pack opened
   var RARITY_ORDER = ["common", "rare", "epic", "legendary"];
   /* ------------------------------------------ */
@@ -206,9 +205,8 @@
     return poolLoading;
   }
 
-  // rareOrBetter: leave Common out of the roll.
-  function rollRarity(rareOrBetter) {
-    var available = RARITY_ORDER.filter(function (r) { return pool.byRarity[r].length && !(rareOrBetter && r === "common"); });
+  function rollRarity() {
+    var available = RARITY_ORDER.filter(function (r) { return pool.byRarity[r].length; });
     var total = available.reduce(function (sum, r) { return sum + ODDS[r]; }, 0);
     var roll = Math.random() * total;
     for (var i = 0; i < available.length; i++) {
@@ -221,9 +219,7 @@
   function drawPack() {
     var picked = {}, cards = [];
     for (var n = 0; n < CARDS_PER_PACK; n++) {
-      // Every pack has at least one Rare or better: the last card makes up for it if needed.
-      var needsRare = n === CARDS_PER_PACK - 1 && cards.every(function (c) { return c.r === "common"; });
-      var list = pool.byRarity[rollRarity(needsRare)];
+      var list = pool.byRarity[rollRarity()];
       var card, tries = 0;
       do { card = list[Math.floor(Math.random() * list.length)]; } while (picked[card.i] && ++tries < 20);
       picked[card.i] = true;
