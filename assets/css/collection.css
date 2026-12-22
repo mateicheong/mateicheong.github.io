@@ -508,8 +508,9 @@
     flex-wrap: wrap;
   }
 
-  .cc-wiki-link {
-    order: 3;
+  /* The title takes the rest of the first line, so the wiki link goes under it. */
+  .cc-club-head > div {
+    flex-basis: calc(100% - 100px);
   }
 }
 
@@ -736,6 +737,43 @@
   opacity: 0.5;
 }
 
+/* The label is dimmed by colour here, so the info button next to it can be brighter. */
+.cc-toolbar__label--info {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  color: rgba(237, 237, 237, 0.5);
+  opacity: 1;
+}
+
+.cc-info-btn {
+  position: relative;
+  display: inline-flex;
+  padding: 0;
+  margin: 0;
+  color: rgba(237, 237, 237, 0.75);
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+}
+
+/* Bigger area to tap than the icon itself. */
+.cc-info-btn::after {
+  position: absolute;
+  inset: -12px;
+  content: "";
+}
+
+.cc-info-btn:hover {
+  color: #fff;
+}
+
+.cc-info-btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
 .cc-toolbar__value {
   font-size: 16px;
   font-weight: 700;
@@ -805,6 +843,16 @@
   font-size: 14px;
   text-align: center;
   opacity: 0.75;
+}
+
+/* Pack reveal: the message keeps its place but only shows after the last card has turned. */
+.cc-dialog__points[role="status"] {
+  transition: opacity 0.3s ease 0.3s;
+}
+
+.cc-dialog__points.is-waiting {
+  visibility: hidden;
+  opacity: 0;
 }
 
 .cc-dialog__actions {
@@ -884,7 +932,55 @@
   opacity: 1;
 }
 
+/* How points work */
+.cc-info {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.cc-info p {
+  margin: 0 0 12px;
+}
+
+.cc-info__table {
+  display: table;
+  width: 100%;
+  margin: 16px 0 0;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+}
+
+.cc-info__table th,
+.cc-info__table td {
+  padding: 8px 4px;
+  font-weight: 400;
+  text-align: right;
+  background: none;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cc-info__table thead th {
+  font-size: 12px;
+  border-top: 0;
+  opacity: 0.6;
+}
+
+.cc-info__table th:first-child {
+  text-align: left;
+}
+
+.cc-info__table tbody th {
+  font-weight: 700;
+}
+
+.cc-info__table .cc-code-dot {
+  margin-right: 8px;
+}
+
 /* Buying */
+.cc-dialog:has(.cc-info),
 .cc-dialog:has(.cc-buy),
 .cc-dialog:has(.cc-buy__card) {
   width: min(380px, 94vw);

@@ -155,10 +155,13 @@
     return m + ":" + (s < 10 ? "0" : "") + s;
   }
 
+  // Points from the pack being revealed: kept out of the pack bar until its last card has turned.
+  var heldPoints = 0;
+
   function renderToolbar() {
     if (!toolbar) return;
     toolbar.querySelector("[data-cc-packs]").textContent = state.packs;
-    toolbar.querySelector("[data-cc-points]").textContent = state.points.toLocaleString("en-CA");
+    toolbar.querySelector("[data-cc-points]").textContent = (state.points - heldPoints).toLocaleString("en-CA");
     toolbar.querySelector("[data-cc-next]").textContent =
       state.nextAt ? formatWait(state.nextAt - Date.now()) : "Full";
     toolbar.querySelector("[data-cc-open]").disabled = state.packs < 1;
@@ -245,6 +248,7 @@
   function closeDialog() { stopReveal(); if (dialog.open) dialog.close(); }
 
   if (dialog) {
+    dialog.addEventListener("close", function () { stopReveal(); showPoints(); }); // also with Esc
     dialog.addEventListener("click", function (e) {
       if (e.target === dialog || e.target.closest("[data-cc-close]")) closeDialog();
       if (e.target.closest(".cc-reveal")) flipAll(); // a click skips the animation
@@ -272,6 +276,16 @@
   function settle(el) {
     el.classList.remove("is-dealt-in");
     el.classList.add("is-flipped", "is-settled");
+    if (!dialogBody.querySelector(".cc-flip:not(.is-settled)")) showPoints();
+  }
+
+  // The points message (and the total in the pack bar) waits for the last card, so it doesn't
+  // give away the duplicates.
+  function showPoints() {
+    heldPoints = 0;
+    renderToolbar();
+    var message = dialogBody.querySelector(".cc-dialog__points.is-waiting");
+    if (message) message.classList.remove("is-waiting");
   }
 
   function flipAll() {
@@ -287,6 +301,8 @@
         if (e.propertyName === "transform" && el.classList.contains("is-flipped")) settle(el);
       });
     });
+    // In case the browser skips a turn (e.g. the tab was in the background).
+    revealTimers.push(setTimeout(flipAll, FLIP_START + flips.length * FLIP_GAP + 800));
   }
 
   /* ---------- Opening a pack ---------- */
@@ -307,7 +323,8 @@
       });
       state.packs--;
       tick(state, Date.now());
-      state.points += PACK_POINTS + dupPoints;
+      heldPoints = PACK_POINTS + dupPoints;
+      state.points += heldPoints;
       save();
       render();
 
@@ -327,7 +344,7 @@
       openDialog(
         '<h2 class="cc-visually-hidden" id="cc-dialog-title">Pack opened</h2>' +
         '<div class="cc-reveal">' + items + "</div>" +
-        '<p class="cc-dialog__points">+' + PACK_POINTS + " points for the pack" +
+        '<p class="cc-dialog__points is-waiting" role="status">+' + PACK_POINTS + " points for the pack" +
           (dupPoints ? ", +" + dupPoints + " for duplicates" : "") + "</p>" +
         '<div class="cc-dialog__actions">' +
           (state.packs > 0 ? '<button type="button" class="cc-btn cc-btn--primary" data-cc-again>Open another (' + state.packs + ")</button>" : "") +
@@ -340,6 +357,25 @@
         '<p>Check your connection and try again. Your pack hasn’t been used.</p>' +
         '<div class="cc-dialog__actions"><button type="button" class="cc-btn" data-cc-close>Close</button></div>');
     });
+  }
+
+  /* ---------- How points work (the info button in the pack bar) ---------- */
+
+  function showPointsInfo() {
+    var rows = RARITY_ORDER.map(function (r) {
+      return '<tr><th scope="row"><img class="cc-code-dot" src="' + esc(dotSrc(r)) + '" alt="" width="7" height="8">' + title(r) + "</th>" +
+        "<td>+" + DUPLICATE_POINTS[r] + "</td><td>" + BUY_COST[r] + "</td></tr>";
+    }).join("");
+    openDialog(
+      '<h2 class="cc-dialog__title" id="cc-dialog-title">How points work</h2>' +
+      '<div class="cc-info">' +
+        "<p>Use points to buy cards you’re missing: select any empty slot in the collection.</p>" +
+        "<p>You get <strong>" + PACK_POINTS + " points</strong> for every pack you open, plus more for each duplicate.</p>" +
+        '<table class="cc-info__table"><thead><tr><th scope="col">Rarity</th><th scope="col">Duplicate gives</th><th scope="col">Card costs</th></tr></thead>' +
+        "<tbody>" + rows + "</tbody></table>" +
+      "</div>" +
+      '<div class="cc-dialog__actions"><button type="button" class="cc-btn" data-cc-close>Close</button></div>'
+    );
   }
 
   /* ---------- Buying a missing card ---------- */
@@ -414,6 +450,7 @@
   if (toolbar) {
     toolbar.addEventListener("click", function (e) {
       if (e.target.closest("[data-cc-open]")) openPack();
+      if (e.target.closest("[data-cc-info]")) showPointsInfo();
       var dev = e.target.closest("[data-cc-dev]");
       if (dev && window.CC_DEV) {
         var what = dev.dataset.ccDev;

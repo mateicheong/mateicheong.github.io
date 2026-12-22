@@ -15,7 +15,11 @@
       <span class="cc-toolbar__value" data-cc-next>Full</span>
     </div>
     <div class="cc-toolbar__stat">
-      <span class="cc-toolbar__label">Points</span>
+      <span class="cc-toolbar__label cc-toolbar__label--info">Points
+        <button type="button" class="cc-info-btn" data-cc-info aria-label="How points work" title="How points work">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="4.8" r="1" fill="currentColor"/><path d="M8 7.4v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </span>
       <span class="cc-toolbar__value" data-cc-points>0</span>
     </div>
     {{- if hugo.IsServer }}
