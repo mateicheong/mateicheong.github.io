@@ -981,8 +981,7 @@
 
 /* Buying */
 .cc-dialog:has(.cc-info),
-.cc-dialog:has(.cc-buy),
-.cc-dialog:has(.cc-buy__card) {
+.cc-dialog:has(.cc-buy) {
   width: min(380px, 94vw);
 }
 
@@ -1023,9 +1022,145 @@
   opacity: 0.65;
 }
 
-.cc-buy__card {
-  width: 200px;
-  margin: 0 auto;
+/* ---------- Toasts: BoardUI's Toast in its dark theme (see collection.js) ---------- */
+.cc-toasts {
+  position: fixed;
+  right: 12px;
+  bottom: calc(var(--cc-toolbar-height, 64px) + 12px);
+  z-index: 130;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(400px, calc(100vw - 24px));
+}
+
+@media (min-width: 640px) {
+  .cc-toasts {
+    right: 24px;
+    bottom: calc(var(--cc-toolbar-height, 64px) + 24px);
+  }
+}
+
+.cc-toast {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  width: 100%;
+  padding: 16px 44px 16px 16px;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 20px;
+  color: #fafafa;
+  background: #262626;
+  border: 1px solid #404040;
+  border-radius: 16px;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 4px 4px 0 rgba(0, 0, 0, 0.1);
+  animation: cc-toast-in 0.25s ease-out;
+}
+
+.cc-toast.is-leaving {
+  position: absolute;
+  pointer-events: none;
+  animation: cc-toast-out 0.18s ease-out forwards;
+}
+
+@keyframes cc-toast-in {
+  from {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateY(12px) scale(0.97);
+  }
+}
+
+@keyframes cc-toast-out {
+  to {
+    opacity: 0;
+    filter: blur(3px);
+    transform: translateY(8px) scale(0.96);
+  }
+}
+
+.cc-toast__icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: #bbf451;
+  background: rgba(60, 99, 0, 0.5);
+  border-radius: 50%;
+}
+
+.cc-toast__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.cc-toast__content p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.cc-toast__title {
+  font-weight: 500;
+}
+
+/* Lighter than BoardUI's #737373, which is hard to read on this background. */
+.cc-toast__text {
+  color: #a1a1a1;
+  font-variant-numeric: tabular-nums;
+}
+
+.cc-toast__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  margin: 0;
+  color: #a1a1a1;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  transition: color 0.15s ease;
+}
+
+/* Bigger area to tap than the icon itself. */
+.cc-toast__close::after {
+  position: absolute;
+  inset: -12px;
+  content: "";
+}
+
+.cc-toast__close:hover {
+  color: #fafafa;
+}
+
+.cc-toast__close:focus-visible {
+  outline: 2px solid #fafafa;
+  outline-offset: 2px;
+}
+
+.cc-toast__bar {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: #155dfc;
+  transform-origin: left;
 }
 
 /* ---------- Motion (on for everyone, including with reduced motion turned on: decided 21 December 2026) ---------- */
