@@ -1,0 +1,34 @@
+{{/*
+  Collection: the data for one club season card. Context: dict "club" (club ID) "year" (string).
+  Returns a card dict for collection/card.html. Data: data/seasons.yaml.
+  Rarity comes from the league finish: 1st Legendary, 2nd-5th Epic, 6th-12th Rare, 13th-18th Common.
+*/}}
+{{- $club := partial "collection/club.html" .club -}}
+{{- $s := index (index site.Data.seasons .club) .year -}}
+{{- if not $s }}{{ errorf "collection: no %s season for %q in data/seasons.yaml" .year .club }}{{ end -}}
+
+{{- $rarity := "common" -}}
+{{- if eq $s.league 1 }}{{ $rarity = "legendary" -}}
+{{- else if le $s.league 5 }}{{ $rarity = "epic" -}}
+{{- else if le $s.league 12 }}{{ $rarity = "rare" }}{{ end -}}
+
+{{- $stats := slice (dict "label" "La Ligue" "value" (partial "collection/ordinal.html" $s.league)) -}}
+{{- with $s.cup }}{{ $stats = $stats | append (dict "label" "Coupe du Québec" "value" .) }}{{ end -}}
+{{- with $s.canadian_championship }}{{ $stats = $stats | append (dict "label" "Canadian Championship" "value" .) }}{{ end -}}
+{{- with $s.supercoupe }}{{ $stats = $stats | append (dict "label" "La Supercoupe" "value" .) }}{{ end -}}
+{{- with $s.concacaf }}{{ $stats = $stats | append (dict "label" "CONCACAF Champions Cup" "value" .) }}{{ end -}}
+
+{{- return dict
+  "id" (printf "%s-%s" .club .year)
+  "type" "season"
+  "typeLabel" "Team season"
+  "code" (printf "%s%s-0" $club.code .year)
+  "slotName" (printf "%s %s season" .year $club.name)
+  "slotType" "Team season"
+  "rarity" $rarity
+  "season" .year
+  "name" (printf "%s %s season" .year $club.name)
+  "image" $club.logo
+  "club" $club
+  "stats" $stats
+-}}

@@ -1,0 +1,34 @@
+{{/*
+  Collection: the pack bar, fixed to the bottom of every Collection page (packs in stock, time to the
+  next pack, points, Open a pack), and the dialog used to reveal packs and buy cards.
+  Behaviour: assets/js/collection.js.
+*/}}
+{{- $pool := partialCached "collection/pool.html" "pool" -}}
+<div class="cc-toolbar" id="cc-toolbar" data-cards="{{ $pool.RelPermalink }}" data-back="{{ "images/collection/card-back.svg" | relURL }}">
+  <div class="cc-toolbar__inner">
+    <div class="cc-toolbar__stat">
+      <span class="cc-toolbar__label">Packs</span>
+      <span class="cc-toolbar__value"><span data-cc-packs>10</span> / 10</span>
+    </div>
+    <div class="cc-toolbar__stat">
+      <span class="cc-toolbar__label">Next pack</span>
+      <span class="cc-toolbar__value" data-cc-next>Full</span>
+    </div>
+    <div class="cc-toolbar__stat">
+      <span class="cc-toolbar__label">Points</span>
+      <span class="cc-toolbar__value" data-cc-points>0</span>
+    </div>
+    {{- if hugo.IsServer }}
+    <div class="cc-toolbar__dev" title="Only on the local server">
+      <button type="button" class="cc-btn cc-btn--small" data-cc-dev="packs">+10 packs</button>
+      <button type="button" class="cc-btn cc-btn--small" data-cc-dev="points">+500 pts</button>
+      <button type="button" class="cc-btn cc-btn--small" data-cc-dev="reset">Reset</button>
+    </div>
+    {{- end }}
+    <button type="button" class="cc-btn cc-btn--primary cc-toolbar__open" data-cc-open>Open a pack</button>
+  </div>
+</div>
+
+<dialog class="cc-dialog" id="cc-dialog" aria-labelledby="cc-dialog-title">
+  <div class="cc-dialog__body" data-cc-dialog-body></div>
+</dialog>

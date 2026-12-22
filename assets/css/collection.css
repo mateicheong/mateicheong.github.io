@@ -1,0 +1,1094 @@
+/*
+  Collection (card-collecting) section. Loaded only on /collection/ pages.
+  Card sizes and colours are taken from the Figma file (section "For Claude"):
+  a card is 320 x 500, with a 6px rarity-coloured frame around it.
+*/
+
+/* ---------- Rarity colours (from Figma) ---------- */
+.cc-card--common {
+  --rarity: #aab7c3;
+  --rarity-tint: rgba(170, 183, 195, 0.2);
+  --art-to: #f4f4f4;
+}
+
+.cc-card--rare {
+  --rarity: #5875e9;
+  --rarity-tint: rgba(88, 117, 233, 0.2);
+  --art-to: #cfe0ff;
+}
+
+.cc-card--epic {
+  --rarity: #d24cff;
+  --rarity-tint: rgba(210, 76, 255, 0.2);
+  --art-to: #f1c5ff;
+}
+
+.cc-card--legendary {
+  --rarity: #ffcb77;
+  --rarity-tint: rgba(255, 203, 119, 0.2);
+  --art-to: #fddeae;
+}
+
+/* ---------- Card ---------- */
+.cc-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  height: 500px;
+  padding: 6px;
+  overflow: hidden;
+  font-family: "Satoshi", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-style: normal;
+  line-height: normal;
+  background: var(--rarity);
+  border-radius: 8px;
+}
+
+.cc-card *,
+.cc-card *::before,
+.cc-card *::after {
+  box-sizing: border-box;
+}
+
+.cc-card__card {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+/* Top half: tinted by rarity */
+.cc-card__art {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  height: 213px;
+  padding: 16px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #fff, var(--art-to));
+}
+
+.cc-card__logo-area {
+  display: flex;
+  flex: 1 0 0;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.cc-card .cc-card__club-logo {
+  display: block;
+  width: 122px;
+  height: 122px;
+  margin: 0;
+  object-fit: cover;
+}
+
+.cc-card__header {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  width: 276px;
+}
+
+.cc-card__season-chip,
+.cc-card__type-chip,
+.cc-card__rarity-mark,
+.cc-card__club-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* Figma: padding 4/11/6 with the 1px border drawn inside; in CSS the border adds to it. */
+  padding: 3px 10px 5px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: normal;
+  white-space: nowrap;
+  border: 1px solid;
+  border-radius: 51px;
+}
+
+/* Season and type chips: text centred (Figma's 4/6 padding sits it high), same 26px height. */
+.cc-card__season-chip,
+.cc-card__type-chip {
+  padding: 4px 10px;
+}
+
+.cc-card__season-chip {
+  color: #131109;
+  background: rgba(19, 17, 9, 0.05);
+  border-color: #131109;
+}
+
+/* Bottom half: dark */
+.cc-card__info {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+  padding: 16px;
+  overflow: hidden;
+  background: #131109;
+}
+
+.cc-card__content {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 0;
+  color: #ededed;
+  overflow-wrap: break-word;
+}
+
+.cc-card .cc-card__name {
+  margin: 0;
+  padding: 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: normal;
+  color: #ededed;
+  border: 0;
+}
+
+.cc-card__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cc-card__stat {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+}
+
+.cc-card__stat dt,
+.cc-card__stat dd {
+  margin: 0;
+  padding: 0;
+  font-weight: 500;
+}
+
+/* A long competition name is cut with "…" rather than wrapping onto a second line. */
+.cc-card__stat dt {
+  flex: 1 0 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cc-card__stat dd {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.cc-card__footer {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.cc-card__type-chip {
+  color: #ededed;
+  text-transform: uppercase;
+  border-color: #2c2c2c;
+}
+
+.cc-card__rarity-mark {
+  gap: 4px;
+  color: #ededed;
+  background: var(--rarity-tint);
+  border-color: var(--rarity);
+}
+
+.cc-card .cc-card__rarity-dot {
+  display: block;
+  width: 7px;
+  height: 8px;
+  margin: 0;
+}
+
+/* ---------- Club chip (player cards) ---------- */
+.cc-card__header--split {
+  position: static;
+  justify-content: space-between;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.cc-card__club-chip {
+  gap: 5px;
+  min-width: 0;
+  color: var(--club-colour);
+  background: color-mix(in srgb, var(--club-colour) 15%, transparent);
+  border-color: var(--club-colour);
+}
+
+.cc-card .cc-card__club-logo-small {
+  display: block;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  object-fit: cover;
+}
+
+.cc-card__club-chip span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- Player badges ---------- */
+.cc-card__player-area {
+  display: flex;
+  flex: 1 0 0;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.cc-card__player-badges {
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+}
+
+.cc-card__position-badge,
+.cc-card__player-nationality {
+  flex-shrink: 0;
+  width: 87px;
+  height: 87px;
+  overflow: hidden;
+  border: 3px solid #aab7c3;
+  border-radius: 50%;
+}
+
+.cc-card__position-badge {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: -20px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #131109;
+  background: #fff;
+}
+
+.cc-card__player-nationality {
+  z-index: 1;
+}
+
+.cc-card .cc-card__player-nationality img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+}
+
+/* ---------- Player identity ---------- */
+.cc-card__identity {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cc-card__kit-number {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.cc-card__kit-number.is-empty {
+  visibility: hidden;
+}
+
+.cc-card--player .cc-card__stats {
+  height: 117px;
+}
+
+/* Player stats rows sit at the same height on every card: the name block takes a fixed space,
+   so a name on two lines or a missing kit number doesn't move them. */
+.cc-card--player .cc-card__identity {
+  flex: none;
+  height: 92px; /* a name on two lines plus the number/age line */
+}
+
+/* ---------- Kit and club logo cards: art centred, no header ---------- */
+.cc-card--kit .cc-card__art,
+.cc-card--logo .cc-card__art {
+  justify-content: center;
+  padding: 36px 70px;
+}
+
+.cc-card .cc-card__kit-image {
+  display: block;
+  width: 140px;
+  height: 173px;
+  margin: 0;
+  object-fit: contain;
+}
+
+/* ---------- Collection pages ---------- */
+.cc-page {
+  margin-bottom: 48px;
+}
+
+.cc-back {
+  margin: 0 0 24px;
+  font-size: 14px;
+}
+
+.cc-back a {
+  color: var(--color-text, #ededed);
+  opacity: 0.7;
+  text-decoration: none;
+}
+
+.cc-back a:hover {
+  opacity: 1;
+}
+
+.cc-title {
+  margin: 0;
+}
+
+.cc-intro {
+  margin: 8px 0 20px;
+}
+
+.cc-progress {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
+
+.cc-h2 {
+  margin: 32px 0 12px;
+}
+
+.cc-note {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  opacity: 0.85;
+}
+
+/* Progress bar */
+.cc-bar {
+  display: block;
+  flex-shrink: 0;
+  height: 4px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+}
+
+.cc-bar__fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--club-colour, #ededed);
+  border-radius: 2px;
+}
+
+/* Club head (club page and binder) */
+.cc-club-head {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.cc-club-head img {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  margin: 0;
+  object-fit: contain;
+}
+
+/* Collection home: club tiles */
+.cc-club-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 12px;
+}
+
+.cc-club-tile,
+.cc-binder-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.cc-club-tile:hover,
+.cc-club-tile:focus-visible,
+.cc-binder-tile:hover,
+.cc-binder-tile:focus-visible {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--club-colour, rgba(255, 255, 255, 0.3));
+}
+
+.cc-club-tile img {
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  object-fit: contain;
+}
+
+.cc-club-tile__name {
+  font-weight: 700;
+  color: var(--club-colour);
+}
+
+/* Tiles are all the same height; the count and its progress bar sit together at the bottom. */
+.cc-tile-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+/* Page progress (count and bar under the page title) */
+.cc-club-head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Link from a Collection club or season page to the same page on the wiki. */
+.cc-wiki-link {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.cc-wiki-link:hover,
+.cc-wiki-link:focus-visible {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+@media (max-width: 560px) {
+  .cc-club-head {
+    flex-wrap: wrap;
+  }
+
+  .cc-wiki-link {
+    order: 3;
+  }
+}
+
+/* Page progress bar: the full width of the grid under it. */
+.cc-bar--page {
+  height: 6px;
+  margin: 10px 0 32px;
+  border-radius: 3px;
+}
+
+/* Club page: season tiles */
+.cc-binders {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 12px;
+}
+
+.cc-binder-tile__year {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.cc-binder-tile__meta {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+/* Card grid (club page and season page): up to 4 cards to a row */
+.cc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 700px) {
+  .cc-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .cc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* One slot: an empty placeholder until the card is owned */
+.cc-slot {
+  min-width: 0;
+}
+
+.cc-slot__frame {
+  position: relative;
+  aspect-ratio: 320 / 500;
+}
+
+.cc-slot__empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  text-align: center;
+  background: #15130f;
+  border: 1px dashed rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+}
+
+.cc-slot__name {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  opacity: 0.6;
+  overflow-wrap: anywhere;
+}
+
+.cc-slot__type {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.45;
+}
+
+.cc-slot__card {
+  display: none;
+}
+
+.cc-slot.is-owned .cc-slot__empty {
+  display: none;
+}
+
+.cc-slot.is-owned .cc-slot__card {
+  display: block;
+}
+
+/* Cards are 320 x 500; collection.js sets --cc-scale to fit the slot. */
+.cc-slot__card .cc-card {
+  zoom: var(--cc-scale, 0.6);
+}
+
+/* Rarity dot before a card code (under slots and in the pack reveal). */
+.cc-code-dot {
+  display: inline-block;
+  width: 7px;
+  height: 8px;
+  margin: 0 5px 0 0;
+  vertical-align: -0.5px;
+}
+
+.cc-slot__label {
+  margin: 6px 0 0;
+  font-size: 11px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0.55;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Empty slots can be bought ---------- */
+.cc-slot:not(.is-owned) .cc-slot__empty {
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.cc-slot:not(.is-owned) .cc-slot__empty:hover,
+.cc-slot:not(.is-owned) .cc-slot__empty:focus-visible {
+  background: #1b1915;
+  border-color: rgba(255, 255, 255, 0.35);
+  outline: none;
+}
+
+/* ---------- Buttons ---------- */
+.cc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ededed;
+  white-space: nowrap;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  transition: background-color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+
+.cc-btn:hover,
+.cc-btn:focus-visible {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.cc-btn--primary {
+  color: #131109;
+  background: #ededed;
+  border-color: #ededed;
+}
+
+.cc-btn--primary:hover,
+.cc-btn--primary:focus-visible {
+  background: #fff;
+  border-color: #fff;
+}
+
+.cc-btn:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+
+.cc-btn--small {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+/* ---------- Pack bar (fixed to the bottom of Collection pages) ---------- */
+.cc-page {
+  padding-bottom: 96px;
+}
+
+.cc-toolbar {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(21, 19, 15, 0.92);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+.cc-toolbar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  align-items: center;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.cc-toolbar__stat {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.cc-toolbar__label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+
+.cc-toolbar__value {
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.cc-toolbar__dev {
+  display: flex;
+  gap: 6px;
+  padding-left: 12px;
+  border-left: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.cc-toolbar__open {
+  margin-left: auto;
+}
+
+@media (max-width: 560px) {
+  .cc-toolbar__inner {
+    gap: 8px 16px;
+  }
+
+  .cc-toolbar__dev {
+    order: 5;
+    width: 100%;
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+/* ---------- Dialog (pack reveal, buying) ---------- */
+.cc-dialog {
+  width: min(1280px, 96vw);
+  max-height: 92vh;
+  padding: 0;
+  color: #ededed;
+  background: #15130f;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+}
+
+.cc-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.cc-dialog__body {
+  padding: 24px;
+}
+
+.cc-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.cc-dialog__title {
+  margin: 0 0 20px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.cc-dialog__points {
+  margin: 20px 0 0;
+  font-size: 14px;
+  text-align: center;
+  opacity: 0.75;
+}
+
+.cc-dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* A card scaled to the width of its box (collection.js sets --cc-scale). */
+.cc-fit {
+  aspect-ratio: 320 / 500;
+}
+
+.cc-fit .cc-card {
+  zoom: var(--cc-scale, 0.5);
+}
+
+/* Pack reveal */
+.cc-reveal {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 700px) {
+  .cc-reveal {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .cc-reveal {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cc-dialog__body {
+    padding: 16px;
+  }
+}
+
+.cc-reveal__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.cc-reveal__code {
+  font-size: 11px;
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.55;
+  font-variant-numeric: tabular-nums;
+}
+
+.cc-reveal__code:hover {
+  text-decoration: underline;
+  opacity: 0.9;
+}
+
+.cc-tag {
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  opacity: 0.75;
+}
+
+.cc-tag--new {
+  color: #131109;
+  background: #ededed;
+  border-color: #ededed;
+  opacity: 1;
+}
+
+/* Buying */
+.cc-dialog:has(.cc-buy),
+.cc-dialog:has(.cc-buy__card) {
+  width: min(380px, 94vw);
+}
+
+.cc-buy {
+  text-align: center;
+}
+
+.cc-buy p {
+  margin: 0;
+}
+
+.cc-buy__code {
+  font-size: 13px;
+  opacity: 0.55;
+}
+
+.cc-buy__name {
+  margin-top: 6px !important;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.cc-buy__type {
+  margin-top: 4px !important;
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.cc-buy__cost {
+  margin-top: 16px !important;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.cc-buy__balance {
+  margin-top: 4px !important;
+  font-size: 13px;
+  opacity: 0.65;
+}
+
+.cc-buy__card {
+  width: 200px;
+  margin: 0 auto;
+}
+
+/* ---------- Motion (on for everyone, including with reduced motion turned on: decided 21 December 2026) ---------- */
+
+/* Legendary shimmer: a soft band of light sweeps across the card every 6 s. */
+.cc-card--legendary {
+  position: relative;
+}
+
+.cc-card--legendary::after {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0.35) 50%, transparent 62%);
+  transform: translateX(-130%);
+  animation: cc-shimmer 6s ease-in-out infinite;
+}
+
+@keyframes cc-shimmer {
+  0%,
+  70% {
+    transform: translateX(-130%);
+  }
+
+  100% {
+    transform: translateX(130%);
+  }
+}
+
+/* Pack reveal: cards are dealt face down, then flip one by one. */
+.cc-flip {
+  perspective: 1200px;
+}
+
+.cc-flip__inner {
+  position: relative;
+  aspect-ratio: 320 / 500;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.3, 1);
+}
+
+.cc-flip__face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+}
+
+/* The card back is the same dark as the dialog: a thin edge and a shadow keep it visible. */
+.cc-flip__back {
+  overflow: hidden;
+  border-radius: 5% / 3.2%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.cc-flip__back img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.cc-flip__front {
+  transform: rotateY(180deg);
+}
+
+.cc-flip__face.cc-flip__front {
+  position: absolute;
+}
+
+.cc-flip.is-flipped .cc-flip__inner {
+  transform: rotateY(180deg);
+}
+
+/* Once a card has turned, drop the 3D so its text is drawn sharp again. */
+.cc-flip.is-settled {
+  perspective: none;
+}
+
+.cc-flip.is-settled .cc-flip__inner,
+.cc-flip.is-settled .cc-flip__front {
+  transform: none;
+  transition: none;
+}
+
+.cc-flip.is-settled .cc-flip__back {
+  display: none;
+}
+
+/* Duplicates are dimmed so the new cards stand out. A dark layer on top (not opacity or a filter,
+   which make the browser draw the card as a blurry image) keeps the card sharp. */
+/* The layer sits on the card itself, so it is scaled with the card and its corners match. */
+.cc-reveal__item.is-duplicate .cc-card {
+  position: relative;
+}
+
+.cc-reveal__item.is-duplicate .cc-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  content: "";
+  background: rgba(21, 19, 15, 0.6);
+  border-radius: inherit;
+}
+
+.cc-flip.is-dealt-in {
+  animation: cc-deal 0.35s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@keyframes cc-deal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Epic and Legendary cards glow in their rarity colour as they turn. */
+.cc-flip.is-flipped .cc-card--epic,
+.cc-flip.is-flipped .cc-card--legendary {
+  animation: cc-glow 1.1s ease-out 0.25s;
+}
+
+@keyframes cc-glow {
+  0% {
+    box-shadow: 0 0 0 0 var(--rarity);
+  }
+
+  35% {
+    box-shadow: 0 0 36px 6px var(--rarity);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+/* Tags appear once the card has turned. */
+.cc-reveal__meta {
+  transition: opacity 0.25s ease 0.3s;
+}
+
+.cc-reveal__item:not(:has(.is-flipped)) .cc-reveal__meta {
+  opacity: 0;
+}
+
+/* Dialog content eases in. */
+.cc-dialog[open] {
+  animation: cc-dialog-in 0.2s ease-out;
+}
+
+@keyframes cc-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}

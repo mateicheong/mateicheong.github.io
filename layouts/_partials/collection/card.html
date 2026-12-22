@@ -1,0 +1,74 @@
+{{/*
+  Collection: one card front, built to match the "Card / Type=…, Rarity=…" frames in the Figma file
+  (section "For Claude"). Context: a card dict from one of the collection/*-card.html builders
+  (season, logo, kit, player). Class names follow the Figma layer names. Styles: assets/css/collection.css.
+*/}}
+{{- $c := . -}}
+<article class="cc-card cc-card--{{ $c.type }} cc-card--{{ $c.rarity }}" data-card-id="{{ $c.id }}"
+  style="--club-colour: {{ $c.club.chip | safeCSS }}">
+  <div class="cc-card__card">
+    <div class="cc-card__art">
+      {{- if eq $c.type "season" }}
+      <div class="cc-card__logo-area">
+        <img class="cc-card__club-logo" src="{{ $c.image | relURL }}" alt="{{ $c.club.name }} logo" width="122" height="122">
+      </div>
+      <div class="cc-card__header">
+        <span class="cc-card__season-chip">{{ $c.season }}</span>
+      </div>
+
+      {{- else if eq $c.type "player" }}
+      <div class="cc-card__header cc-card__header--split">
+        <span class="cc-card__season-chip">{{ $c.season }}</span>
+        <span class="cc-card__club-chip">
+          <img class="cc-card__club-logo-small" src="{{ $c.club.logo | relURL }}" alt="" width="16" height="16">
+          <span>{{ $c.club.name }}</span>
+        </span>
+      </div>
+      <div class="cc-card__player-area">
+        <div class="cc-card__player-badges">
+          <div class="cc-card__position-badge">{{ $c.position }}</div>
+          <div class="cc-card__player-nationality">
+            <img src="{{ printf "/images/flags/%s.svg" $c.nationality | relURL }}" alt="{{ $c.nationality | upper }}" width="81" height="81">
+          </div>
+        </div>
+      </div>
+
+      {{- else if eq $c.type "kit" }}
+      <img class="cc-card__kit-image" src="{{ $c.image | relURL }}" alt="{{ $c.name }}" width="140" height="173">
+
+      {{- else if eq $c.type "logo" }}
+      <img class="cc-card__club-logo" src="{{ $c.image | relURL }}" alt="{{ $c.club.name }} logo" width="122" height="122">
+      {{- end }}
+    </div>
+
+    <div class="cc-card__info">
+      <div class="cc-card__content">
+        {{- if eq $c.type "player" }}
+        <div class="cc-card__identity">
+          <h3 class="cc-card__name">{{ $c.name }}</h3>
+          {{- /* Kit number and age that season, e.g. "#49 · 29yo". With neither, an invisible
+                 placeholder keeps the stats rows in the same place. */}}
+          {{- $bits := slice }}{{ with $c.number }}{{ $bits = $bits | append (printf "#%v" .) }}{{ end }}{{ with $c.age }}{{ $bits = $bits | append (printf "%vyo" .) }}{{ end }}
+          {{ with $bits }}<p class="cc-card__kit-number">{{ delimit . " · " }}</p>{{ else }}<p class="cc-card__kit-number is-empty" aria-hidden="true">#0</p>{{ end }}
+        </div>
+        {{- else }}
+        <h3 class="cc-card__name">{{ $c.name }}</h3>
+        {{- end }}
+        {{- with $c.stats }}
+        <dl class="cc-card__stats">
+          {{- range . }}
+          <div class="cc-card__stat"><dt title="{{ .label }}">{{ .label }}</dt><dd>{{ .value }}</dd></div>
+          {{- end }}
+        </dl>
+        {{- end }}
+      </div>
+      <div class="cc-card__footer">
+        <span class="cc-card__type-chip">{{ $c.typeLabel }}</span>
+        <span class="cc-card__rarity-mark">
+          <img class="cc-card__rarity-dot" src="{{ printf "/images/collection/rarity-dot-%s.svg" $c.rarity | relURL }}" alt="" width="7" height="8">
+          {{ title $c.rarity }}
+        </span>
+      </div>
+    </div>
+  </div>
+</article>

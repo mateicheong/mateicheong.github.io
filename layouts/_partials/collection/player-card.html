@@ -1,0 +1,55 @@
+{{/*
+  Collection: one player card for one season.
+  Context: dict "club" (club ID) "player" (an entry of data/players/<club>.yaml) "season" (one of its seasons).
+
+  Rarity: see collection/squad-rarity.html (playing time plus goals, assists or clean sheets,
+  ranked within the squad).
+*/}}
+{{- $club := partial "collection/club.html" .club -}}
+{{- $p := .player -}}
+{{- $s := .season -}}
+{{- $year := string $s.year -}}
+{{- $matches := (index (index site.Data.seasons .club) $year).matches -}}
+{{- $share := div (float $s.apps) $matches -}}
+{{- $squadRarity := partialCached "collection/squad-rarity.html" (dict "club" .club "year" $year) .club $year -}}
+{{- $rarity := index $squadRarity (string $s.card) -}}
+
+{{- /* Age at the end of that season (31 October), the same way the wiki's squad tables count it. */ -}}
+{{- $age := "" -}}
+{{- with $p.born -}}
+  {{- $b := time . -}}
+  {{- $age = sub (int $year) $b.Year -}}
+  {{- if gt (int $b.Month) 10 }}{{ $age = sub $age 1 }}{{ end -}}
+{{- end -}}
+
+{{- $dash := "—" -}}
+{{- $goals := $dash }}{{ if ne $s.goals nil }}{{ $goals = $s.goals }}{{ end -}}
+{{- $assists := $dash }}{{ if ne $s.assists nil }}{{ $assists = $s.assists }}{{ end -}}
+{{- $cleanSheets := $dash }}{{ if ne $s.clean_sheets nil }}{{ $cleanSheets = $s.clean_sheets }}{{ end -}}
+{{- /* Goalkeepers show clean sheets instead of goals and assists. */ -}}
+{{- $stats := slice (dict "label" "Appearances" "value" $s.apps) -}}
+{{- if eq $s.position "GK" -}}
+  {{- $stats = $stats | append (dict "label" "Clean sheets" "value" $cleanSheets) -}}
+{{- else -}}
+  {{- $stats = $stats | append (dict "label" "Goals" "value" $goals) | append (dict "label" "Assists" "value" $assists) -}}
+{{- end -}}
+
+{{- return dict
+  "id" (printf "%s-%s-%d" $club.id $year (int $s.card))
+  "type" "player"
+  "typeLabel" "Player"
+  "rarity" $rarity
+  "season" $year
+  "name" $p.name
+  "cardNo" (int $s.card)
+  "code" (printf "%s%s-%d" $club.code $year (int $s.card))
+  "slotName" $p.name
+  "slotType" "Player"
+  "number" $s.number
+  "age" $age
+  "position" $s.position
+  "nationality" ($s.nationality | default $p.nationality)
+  "club" $club
+  "share" $share
+  "stats" $stats
+-}}

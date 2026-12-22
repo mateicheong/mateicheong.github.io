@@ -1,0 +1,23 @@
+{{/*
+  Collection: everything about one club, from its ID (a key of data/collection_clubs.yaml).
+  Returns a dict: id, name, logo (site path), colour, chip (colour on light card backgrounds), code, page, kits.
+  Name, logo and colour come from data/club_map.yaml, matched by the club's wiki address.
+*/}}
+{{- $id := . -}}
+{{- $c := index site.Data.collection_clubs $id -}}
+{{- if not $c }}{{ errorf "collection: unknown club id %q (add it to data/collection_clubs.yaml)" $id }}{{ end -}}
+{{- $info := dict -}}
+{{- range site.Data.club_map.clubs -}}
+  {{- if eq .url $c.page }}{{ $info = . }}{{ end -}}
+{{- end -}}
+{{- if not $info.name }}{{ errorf "collection: club %q: no entry in club_map.yaml with url %q" $id $c.page }}{{ end -}}
+{{- return dict
+  "id" $id
+  "name" $info.name
+  "logo" (printf "/images/clubs/%s" $info.logo)
+  "colour" $info.colour
+  "chip" ($c.chip | default $info.colour)
+  "code" $c.code
+  "page" $c.page
+  "kits" ($c.kits | default "")
+-}}

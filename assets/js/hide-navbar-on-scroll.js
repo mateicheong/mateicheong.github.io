@@ -1,75 +1,58 @@
-// Copy of the theme's script (themes/hugo-theme-matei/assets/js/hide-navbar-on-scroll.js),
-// placed here to override it. Fix: isMouseNearTop was never declared, so scrolling before
-// moving the mouse (always, on phones) threw "isMouseNearTop is not defined".
+// Overrides the theme's script (themes/hugo-theme-matei/assets/js/hide-navbar-on-scroll.js).
+// Hides the header when scrolling down, shows it when scrolling up.
+//
+// Distances are measured from where the scroll last changed direction, so the header always
+// reacts after the same amount of scrolling. (The theme measured from an older position and
+// skipped some scroll events, so it took anywhere from 100 to over 200 pixels, and it also
+// toggled whenever the mouse came near the top of the window.)
 
-const header = document.getElementsByTagName("header")[0];
-const dropDownMenus = document.querySelectorAll("header .pure-menu-children");
-const threshold = 100;
+const header = document.querySelector("header");
 
-let lastScrollY = window.scrollY;
-let isScrollHide = false;
-let isInDropdownMenu = false;
-let isMouseNearTop = false;
-let headerHeight = (header !== undefined) ? header.offsetHeight : 0;
-let hideTimer = null;
+if (header) {
+    const HIDE_AFTER = 60; // pixels scrolled down before hiding
+    const SHOW_AFTER = 30; // pixels scrolled up before showing
 
-function updateNavbarVisibility() {
-    if (isMouseNearTop || !isScrollHide || isInDropdownMenu) {
-        header.classList.remove('hide');
-    } else {
-        header.classList.add('hide');
-    }
-}
+    // Kept inside the page, so the bounce at the top and bottom on phones doesn't count.
+    const position = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        return Math.max(0, Math.min(window.scrollY, max));
+    };
 
-function throttle(fn, wait) {
-  let lastTime = 0;
-  return function (...args) {
-    const now = Date.now();
-    if (now - lastTime >= wait) {
-      lastTime = now;
-      fn.apply(this, args);
-    }
-  };
-}
+    let lastY = position();
+    let turnY = lastY; // where the current scroll direction started
+    let goingDown = true;
+    let isInDropdownMenu = false;
 
-window.addEventListener("scroll", throttle(() => {
-    if (!header) {
-        return;
-    }
+    const show = () => header.classList.remove("hide");
 
-    const currentScrollY = window.scrollY;
+    window.addEventListener("scroll", () => {
+        const y = position();
+        if (y === lastY) return;
 
-    if (Math.abs(currentScrollY - lastScrollY) < threshold) {
-        return;
-    }
+        const down = y > lastY;
+        if (down !== goingDown) {
+            goingDown = down;
+            turnY = lastY;
+        }
+        lastY = y;
 
-    if (currentScrollY > lastScrollY && currentScrollY > 100) {
-        isScrollHide = true;
-    } else {
-        isScrollHide = false;
-    }
+        if (y <= header.offsetHeight) {
+            show(); // always visible at the top of the page
+        } else if (down && y - turnY >= HIDE_AFTER && !isInDropdownMenu) {
+            header.classList.add("hide");
+        } else if (!down && turnY - y >= SHOW_AFTER) {
+            show();
+        }
+    }, { passive: true });
 
-    lastScrollY = currentScrollY;
-    updateNavbarVisibility();
-}, 50));
-
-window.addEventListener('resize', () => {
-    headerHeight = header.offsetHeight;
-});
-
-window.addEventListener('mousemove', throttle((e) => {
-  isMouseNearTop = e.clientY <= headerHeight;
-  updateNavbarVisibility();
-}, 50));
-
-for (const menu of dropDownMenus) {
-    menu.addEventListener('mousemove', () => {
-        isInDropdownMenu = true;
-        updateNavbarVisibility();
+    // Tabbing to a header link with the keyboard brings the header back.
+    header.addEventListener("focusin", (e) => {
+        if (e.target.matches(":focus-visible")) show();
     });
 
-    menu.addEventListener('mouseleave', () => {
-        isInDropdownMenu = false;
-        updateNavbarVisibility();
-    });
+    // Keep the header while one of its dropdown menus is in use.
+    for (const menu of header.querySelectorAll(".pure-menu-children")) {
+        menu.addEventListener("mouseenter", () => { isInDropdownMenu = true; });
+        menu.addEventListener("mouseleave", () => { isInDropdownMenu = false; });
+    }
 }

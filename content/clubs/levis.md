@@ -121,6 +121,7 @@ The club plays home matches at Stade de la Chaudière in Lévis.
   <td><a href="/competitions/coupe_du_québec/">Coupe du Québec</a></td>
   <td>1</td>
   <td><a href="/competitions/coupe_du_québec/2025/">2025</a></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -170,7 +171,7 @@ The club plays home matches at Stade de la Chaudière in Lévis.
 <tr>
   <td><a href="/clubs/lévis/2025/">2025</a></td>
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>12</td><td>8</td><td>14</td><td>37</td><td>44</td><td>-7</td><td>44</td><td>10th</td><td class="final-position--winner">Won</td><td>—</td><td>—</td>
-  <td>—</td><td>8,390</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Tomislav Janković<br><img src="/images/flags/ca.svg" width="18" alt=""> Emanuel Alhassan</td></td><td>10</td>
+  <td>—</td><td>8,390</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Tomislav Janković<br><img src="/images/flags/ca.svg" width="18" alt=""> Emanuel Alhassan</td><td>10</td>
 </tr>
 </tbody>
 </table>

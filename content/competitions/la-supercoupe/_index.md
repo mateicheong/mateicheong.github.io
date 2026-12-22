@@ -55,17 +55,17 @@ The competition is determined by the winner of the previous La Ligue season and 
   <tbody>
     <tr>
       <td>2024</td>
-      <td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a>
+      <td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a></td>
       <td>3-1</td>
-      <td><a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a>
+      <td><a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a></td>
       <td><img src="/images/flags/ca.svg" width="18" alt=""> Stade Oscar Peterson </td>
       <td>11,340</td>
     </tr>
     <tr>
       <td>2025</td>
-      <td><a href="/clubs/locomotive/">Locomotive</a>
+      <td><a href="/clubs/locomotive/">Locomotive</a></td>
       <td>2-0</td>
-      <td><a href="/clubs/metaberoutin/">Métabéroutin</a>
+      <td><a href="/clubs/metaberoutin/">Métabéroutin</a></td>
       <td><img src="/images/flags/ca.svg" width="18" alt=""> Stade Desjardins </td>
       <td>7,340</td>
     </tr>

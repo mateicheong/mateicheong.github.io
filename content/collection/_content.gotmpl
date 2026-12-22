@@ -1,0 +1,22 @@
+{{/*
+  Collection: makes the club pages (/collection/<club>/) and season pages
+  (/collection/<club>/<year>/) from the data files, so no page files are written by hand.
+  Clubs: data/collection_clubs.yaml. Seasons: data/seasons.yaml.
+*/}}
+{{- range $id, $_ := site.Data.collection_clubs -}}
+  {{- $club := partial "collection/club.html" $id -}}
+  {{- $.AddPage (dict
+    "path" $id
+    "kind" "section"
+    "title" $club.name
+    "params" (dict "club" $id)
+  ) -}}
+  {{- range $year, $_ := index site.Data.seasons $id -}}
+    {{- $.AddPage (dict
+      "path" (printf "%s/%v" $id $year)
+      "kind" "page"
+      "title" (printf "%v %s" $year $club.name)
+      "params" (dict "club" $id "year" (string $year))
+    ) -}}
+  {{- end -}}
+{{- end -}}

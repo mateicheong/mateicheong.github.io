@@ -13,6 +13,29 @@
         </div>
 
         <div id="header_right">
+            {{- /* Collection (card-collecting) section link */ -}}
+            <a href="{{ "collection/" | relURL }}" class="header-collection-link{{ if eq .Section "collection" }} is-active{{ end }}">Collection</a>
+            <style>
+                header .header-collection-link {
+                    display: inline-flex;
+                    align-items: center;
+                    padding: 6px 14px;
+                    font-size: 15px;
+                    font-weight: 700;
+                    line-height: 1.2;
+                    color: var(--color-text);
+                    text-decoration: none;
+                    border: 1px solid rgba(255, 255, 255, 0.14);
+                    border-radius: 999px;
+                    transition: border-color 0.15s, background-color 0.15s;
+                }
+                header .header-collection-link:hover,
+                header .header-collection-link:focus-visible,
+                header .header-collection-link.is-active {
+                    background: rgba(255, 255, 255, 0.06);
+                    border-color: rgba(255, 255, 255, 0.35);
+                }
+            </style>
             {{ if hugo.IsMultilingual }}
                 <div id="translation_menu" class="header-menu pure-menu" onclick="void(0)">
                     <ul class="pure-menu-list">

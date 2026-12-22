@@ -1,0 +1,22 @@
+{{/*
+  Collection: every card in the game as one JSON file that packs draw from (published with a
+  fingerprint, so browsers always get the current one). Call with partialCached; context ignored.
+  Each entry: i (ID), r (rarity), c (code, e.g. LOC2024-7), n (name), u (the page the card lives on),
+  h (the card front, rendered by collection/card.html, so packs show exactly the same card).
+*/}}
+{{- $cards := slice -}}
+{{- range $id, $_ := site.Data.collection_clubs -}}
+  {{- $cc := partial "collection/club-cards.html" $id -}}
+  {{- $groups := slice (dict "url" (printf "collection/%s/" $id) "cards" $cc.top) -}}
+  {{- range $cc.seasons }}{{ $groups = $groups | append (dict "url" (printf "collection/%s/%s/" $id .year) "cards" .cards) }}{{ end -}}
+  {{- range $groups -}}
+    {{- $url := .url | relURL -}}
+    {{- range .cards -}}
+      {{- $html := partial "collection/card.html" . | replaceRE `\s+` " " | replaceRE `> <` "><" | strings.TrimSpace -}}
+      {{- $cards = $cards | append (dict "i" .id "r" .rarity "c" .code "n" .name "u" $url "h" $html) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $json := dict "v" 1 "cards" $cards | jsonify -}}
+{{- $res := resources.FromString "collection/cards.json" $json | fingerprint -}}
+{{- return $res -}}

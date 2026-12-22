@@ -1,0 +1,20 @@
+{{/*
+  Collection: a kit card (always Epic). Context: dict "club" (club ID) "side" ("home" or "away").
+  Returns nothing ("") when the club has no finished kits (kits empty in data/collection_clubs.yaml).
+*/}}
+{{- $club := partial "collection/club.html" .club -}}
+{{- $card := "" -}}
+{{- with $club.kits -}}
+  {{- $card = dict
+    "id" (printf "%s-kit-%s" $club.id $.side)
+    "type" "kit"
+    "typeLabel" "Kit"
+    "rarity" "epic"
+    "code" (printf "%s-%d" $club.code (cond (eq $.side "home") 1 2))
+    "slotType" (printf "%s kit" (title $.side))
+    "name" (printf "%s %s Kit" $club.name (title $.side))
+    "image" (printf "/images/kits/%s_%s.png" . $.side)
+    "club" $club
+  -}}
+{{- end -}}
+{{- return $card -}}

@@ -1,0 +1,413 @@
+# Players for the Collection (card-collecting) section only. Wiki pages are not affected.
+# Taken from the squad table on each club season page.
+#
+# Fill in goals and assists by hand (empty shows "-" on the card). Goalkeepers have clean_sheets instead.
+# NEVER change id or card: saved collections depend on them. A player added to a season
+# later takes the next free card number at the end.
+# position: on every season line. nationality: on the player; a season line repeats it only
+# when it was different that season.
+
+- id: joseph-adams
+  name: "Joseph Adams"
+  nationality: ca
+  born: 1996-04-30
+  origin: "Métabéroutin"
+  seasons:
+    - { year: 2023, card: 1, number: 13, apps: 33, position: GK, clean_sheets: 6 }
+    - { year: 2024, card: 2, number: , apps: 18, position: GK, clean_sheets: 5 }
+
+- id: derek-cooke
+  name: "Derek Cooke"
+  nationality: ca
+  born: 2007-02-05
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 2, number: 34, apps: 7, position: GK, clean_sheets: 4 }
+    - { year: 2024, card: 1, number: 30, apps: 20, position: GK, clean_sheets: 1 }
+    - { year: 2025, card: 2, number: 34, apps: 7, position: GK, clean_sheets: 3 }
+
+- id: lee-clarke
+  name: "Lee Clarke"
+  nationality: ca
+  born: 1996-10-29
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 3, number: , apps: 3, position: GK, clean_sheets: 1 }
+
+- id: anestis-diamantis
+  name: "Anestis Diamantis"
+  nationality: ca
+  born: 2007-12-02
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 4, number: 4, apps: 7, position: CB, goals: 1, assists: 0 }
+    - { year: 2024, card: 3, number: 4, apps: 28, position: CB, goals: 1, assists: 1 }
+    - { year: 2025, card: 6, number: 31, apps: 6, position: CB, goals: 1, assists: 0 }
+
+- id: corentin-mullender
+  name: "Corentin Müllender"
+  nationality: ca
+  born: 1996-01-23
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 5, number: 5, apps: 31, position: CB, goals: 2, assists: 5 }
+    - { year: 2024, card: 9, number: , apps: 15, position: CB, goals: 0, assists: 0 }
+
+- id: stipe-juric
+  name: "Stipe Jurić"
+  nationality: ca
+  born: 2001-03-07
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 6, number: 6, apps: 34, position: RB, goals: 0, assists: 2 }
+
+- id: mohamed-ajith-kumara
+  name: "Mohamed Ajith Kumara"
+  nationality: ca
+  born: 2007-04-19
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 7, number: 36, apps: 20, position: CB, goals: 1, assists: 0 }
+    - { year: 2024, card: 4, number: 39, apps: 32, position: CB, goals: 2, assists: 0 }
+    - { year: 2025, card: 7, number: 36, apps: 23, position: CB, goals: 2, assists: 0 }
+
+- id: wesley-calvert
+  name: "Wesley Calvert"
+  nationality: jm
+  born: 2007-02-24
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 8, number: 40, apps: 13, position: LB, goals: 0, assists: 0 }
+    - { year: 2024, card: 5, number: 44, apps: 19, position: LB, goals: 1, assists: 1 }
+
+- id: alin-iordache
+  name: "Alin Iordache"
+  nationality: ca
+  born: 2007-05-27
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 9, number: 44, apps: 1, position: RB, goals: 0, assists: 1 }
+    - { year: 2024, card: 6, number: 46, apps: 12, position: RB, goals: 1, assists: 0 }
+
+- id: stuart-fink
+  name: "Stuart Fink"
+  nationality: ca
+  born: 2001-07-09
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 10, number: 47, apps: 6, position: CB, goals: 0, assists: 0 }
+    - { year: 2024, card: 7, number: 48, apps: 8, position: CB, goals: 0, assists: 0 }
+
+- id: danilo-grandinetti
+  name: "Danilo Grandinetti"
+  nationality: ca
+  born: 1999-04-05
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 11, number: 50, apps: 1, position: LB, goals: 0, assists: 0 }
+
+- id: joshua-gould
+  name: "Joshua Gould"
+  nationality: ca
+  born: 1999-06-25
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 12, number: , apps: 17, position: RB, goals: 0, assists: 1 }
+
+- id: wilfried-dumas
+  name: "Wilfried Dumas"
+  nationality: ca
+  born: 2007-10-19
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 13, number: 8, apps: 20, position: CM, goals: 3, assists: 6 }
+    - { year: 2024, card: 11, number: 8, apps: 36, position: CM, goals: 0, assists: 5 }
+    - { year: 2025, card: 10, number: 8, apps: 33, position: CM, goals: 1, assists: 6 }
+
+- id: liam-rennicks
+  name: "Liam Rennicks"
+  nationality: ca
+  born: 2007-12-14
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 14, number: 11, apps: 25, position: LM, goals: 1, assists: 8 }
+    - { year: 2024, card: 12, number: 11, apps: 22, position: LM, goals: 1, assists: 5 }
+    - { year: 2025, card: 11, number: 11, apps: 20, position: LM, goals: 0, assists: 2 }
+
+- id: abraham-sannoh
+  name: "Abraham Sannoh"
+  nationality: ca
+  born: 2007-11-24
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 15, number: 32, apps: 14, position: LW, goals: 1, assists: 0 }
+    - { year: 2024, card: 14, number: 33, apps: 24, position: LM, goals: 1, assists: 5 }
+    - { year: 2025, card: 9, number: 7, apps: 25, position: LM, goals: 3, assists: 2 }
+
+- id: guillaume-heitz
+  name: "Guillaume Heitz"
+  nationality: ca
+  born: 2001-08-04
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 16, number: 35, apps: 33, position: CM, goals: 3, assists: 3 }
+    - { year: 2024, card: 19, number: 38, apps: 36, position: CM, goals: 0, assists: 1 }
+
+- id: james-williams
+  name: "James Williams"
+  nationality: ca
+  born: 2001-08-24
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 17, number: 37, apps: 22, position: RM, goals: 1, assists: 0 }
+    - { year: 2024, card: 20, number: , apps: 2, position: RM, goals: 0, assists: 0 }
+
+- id: fabrice-blachon
+  name: "Fabrice Blachon"
+  nationality: ca
+  born: 2007-07-20
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 18, number: 39, apps: 4, position: CAM, goals: 0, assists: 0 }
+    - { year: 2024, card: 15, number: 34, apps: 10, position: CAM, goals: 0, assists: 0 }
+
+- id: valentino-vigorito
+  name: "Valentino Vigorito"
+  nationality: ca
+  born: 2007-12-20
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 19, number: 42, apps: 28, position: CAM, goals: 2, assists: 8 }
+    - { year: 2024, card: 13, number: 32, apps: 39, position: CAM, goals: 3, assists: 9 }
+    - { year: 2025, card: 12, number: 13, apps: 33, position: CM, goals: 0, assists: 7 }
+
+- id: admir-kadric
+  name: "Admir Kadric"
+  nationality: ca
+  born: 2001-02-01
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 20, number: 45, apps: 2, position: LM, goals: 0, assists: 0 }
+
+- id: denis-milanovic
+  name: "Denis Milanović"
+  nationality: ca
+  born: 2007-02-03
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 21, number: 46, apps: 1, position: RM, goals: 0, assists: 0 }
+
+- id: naim-laribi
+  name: "Naïm Laribi"
+  nationality: ca
+  born: 1996-04-02
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 22, number: 48, apps: 0, position: RW, goals: 0, assists: 0 }
+
+- id: tim-forsbach
+  name: "Tim Forsbach"
+  nationality: ca
+  born: 2001-11-01
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 23, number: , apps: 1, position: CM, goals: 0, assists: 0 }
+
+- id: ousmane-conte
+  name: "Ousmane Conté"
+  nationality: ca
+  born: 1998-12-24
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 24, number: , apps: 16, position: CM, goals: 0, assists: 2 }
+
+- id: roy-pusic
+  name: "Roy Pusic"
+  nationality: ca
+  born: 1995-06-16
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 25, number: 9, apps: 37, position: ST, goals: 15, assists: 0 }
+
+- id: marin-mijatovic
+  name: "Marin Mijatović"
+  nationality: ca
+  born: 2001-10-17
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 26, number: 30, apps: 24, position: ST, goals: 2, assists: 1 }
+    - { year: 2024, card: 22, number: 40, apps: 34, position: ST, goals: 5, assists: 0 }
+
+- id: francois-charbonnel
+  name: "François Charbonnel"
+  nationality: ca
+  born: 2007-06-26
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 27, number: 31, apps: 32, position: ST, goals: 11, assists: 3 }
+    - { year: 2024, card: 21, number: 31, apps: 37, position: ST, goals: 12, assists: 0 }
+    - { year: 2025, card: 18, number: 10, apps: 25, position: ST, goals: 11, assists: 1 }
+
+- id: guillaume-burger
+  name: "Guillaume Burger"
+  nationality: ca
+  born: 1999-11-29
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 28, number: 33, apps: 38, position: ST, goals: 12, assists: 0 }
+
+- id: milos-savic
+  name: "Miloš Savić"
+  nationality: ca
+  born: 2007-10-05
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 29, number: 38, apps: 8, position: ST, goals: 1, assists: 0 }
+    - { year: 2024, card: 24, number: 42, apps: 38, position: ST, goals: 6, assists: 0 }
+
+- id: miguel-martin
+  name: "Miguel Martin"
+  nationality: ca
+  born: 2007-07-10
+  origin: "academy"
+  seasons:
+    - { year: 2023, card: 30, number: 41, apps: 4, position: ST, goals: 1, assists: 0 }
+    - { year: 2024, card: 25, number: 47, apps: 3, position: ST, goals: 0, assists: 0 }
+
+- id: chris-hall-phillips
+  name: "Chris Hall-Phillips"
+  nationality: ca
+  born: 2007-11-06
+  origin: "academy"
+  seasons:
+    - { year: 2024, card: 8, number: 49, apps: 16, position: CB, goals: 0, assists: 0 }
+
+- id: kareem-st-juste
+  name: "Kareem St Juste"
+  nationality: kn
+  born: 2007-11-25
+  origin: "academy"
+  seasons:
+    - { year: 2024, card: 10, number: , apps: 2, position: CB, goals: 0, assists: 0 }
+
+- id: jhon-orozco
+  name: "Jhon Orozco"
+  nationality: co
+  born: 1997-11-02
+  origin: "Cavalry FC"
+  seasons:
+    - { year: 2024, card: 16, number: 35, apps: 17, position: RM, goals: 1, assists: 6 }
+
+- id: nate-brown
+  name: "Nate Brown"
+  nationality: ca
+  born: 2007-08-16
+  origin: "academy"
+  seasons:
+    - { year: 2024, card: 17, number: 36, apps: 28, position: RM, goals: 2, assists: 3 }
+    - { year: 2025, card: 14, number: 32, apps: 31, position: RM, goals: 0, assists: 7 }
+
+- id: nelson-correia
+  name: "Nélson Correia"
+  nationality: ca
+  born: 2007-11-20
+  origin: "academy"
+  seasons:
+    - { year: 2024, card: 18, number: 37, apps: 13, position: CAM, goals: 1, assists: 0 }
+    - { year: 2025, card: 16, number: 35, apps: 13, position: CAM, goals: 1, assists: 0 }
+
+- id: brian-soto
+  name: "Brian Soto"
+  nationality: ca
+  born: 2007-10-05
+  origin: "academy"
+  seasons:
+    - { year: 2024, card: 23, number: 41, apps: 38, position: ST, goals: 5, assists: 0 }
+
+- id: joe-dowell
+  name: "Joe Dowell"
+  nationality: ca
+  born: 1999-02-14
+  origin: "Atlético Ottawa"
+  seasons:
+    - { year: 2025, card: 1, number: 1, apps: 30, position: GK, clean_sheets: 8 }
+
+- id: tommy-ede
+  name: "Tommy Ede"
+  nationality: ca
+  born: 2008-07-04
+  origin: "academy"
+  seasons:
+    - { year: 2025, card: 3, number: 4, apps: 29, position: LB, goals: 0, assists: 3 }
+
+- id: paul-andrews
+  name: "Paul Andrews"
+  nationality: ca
+  born: 1998-09-01
+  origin: "Laval Nord"
+  seasons:
+    - { year: 2025, card: 4, number: 5, apps: 29, position: RB, goals: 0, assists: 1 }
+
+- id: brandon-swinburn
+  name: "Brandon Swinburn"
+  nationality: ca
+  born: 1997-03-13
+  origin: "Métabéroutin"
+  seasons:
+    - { year: 2025, card: 5, number: 6, apps: 29, position: RB, goals: 3, assists: 2 }
+
+- id: nathanael-bossard
+  name: "Nathanael Bossard"
+  nationality: ca
+  born: 2002-11-27
+  origin: "AS Drummond"
+  seasons:
+    - { year: 2025, card: 8, number: 37, apps: 16, position: CB, goals: 0, assists: 0 }
+
+- id: bill-anderson
+  name: "Bill Anderson"
+  nationality: ca
+  born: 2001-08-08
+  origin: "Lévis"
+  seasons:
+    - { year: 2025, card: 13, number: 30, apps: 30, position: LM, goals: 1, assists: 4 }
+
+- id: tjeerd-inge
+  name: "Tjeerd Inge"
+  nationality: ca
+  born: 2003-10-03
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2025, card: 15, number: 33, apps: 11, position: RM, goals: 0, assists: 2 }
+
+- id: nick-woods
+  name: "Nick Woods"
+  nationality: ca
+  born: 2007-01-03
+  origin: "Vaughan Azzurri"
+  seasons:
+    - { year: 2025, card: 17, number: 9, apps: 31, position: ST, goals: 7, assists: 0 }
+
+- id: hubert-kowalksi
+  name: "Hubert Kowalksi"
+  nationality: ca
+  born: 2006-08-17
+  origin: "Whitecaps Academy"
+  seasons:
+    - { year: 2025, card: 19, number: 12, apps: 34, position: ST, goals: 10, assists: 2 }
+
+- id: lucas-ozimec
+  name: "Lucas Ozimec"
+  nationality: ca
+  born: 2006-01-18
+  origin: "Dinamo Zagreb"
+  seasons:
+    - { year: 2025, card: 20, number: 14, apps: 14, position: ST, goals: 6, assists: 1 }
+
+- id: joshua-mendes
+  name: "Joshua Mendes"
+  nationality: ca
+  born: 2007-04-24
+  origin: "Rouyn-Noranda"
+  seasons:
+    - { year: 2025, card: 21, number: , apps: 0, position: ST, goals: 0, assists: 0 }

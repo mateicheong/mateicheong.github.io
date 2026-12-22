@@ -94,16 +94,15 @@ The two finalists from the previous edition automatically qualify to the Second 
   <tbody>
     <tr>
       <td><a href="/competitions/coupe_du_québec/2023/">2023</a></td>
-      <td><a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a>
-  </a></td>
+      <td><a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a></td>
     </tr>
+    <tr>
       <td><a href="/competitions/coupe_du_québec/2024/">2024</a></td>
-      <td><a href="/clubs/locomotive/">Locomotive</a>
-  </a></td>
+      <td><a href="/clubs/locomotive/">Locomotive</a></td>
     </tr>
+    <tr>
       <td><a href="/competitions/coupe_du_québec/2025/">2025</a></td>
-      <td><a href="/clubs/levis/">Lévis</a>
-  </a></td>
+      <td><a href="/clubs/levis/">Lévis</a></td>
     </tr>
   </tbody>
 </table>

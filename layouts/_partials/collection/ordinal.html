@@ -1,0 +1,8 @@
+{{- /* Collection: 1 -> "1st", 2 -> "2nd", 11 -> "11th", 23 -> "23rd". */ -}}
+{{- $n := int . -}}
+{{- $suffix := "th" -}}
+{{- if not (and (ge (mod $n 100) 11) (le (mod $n 100) 13)) -}}
+  {{- $last := mod $n 10 -}}
+  {{- if eq $last 1 }}{{ $suffix = "st" }}{{ else if eq $last 2 }}{{ $suffix = "nd" }}{{ else if eq $last 3 }}{{ $suffix = "rd" }}{{ end -}}
+{{- end -}}
+{{- return printf "%d%s" $n $suffix -}}

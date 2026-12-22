@@ -1,0 +1,6 @@
+{{/* Collection: font, styles and script, loaded only on /collection/ pages. */}}
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&display=swap">
+{{ with resources.Get "css/collection.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{ with resources.Get "js/collection.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}"></script>{{ end }}
+{{- /* Local testing only (hugo server): ?preview=all or ?preview=some shows cards as owned without saving. */ -}}
+{{ if hugo.IsServer }}<script>window.CC_DEV = true;</script>{{ end }}

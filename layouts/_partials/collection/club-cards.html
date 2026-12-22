@@ -1,0 +1,41 @@
+{{/*
+  Collection: every card of one club, in binder order. Context: club ID.
+  Returns a dict:
+    club     the club (collection/club.html)
+    top      logo card, then home and away kits when the club has them
+    seasons  one dict per season on the wiki: year, cards (season card first, then players by card number),
+             squad (number of player cards)
+    ids      every card ID of the club, for progress counts
+*/}}
+{{- $id := . -}}
+{{- $club := partial "collection/club.html" $id -}}
+
+{{- $top := slice (partial "collection/logo-card.html" $id) -}}
+{{- range slice "home" "away" -}}
+  {{- with partial "collection/kit-card.html" (dict "club" $id "side" .) }}{{ $top = $top | append . }}{{ end -}}
+{{- end -}}
+
+{{- $players := index site.Data.players $id | default slice -}}
+{{- $seasons := slice -}}
+{{- range $year, $_ := index site.Data.seasons $id -}}
+  {{- $year = string $year -}}
+  {{- $pcards := slice -}}
+  {{- range $players -}}
+    {{- $p := . -}}
+    {{- range .seasons -}}
+      {{- if eq (string .year) $year -}}
+        {{- $pcards = $pcards | append (partial "collection/player-card.html" (dict "club" $id "player" $p "season" .)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $pcards = sort $pcards "cardNo" -}}
+  {{- $cards := slice (partial "collection/season-card.html" (dict "club" $id "year" $year)) | append $pcards -}}
+  {{- $seasons = $seasons | append (dict "year" $year "cards" $cards "squad" (len $pcards)) -}}
+{{- end -}}
+{{- $seasons = sort $seasons "year" -}}
+
+{{- $ids := slice -}}
+{{- range $top }}{{ $ids = $ids | append .id }}{{ end -}}
+{{- range $seasons }}{{ range .cards }}{{ $ids = $ids | append .id }}{{ end }}{{ end -}}
+
+{{- return dict "club" $club "top" $top "seasons" $seasons "ids" $ids -}}

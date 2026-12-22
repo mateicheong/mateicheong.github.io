@@ -1,0 +1,30 @@
+# Clubs in the Collection (card-collecting) section only. The wiki doesn't use this file.
+#
+# Keys are the club IDs used in every card ID (locomotive-logo, locomotive-2024-7...):
+# NEVER rename a key once the Collection is live, or saved collections lose those cards.
+#   page:  the club's wiki address; links the club to its name, logo and colour in club_map.yaml
+#   code:  short code in each card code (e.g. LOC-0, LOC2024-7). Edit freely.
+#   chip:  (optional) colour of the club chip on player cards, which sit on a light background.
+#          The light-mode club colour from static/css/custom.css, for clubs whose usual colour is
+#          too pale to read there. Without it, the usual club colour is used.
+#   kits:  file name prefix in static/images/kits (<prefix>_home.png, <prefix>_away.png).
+#          Leave empty while a club has no finished kits: its kit cards stay hidden.
+
+as-drummond:            { page: /clubs/as_drummond/,             code: DRU, kits: drummond, chip: "#1B1B1B" }
+athletique-de-montreal: { page: /clubs/athlétique_de_montréal/,  code: ATH, kits: athletiquemontreal, chip: "#2D2424" }
+bastions-de-quebec:     { page: /clubs/bastions_de_quebec/,      code: BAS, kits: bastions, chip: "#523B2D" }
+cf-saint-jean:          { page: /clubs/cf_saint_jean/,           code: CSJ, kits: saintjean, chip: "#491D75" }
+club-du-fjord:          { page: /clubs/club_du_fjord/,           code: FJO, kits: fjord }
+cs-chateauguay:         { page: /clubs/cs_chateauguay/,          code: CHÂ, kits: chateauguay, chip: "#4A5230" }
+deux-rives:             { page: /clubs/deux-rives/,              code: DRI, kits: deuxrives }
+draveurs-sherbrooke:    { page: /clubs/draveurs_sherbrooke/,     code: DRA, kits: draveurs }
+hawkesbury-united:      { page: /clubs/hawkesbury_united/,       code: HAW, kits: hawkesbury, chip: "#1E1E1E" }
+kichi-sibi-gatineau:    { page: /clubs/kichi_sibi_gatineau/,     code: KSG, kits: kichisibi, chip: "#2A3251" }
+laval-nord:             { page: /clubs/laval_nord/,              code: LAV, kits: laval, chip: "#383838" }
+levis:                  { page: /clubs/lévis/,                   code: LÉV, kits: levis }
+locomotive:             { page: /clubs/locomotive/,              code: LOC, kits: locomotive }
+metaberoutin:           { page: /clubs/metaberoutin/,            code: MÉT, kits: }
+navigateurs-rimouski:   { page: /clubs/navigateurs_rimouski/,    code: NAV, kits: navigateurs }
+petite-bourgogne:       { page: /clubs/petite-bourgogne/,        code: PBG, kits: petitebourgogne }
+rouyn-noranda:          { page: /clubs/rouyn_noranda/,           code: ROU, kits: }
+zenith:                 { page: /clubs/zénith/,                  code: ZÉN, kits:, chip: "#006074" }

@@ -131,13 +131,16 @@ The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium wit
   <td>2</td>
   <td><a href="/seasons/2024/">2024</a>, <a href="/seasons/2025/">2025</a></td>
 </tr>
-  <td><a href="/competitions/coupe_du_québec/">Coupe du Québec</a></td>
+  <tr>
+<td><a href="/competitions/coupe_du_québec/">Coupe du Québec</a></td>
   <td>1</td>
   <td><a href="/competitions/coupe_du_québec/2024/">2024</a></td>
 </tr>
-  <td><a href="/competitions/la-supercoupe/">La Supercoupe</a></td>
+  <tr>
+<td><a href="/competitions/la-supercoupe/">La Supercoupe</a></td>
   <td>1</td>
   <td>2025</td>
+</tr>
 </tbody>
 </table>
 </div>

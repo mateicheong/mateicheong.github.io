@@ -164,7 +164,7 @@ Laval Nord plays home matches at Parc Cartier in Laval.
 <tr>
   <td><a href="/clubs/laval_nord/2025/">2025</a></td>
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>11</td><td>8</td><td>15</td><td>40</td><td>49</td><td>-9</td><td>41</td><td>12th</td><td>R-U</td><td>—</td><td>—</td>
-  <td>—</td><td>10,195</td><td><img src="/images/flags/ua.svg" width="18" alt=""> Oleh Sydorenko<td>12</td>
+  <td>—</td><td>10,195</td><td><img src="/images/flags/ua.svg" width="18" alt=""> Oleh Sydorenko</td><td>12</td>
 </tr>
 </tbody>
 </table>

@@ -1,0 +1,13 @@
+{{/* Collection: the club logo card (always Legendary). Context: club ID. */}}
+{{- $club := partial "collection/club.html" . -}}
+{{- return dict
+  "id" (printf "%s-logo" $club.id)
+  "type" "logo"
+  "typeLabel" "Club"
+  "rarity" "legendary"
+  "code" (printf "%s-0" $club.code)
+  "slotType" "Club"
+  "name" $club.name
+  "image" $club.logo
+  "club" $club
+-}}

@@ -1,0 +1,66 @@
+{{/*
+  Collection: the rarity of every player card in one club's squad for one season.
+  Context: dict "club" (club ID) "year" (string). Returns a dict: card number (string) -> rarity.
+
+  Each player gets a score from 0 to 1, mixing two things:
+    Playing time   appearances / the club's competitive matches that season (data/seasons.yaml).
+    Output         outfield players: (goals + 0.7 x assists) as a share of the whole squad's
+                   goals + 0.7 x assists that season. 12% of the team's output or more counts in full.
+                   Goalkeepers: clean sheets per match. 0.35 per match or more counts in full.
+  How much output counts depends on position; the rest is playing time:
+    ST, CF 50%   LW, RW, CAM, AM 45%   CM, LM, RM 35%   CDM, DM 20%   CB, LB, RB 15%   GK 25%
+  So defenders are judged mostly on playing time, forwards half on goals and assists.
+
+  The squad is then ranked by score: the top 11% (at least 1) are Epic, the next 24% Rare, the rest
+  Common, the same overall mix as the earlier rule. Equal scores: lower card number first.
+  While goals and assists are empty, output counts as 0 and playing time decides.
+*/}}
+{{- $club := .club -}}
+{{- $year := .year -}}
+{{- $matches := float (index (index site.Data.seasons $club) $year).matches -}}
+{{- $outputWeight := dict
+  "ST" 0.5 "CF" 0.5
+  "LW" 0.45 "RW" 0.45 "CAM" 0.45 "AM" 0.45
+  "CM" 0.35 "LM" 0.35 "RM" 0.35
+  "CDM" 0.2 "DM" 0.2
+  "CB" 0.15 "LB" 0.15 "RB" 0.15 "LWB" 0.15 "RWB" 0.15
+  "GK" 0.25
+-}}
+
+{{- /* The squad that season, and the team's total output. */ -}}
+{{- $squad := slice -}}
+{{- $team := 0.0 -}}
+{{- range index site.Data.players $club -}}
+  {{- range .seasons -}}
+    {{- if eq (string .year) $year -}}
+      {{- $out := add (float (.goals | default 0)) (mul 0.7 (float (.assists | default 0))) -}}
+      {{- if ne .position "GK" }}{{ $team = add $team $out }}{{ end -}}
+      {{- $squad = $squad | append (dict "card" (int .card) "position" .position "apps" (float .apps) "out" $out "cs" (float (.clean_sheets | default 0))) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $scored := slice -}}
+{{- range $squad -}}
+  {{- $w := index $outputWeight .position | default 0.15 -}}
+  {{- $output := 0.0 -}}
+  {{- if eq .position "GK" -}}
+    {{- $output = math.Min 1 (div (div .cs $matches) 0.35) -}}
+  {{- else if gt $team 0 -}}
+    {{- $output = math.Min 1 (div (div .out $team) 0.12) -}}
+  {{- end -}}
+  {{- $score := add (mul (sub 1 $w) (div .apps $matches)) (mul $w $output) -}}
+  {{- /* tiny tie-break so equal scores keep card order */ -}}
+  {{- $scored = $scored | append (dict "card" .card "key" (sub $score (mul .card 0.000001))) -}}
+{{- end -}}
+
+{{- $n := len $scored -}}
+{{- $epic := int (math.Max 1 (math.Round (mul $n 0.11))) -}}
+{{- $rare := int (math.Round (mul $n 0.24)) -}}
+{{- $result := dict -}}
+{{- range $i, $e := sort $scored "key" "desc" -}}
+  {{- $r := "common" -}}
+  {{- if lt $i $epic }}{{ $r = "epic" }}{{ else if lt $i (add $epic $rare) }}{{ $r = "rare" }}{{ end -}}
+  {{- $result = merge $result (dict (string $e.card) $r) -}}
+{{- end -}}
+{{- return $result -}}

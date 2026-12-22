@@ -1,0 +1,39 @@
+{{/*
+  Collection: a season binder (/collection/<club>/<year>/), made by content/collection/_content.gotmpl.
+  The club's season card first, then the players in card-number order (goalkeepers, defenders,
+  midfielders, forwards, then kit number), up to 5 to a row.
+*/}}
+{{ define "content" }}
+{{ partial "collection/assets.html" . }}
+{{ partial "collection/toolbar.html" . }}
+{{- $cc := partial "collection/club-cards.html" .Params.club -}}
+{{- $club := $cc.club -}}
+{{- $year := .Params.year -}}
+{{- $season := dict -}}
+{{- range $cc.seasons }}{{ if eq .year $year }}{{ $season = . }}{{ end }}{{ end -}}
+{{- $ids := slice }}{{ range $season.cards }}{{ $ids = $ids | append .id }}{{ end -}}
+
+<div class="cc-page" style="--club-colour: {{ $club.colour | safeCSS }}">
+  <p class="cc-back"><a href="{{ printf "collection/%s/" $club.id | relURL }}">← {{ $club.name }}</a></p>
+
+  <div class="cc-club-head">
+    <img src="{{ $club.logo | relURL }}" alt="" width="64" height="64">
+    <div>
+      <h1 class="cc-title">{{ $year }} {{ $club.name }}</h1>
+      <p class="cc-progress" data-progress="{{ delimit $ids " " }}"><span data-owned>0</span> / {{ len $ids }} cards</p>
+    </div>
+    <a class="cc-wiki-link" href="{{ printf "%s%v/" $club.page $year | relURL }}">Season page on the wiki →</a>
+  </div>
+  <span class="cc-bar cc-bar--page"><span class="cc-bar__fill" data-progress-bar="{{ delimit $ids " " }}"></span></span>
+
+  {{- if not $season.squad }}
+  <p class="cc-note">This season's squad hasn't been added to the Collection yet, so only the team season card is here for now.</p>
+  {{- end }}
+
+  <div class="cc-grid">
+    {{- range $season.cards }}
+    {{ partial "collection/slot.html" . }}
+    {{- end }}
+  </div>
+</div>
+{{ end }}

@@ -153,7 +153,7 @@ The club plays home matches at Stade Marchand in Drummondville. Since their foun
 <tr>
   <td><a href="/clubs/as_drummond/2025/">2025</a></td>
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>15</td><td>7</td><td>12</td><td>42</td><td>36</td><td>+6</td><td>52</td><td>8th</td><td>R2</td><td>—</td><td>—</td>
-  <td>—</td><td>6,960</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Lewis Baldwin<br><img src="/images/flags/ca.svg" width="18" alt=""> Gianmarco Franceschini<br><img src="/images/flags/ca.svg" width="18" alt=""> Mario Picariello</td></td><td>5</td>
+  <td>—</td><td>6,960</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Lewis Baldwin<br><img src="/images/flags/ca.svg" width="18" alt=""> Gianmarco Franceschini<br><img src="/images/flags/ca.svg" width="18" alt=""> Mario Picariello</td><td>5</td>
 </tr>
 </tbody>
 </table>

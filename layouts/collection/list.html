@@ -1,0 +1,77 @@
+{{/*
+  Collection: the Collection home (/collection/) and each club page (/collection/<club>/).
+  Club pages are made by content/collection/_content.gotmpl and carry params.club.
+*/}}
+{{ define "content" }}
+{{ partial "collection/assets.html" . }}
+{{ partial "collection/toolbar.html" . }}
+
+{{- with .Params.club }}
+{{- /* ---------- Club page ---------- */ -}}
+{{- $cc := partial "collection/club-cards.html" . -}}
+{{- $club := $cc.club -}}
+<div class="cc-page" style="--club-colour: {{ $club.colour | safeCSS }}">
+  <p class="cc-back"><a href="{{ "collection/" | relURL }}">← Collection</a></p>
+
+  <div class="cc-club-head">
+    <img src="{{ $club.logo | relURL }}" alt="" width="64" height="64">
+    <div>
+      <h1 class="cc-title">{{ $club.name }}</h1>
+      <p class="cc-progress" data-progress="{{ delimit $cc.ids " " }}"><span data-owned>0</span> / {{ len $cc.ids }} cards</p>
+    </div>
+    <a class="cc-wiki-link" href="{{ $club.page | relURL }}">Club page on the wiki →</a>
+  </div>
+  <span class="cc-bar cc-bar--page"><span class="cc-bar__fill" data-progress-bar="{{ delimit $cc.ids " " }}"></span></span>
+
+  <h2 class="cc-h2">Club</h2>
+  <div class="cc-grid">
+    {{- range $cc.top }}
+    {{ partial "collection/slot.html" . }}
+    {{- end }}
+  </div>
+
+  <h2 class="cc-h2">Seasons</h2>
+  <div class="cc-binders">
+    {{- range $cc.seasons }}
+    {{- $ids := slice }}{{ range .cards }}{{ $ids = $ids | append .id }}{{ end }}
+    {{- $season := index .cards 0 }}
+    <a class="cc-binder-tile cc-binder-tile--{{ $season.rarity }}" href="{{ printf "collection/%s/%s/" $club.id .year | relURL }}">
+      <span class="cc-binder-tile__year">{{ .year }}</span>
+      <span class="cc-binder-tile__meta">{{ (index $season.stats 0).value }} in La Ligue</span>
+      <span class="cc-tile-progress">
+        <span class="cc-progress" data-progress="{{ delimit $ids " " }}"><span data-owned>0</span> / {{ len $ids }}</span>
+        <span class="cc-bar"><span class="cc-bar__fill" data-progress-bar="{{ delimit $ids " " }}"></span></span>
+      </span>
+    </a>
+    {{- end }}
+  </div>
+</div>
+
+{{- else }}
+{{- /* ---------- Collection home ---------- */ -}}
+{{- $clubs := slice -}}
+{{- range $id, $_ := site.Data.collection_clubs }}{{ $clubs = $clubs | append (partial "collection/club-cards.html" $id) }}{{ end -}}
+{{- $all := slice }}{{ range $clubs }}{{ $all = $all | append .ids }}{{ end -}}
+<div class="cc-page">
+  <h1 class="cc-title">Collection</h1>
+  <p class="cc-intro">Open packs and collect cards of every club, season and player in La Ligue.</p>
+  <div class="cc-page-progress">
+    <p class="cc-progress" data-progress="{{ delimit $all " " }}"><span data-owned>0</span> / {{ len $all }} cards collected</p>
+    <span class="cc-bar cc-bar--page"><span class="cc-bar__fill" data-progress-bar="{{ delimit $all " " }}"></span></span>
+  </div>
+
+  <div class="cc-club-tiles">
+    {{- range sort $clubs "club.name" }}
+    <a class="cc-club-tile" href="{{ printf "collection/%s/" .club.id | relURL }}" style="--club-colour: {{ .club.colour | safeCSS }}">
+      <img src="{{ .club.logo | relURL }}" alt="" width="48" height="48">
+      <span class="cc-club-tile__name">{{ .club.name }}</span>
+      <span class="cc-tile-progress">
+        <span class="cc-progress" data-progress="{{ delimit .ids " " }}"><span data-owned>0</span> / {{ len .ids }}</span>
+        <span class="cc-bar"><span class="cc-bar__fill" data-progress-bar="{{ delimit .ids " " }}"></span></span>
+      </span>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
+{{ end }}
