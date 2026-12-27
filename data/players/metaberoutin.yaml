@@ -129,7 +129,7 @@
   born: 2001-07-09
   origin: "academy"
   seasons:
-    - { year: 2023, card: 14, number: 11, apps: 4, position: LM, goals: 0, assists: 0 }
+    - { year: 2023, card: 14, number: 11, apps: 3, position: LM, goals: 0, assists: 0 }
     - { year: 2024, card: 13, number: 38, apps: 16, position: LM, goals: 2, assists: 0 }
 
 - id: loic-esnault

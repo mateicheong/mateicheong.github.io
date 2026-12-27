@@ -128,7 +128,7 @@
   born: 2003-10-03
   origin: "academy"
   seasons:
-    - { year: 2023, card: 14, number: 31, apps: 13, position: RM, goals: 3, assists: 1 }
+    - { year: 2023, card: 14, number: 31, apps: 12, position: RM, goals: 2, assists: 0 }
 
 - id: hugo-aubert
   name: "Hugo Aubert"

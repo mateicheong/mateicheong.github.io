@@ -47,7 +47,7 @@
   born: 2002-09-14
   origin: "academy"
   seasons:
-    - { year: 2023, card: 5, number: 33, apps: 6, position: RB, goals: 1, assists: 0 }
+    - { year: 2023, card: 5, number: 33, apps: 5, position: RB, goals: 1, assists: 0 }
     - { year: 2024, card: 9, number: 50, apps: 13, position: RB, goals: 2, assists: 0 }
     - { year: 2025, card: 6, number: 31, apps: 32, position: RB, goals: 4, assists: 2 }
 

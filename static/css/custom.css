@@ -1270,6 +1270,14 @@ html[data-theme="dark"] .squad-table--cs-chateauguay th {
     color: #ffffff;
 }
 
+/* Squad tables: goals and assists columns (2026 on) */
+.sortable-squad th:nth-child(8),
+.sortable-squad td:nth-child(8),
+.sortable-squad th:nth-child(9),
+.sortable-squad td:nth-child(9) {
+    text-align: center;
+}
+
 /* Friendlies: grid rows so (1,2,6) hug; (3,5) fill; (4) fixed */
 .friendlies-table {
     width: 100%;
@@ -1340,6 +1348,23 @@ html[data-theme="dark"] .squad-table--cs-chateauguay th {
     .friendlies-table.friendlies-table--5col tbody {
         width: max-content;
         grid-template-columns: max-content max-content 4.25rem max-content max-content;
+    }
+}
+
+/* Tablets and laptops: the page column is too narrow for one line, so long team and city names wrap instead of overlapping. */
+@media screen and (min-width: 48.01rem) and (max-width: 112rem) {
+    .friendlies-table tbody {
+        column-gap: 0.4rem;
+        grid-template-columns: fit-content(7.5rem) max-content minmax(min-content, 1fr) 4.75rem minmax(min-content, 1fr) fit-content(11.25rem);
+    }
+
+    .friendlies-table.friendlies-table--5col tbody {
+        grid-template-columns: max-content minmax(min-content, 1fr) 4.75rem minmax(min-content, 1fr) fit-content(11.25rem);
+    }
+
+    .friendlies-table td:not(.match-score) {
+        line-height: 1.3;
+        white-space: normal;
     }
 }
 

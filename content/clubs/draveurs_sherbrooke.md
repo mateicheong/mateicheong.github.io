@@ -46,7 +46,7 @@ In September 2022, tryouts were held to draft the team for the inaugural season.
 In their inaugural season of 2023, the club's early performance saw Head Coach Chris Robers get sacked after 2 wins in the club's first 11 games. For the second half of the season, the club's form turned around, landing them the 7th position at the end of the season.
 
 ## Stadium
-The club trains and plays on the university's multisport field. Following the creation of the club, the stadium was expanded from a capacity of 3359 to 12,500. The field has natural grass.
+The club trains and plays on the university's multisport field. Following the creation of the club, the stadium was expanded from a capacity of 3,359 to 12,500. The field has natural grass.
 
 ## Players & Staff
 #### First team squad
