@@ -362,6 +362,11 @@ html[data-theme="dark"] .infobox {
     gap: 0.5rem;
 }
 
+/* Club pages: "Players & Staff" starts below the infobox, so the squad tables never run over it */
+h2:has(+ h4 + .squad-grid) {
+    clear: right;
+}
+
 /* Year-by-year stats: single wide table spans full content width */
 .year-by-year-table.squad-grid {
     grid-template-columns: 1fr;
@@ -2654,4 +2659,156 @@ html[data-theme="dark"] .club-position-chart--cs-chateauguay .club-position-char
   line-height: 1.2;
   color: #aaa;
   cursor: pointer;
+}
+
+/* Season pages: "Players by nationality" (the Coupe pages use .cup-league-bar on its own) */
+.cup-league-bar.nationality-bar {
+    padding: 0;
+    margin-bottom: 1.25rem;
+    background: none;
+    border: 0;
+}
+
+.nationality-table {
+    width: 100%;
+}
+
+.nationality-table td {
+    vertical-align: middle;
+}
+
+.nationality-table .top-scorers-table__player {
+    width: 100%;
+}
+
+.nationality-table__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+    gap: 0.4rem 1rem;
+}
+
+@media screen and (max-width: 36rem) {
+    .nationality-table__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem 0.9rem;
+    }
+
+    .nationality-table__list span {
+        white-space: nowrap;
+    }
+}
+
+/* Homepage footer (its text is "footer" in content/_index.md) */
+footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    color: var(--color-text);
+    text-decoration: underline;
+}
+
+/* About page */
+.about-crests {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 1.1rem 0.9rem;
+    align-items: center;
+    margin: 1.75rem 0;
+}
+
+.about-crests img {
+    display: block;
+    width: 100%;
+    height: 3.25rem;
+    margin: 0;
+    object-fit: contain;
+}
+
+.about-letter {
+    padding: 2.5rem 3.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+.about-letter p {
+    margin: 0 0 1.1rem;
+    line-height: 1.7;
+}
+
+.about-letter .about-letter__date,
+.about-letter .about-letter__sign {
+    text-align: right;
+}
+
+.about-letter .about-letter__date {
+    margin-bottom: 1.75rem;
+    font-size: 0.875rem;
+}
+
+.about-letter .about-letter__note {
+    margin: 2rem 0 0;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.8125rem;
+    color: var(--color-text-footer);
+}
+
+@media screen and (max-width: 36rem) {
+    .about-crests {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .about-letter {
+        padding: 1.5rem 1.25rem;
+    }
+}
+
+/* About page: email tooltip on the signature (hover, tap or keyboard focus) */
+.about-tip {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+    text-decoration: underline dotted;
+    text-decoration-color: var(--color-text-footer);
+    text-underline-offset: 0.25em;
+}
+
+.about-tip__box {
+    position: absolute;
+    right: calc(100% + 0.6rem);
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0.35rem 0.7rem;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background: #1c1816;
+    color: #ededed;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: text;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.15s ease, visibility 0.15s;
+}
+
+/* keeps the tooltip open while the mouse crosses the gap to it */
+.about-tip__box::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 100%;
+    width: 0.7rem;
+}
+
+.about-tip:hover .about-tip__box,
+.about-tip:focus .about-tip__box,
+.about-tip:focus-within .about-tip__box {
+    visibility: visible;
+    opacity: 1;
 }

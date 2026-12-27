@@ -21,7 +21,7 @@ aliases:
 <tr><th>Capacity</th><td>12,500</td></tr>
 <tr><th>Owner</th><td>Université Sherbrooke</td></tr>
 <tr><th>Chairman</th><td>Olivier Loiselle</td></tr>
-<tr><th>Head Coach</th><td>Vacant</td></tr>
+<tr><th>Head Coach</th><td>Nicky Long</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -29,7 +29,7 @@ aliases:
 {{< club_kit "draveurs_away.png" "Draveurs de Sherbrooke away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/draveurs_sherbrooke/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/draveurs_sherbrooke/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -58,12 +58,16 @@ The club trains and plays on the university's multisport field. Following the cr
 <tbody>
 <tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Li Ming</td></tr>
 <tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Adam Firth</td></tr>
-<tr><td>4</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Corentin Müllender</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Danny Denton</td></tr>
 <tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Armand Salmon</td></tr>
 <tr><td>6</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Miklós Németh</td></tr>
 <tr><td>7</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Alfonso Fabbrizzi</td></tr>
 <tr><td>8</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Darwin Aguiar</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan Downes</td></tr>
 <tr><td>10</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Diego Comas</td></tr>
+<tr><td>30</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrew Praught</td></tr>
+<tr><td>31</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roy Pusic</td></tr>
+<tr><td>32</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Corentin Müllender</td></tr>
 </tbody>
 </table>
 
@@ -72,13 +76,18 @@ The club trains and plays on the university's multisport field. Following the cr
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>31</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rob White</td></tr>
-<tr><td>32</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Iván Prieto</td></tr>
-<tr><td>34</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brian Anderson</td></tr>
-<tr><td>35</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brima Kargbo</td></tr>
-<tr><td>36</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrea Aiello</td></tr>
-<tr><td>38</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Žarko Stojić</td></tr>
-<tr><td>41</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jeff López</td></tr>
+<tr><td>33</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Iván Prieto</td></tr>
+<tr><td>34</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rob White</td></tr>
+<tr><td>35</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brian Anderson</td></tr>
+<tr><td>36</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Uroš Miletić</td></tr>
+<tr><td>37</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Esteban Baudouin</td></tr>
+<tr><td>38</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Emanuele Venturini</td></tr>
+<tr><td>41</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Denis Sivac</td></tr>
+<tr><td>42</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jeff López</td></tr>
+<tr><td>44</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Danny Tierney</td></tr>
+<tr><td>45</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Curtis Hart</td></tr>
+<tr><td>46</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Márcio André</td></tr>
+<tr><td>47</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Christian Poulain</td></tr>
 </tbody>
 </table>
 </div>
@@ -103,6 +112,7 @@ The club trains and plays on the university's multisport field. Following the cr
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
+<tr><td>Nicky Long</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>November 1, 2025 - Present</td><td>36</td><td>20</td><td>6</td><td>10</td><td>55%</td></tr>
 <tr><td>Raphaël Roy</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 17, 2023 - October 11, 2025</td><td>92</td><td>37</td><td>26</td><td>29</td><td>40%</td></tr>
 <tr><td>Chris Robers</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 6, 2023 - May 24, 2023</td><td>11</td><td>2</td><td>3</td><td>6</td><td>18%</td></tr>
 </tbody>
@@ -155,6 +165,11 @@ The club trains and plays on the university's multisport field. Following the cr
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>13</td><td>8</td><td>13</td><td>43</td><td>40</td><td>+3</td><td>47</td><td>9th</td><td>QF</td><td>—</td><td>QF</td>
   <td>—</td><td>10,964</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Miklós Németh</td><td>9</td>
 </tr>
+<tr>
+  <td><a href="/clubs/draveurs_sherbrooke/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>19</td><td>6</td><td>9</td><td>52</td><td>31</td><td>+21</td><td>63</td><td>4th</td><td>QF</td><td>—</td><td>—</td>
+  <td>—</td><td>11,248</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Brian Anderson</td><td>13</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -163,4 +178,5 @@ The club trains and plays on the university's multisport field. Following the cr
 2023,7
 2024,5
 2025,9
+2026,4
 {{< /club_position_chart >}}

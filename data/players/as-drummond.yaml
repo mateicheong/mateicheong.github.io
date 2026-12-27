@@ -62,7 +62,7 @@
 - id: josh-young
   name: "Josh Young"
   nationality: ca
-  born: 1997-02-02
+  born: 1997-02-03
   origin: "academy"
   seasons:
     - { year: 2023, card: 7, number: , apps: 4, position: LB, goals: 0, assists: 0 }
@@ -84,6 +84,7 @@
     - { year: 2023, card: 9, number: 11, apps: 31, position: CAM, nationality: ca, goals: 5, assists: 6 }
     - { year: 2024, card: 8, number: 10, apps: 33, position: CAM, nationality: ca, goals: 8, assists: 6 }
     - { year: 2025, card: 10, number: 9, apps: 23, position: CAM, goals: 3, assists: 4 }
+    - { year: 2026, card: 14, number: 30, apps: 32, position: CAM, goals: 5, assists: 9 }
 
 - id: lewis-baldwin
   name: "Lewis Baldwin"
@@ -104,6 +105,7 @@
     - { year: 2023, card: 11, number: 32, apps: 30, position: RM, goals: 2, assists: 1 }
     - { year: 2024, card: 10, number: 34, apps: 31, position: RM, goals: 3, assists: 2 }
     - { year: 2025, card: 8, number: 7, apps: 30, position: RM, goals: 5, assists: 2 }
+    - { year: 2026, card: 12, number: 7, apps: 31, position: RM, goals: 6, assists: 5 }
 
 - id: dornell-lewis
   name: "Dornell Lewis"
@@ -114,6 +116,7 @@
     - { year: 2023, card: 12, number: 33, apps: 26, position: LM, goals: 1, assists: 3 }
     - { year: 2024, card: 12, number: 37, apps: 32, position: LM, goals: 2, assists: 0 }
     - { year: 2025, card: 15, number: 10, apps: 34, position: LW, goals: 3, assists: 3 }
+    - { year: 2026, card: 24, number: 12, apps: 30, position: LW, goals: 0, assists: 2 }
 
 - id: lenny-smith
   name: "Lenny Smith"
@@ -133,6 +136,7 @@
     - { year: 2023, card: 14, number: 41, apps: 29, position: CAM, goals: 1, assists: 2 }
     - { year: 2024, card: 14, number: 40, apps: 33, position: CAM, goals: 3, assists: 5 }
     - { year: 2025, card: 7, number: 6, apps: 33, position: CAM, goals: 2, assists: 6 }
+    - { year: 2026, card: 11, number: 6, apps: 29, position: CAM, goals: 4, assists: 7 }
 
 - id: fabien-etcheberry
   name: "Fabien Etcheberry"
@@ -143,6 +147,7 @@
     - { year: 2023, card: 15, number: 42, apps: 33, position: DM, goals: 1, assists: 6 }
     - { year: 2024, card: 15, number: 41, apps: 25, position: CDM, goals: 0, assists: 0 }
     - { year: 2025, card: 14, number: , apps: 4, position: CDM, goals: 0, assists: 0 }
+    - { year: 2026, card: 19, number: , apps: 15, position: CDM, goals: 0, assists: 1 }
 
 - id: mika-valtonen
   name: "Mika Valtonen"
@@ -235,6 +240,7 @@
   seasons:
     - { year: 2024, card: 13, number: 38, apps: 32, position: RM, goals: 2, assists: 1 }
     - { year: 2025, card: 12, number: 31, apps: 7, position: RM, goals: 1, assists: 2 }
+    - { year: 2026, card: 21, number: , apps: 2, position: RM, goals: 1, assists: 1 }
 
 - id: rayan-levy
   name: "Rayan Levy"
@@ -275,6 +281,7 @@
   origin: "Westchester Flames"
   seasons:
     - { year: 2025, card: 4, number: 5, apps: 15, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 5, number: 33, apps: 34, position: CB, goals: 1, assists: 1 }
 
 - id: marko-vugrinec
   name: "Marko Vugrinec"
@@ -283,6 +290,7 @@
   origin: "Carolina Core"
   seasons:
     - { year: 2025, card: 5, number: 32, apps: 31, position: RB, goals: 4, assists: 1 }
+    - { year: 2026, card: 9, number: , apps: 2, position: RB, goals: 0, assists: 0 }
 
 - id: oliver-stevens
   name: "Oliver Stevens"
@@ -291,6 +299,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 6, number: 33, apps: 31, position: CB, goals: 1, assists: 2 }
+    - { year: 2026, card: 7, number: 35, apps: 15, position: CB, goals: 2, assists: 2 }
 
 - id: david-rowley
   name: "David Rowley"
@@ -307,6 +316,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 13, number: , apps: 16, position: CDM, goals: 0, assists: 0 }
+    - { year: 2026, card: 20, number: , apps: 5, position: CDM, goals: 0, assists: 1 }
 
 - id: mario-picariello
   name: "Mario Picariello"
@@ -315,6 +325,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 16, number: 35, apps: 32, position: ST, goals: 5, assists: 3 }
+    - { year: 2026, card: 25, number: 39, apps: 9, position: ST, goals: 2, assists: 0 }
 
 - id: luke-stewart
   name: "Luke Stewart"
@@ -323,6 +334,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 17, number: 36, apps: 29, position: LW, goals: 4, assists: 1 }
+    - { year: 2026, card: 27, number: , apps: 2, position: LW, goals: 0, assists: 0 }
 
 - id: juan-tena
   name: "Juan Tena"
@@ -331,6 +343,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 18, number: 37, apps: 24, position: RW, goals: 1, assists: 0 }
+    - { year: 2026, card: 26, number: 40, apps: 4, position: RW, goals: 0, assists: 0 }
 
 - id: tony-schreuder
   name: "Tony Schreuder"
@@ -339,3 +352,115 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 19, number: 39, apps: 31, position: ST, goals: 4, assists: 0 }
+
+- id: philipp-blass
+  name: "Philipp Blaß"
+  nationality: ca
+  born: 2009-03-17
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 1, number: 1, apps: 28, position: GK, clean_sheets: 12 }
+
+- id: richie-bradbury
+  name: "Richie Bradbury"
+  nationality: ca
+  born: 2001-11-09
+  origin: "Locomotive"
+  seasons:
+    - { year: 2026, card: 2, number: 13, apps: 8, position: GK, clean_sheets: 3 }
+
+- id: louis-pineau
+  name: "Louis Pineau"
+  nationality: ca
+  born: 2007-01-26
+  origin: "Albany Rush"
+  seasons:
+    - { year: 2026, card: 3, number: 2, apps: 11, position: CB, goals: 0, assists: 1 }
+
+- id: jamie-gibbs
+  name: "Jamie Gibbs"
+  nationality: ca
+  born: 2007-08-17
+  origin: "Deux-Rives"
+  seasons:
+    - { year: 2026, card: 4, number: 5, apps: 28, position: CB, goals: 2, assists: 0 }
+
+- id: nathan-wright
+  name: "Nathan Wright"
+  nationality: ca
+  born: 2007-08-11
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 6, number: 34, apps: 17, position: CB, goals: 0, assists: 1 }
+
+- id: dylan-coulson
+  name: "Dylan Coulson"
+  nationality: ca
+  born: 2009-07-29
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 8, number: 37, apps: 29, position: LB, goals: 0, assists: 0 }
+
+- id: liam-edwards
+  name: "Liam Edwards"
+  nationality: ca
+  born: 2009-05-12
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 10, number: , apps: 1, position: CB, goals: 1, assists: 0 }
+
+- id: geoffrey-daguerre
+  name: "Geoffrey Daguerre"
+  nationality: ca
+  born: 1998-12-06
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2026, card: 13, number: 10, apps: 35, position: CM, goals: 4, assists: 2 }
+
+- id: jose-ferrer
+  name: "José Ferrer"
+  nationality: ca
+  born: 2007-01-29
+  origin: "Dayton Dutch Lions"
+  seasons:
+    - { year: 2026, card: 15, number: 31, apps: 4, position: RM, goals: 0, assists: 0 }
+
+- id: diego-mejia
+  name: "Diego Mejía"
+  nationality: co
+  born: 2000-06-28
+  origin: "Petite-Bourgogne"
+  seasons:
+    - { year: 2026, card: 16, number: 32, apps: 26, position: CM, goals: 3, assists: 7 }
+
+- id: chris-burke
+  name: "Chris Burke"
+  nationality: ca
+  born: 1997-07-31
+  origin: "Locomotive"
+  seasons:
+    - { year: 2026, card: 17, number: 36, apps: 4, position: LM, goals: 1, assists: 2 }
+
+- id: jose-alfredo-gomez
+  name: "José Alfredo Gómez"
+  nationality: ca
+  born: 2007-08-06
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 18, number: 38, apps: 18, position: LM, goals: 0, assists: 0 }
+
+- id: teriq-williams
+  name: "Teriq Williams"
+  nationality: bb
+  born: 1999-12-24
+  origin: "Locomotive"
+  seasons:
+    - { year: 2026, card: 22, number: 9, apps: 31, position: ST, goals: 14, assists: 1 }
+
+- id: rui-santos
+  name: "Rui Santos"
+  nationality: ca
+  born: 1997-12-30
+  origin: "Locomotive"
+  seasons:
+    - { year: 2026, card: 23, number: 11, apps: 36, position: ST, goals: 4, assists: 2 }

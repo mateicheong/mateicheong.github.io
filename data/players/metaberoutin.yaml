@@ -16,6 +16,7 @@
     - { year: 2023, card: 1, number: 30, apps: 26, position: GK, clean_sheets: 6 }
     - { year: 2024, card: 2, number: 30, apps: 3, position: GK, clean_sheets: 1 }
     - { year: 2025, card: 1, number: 30, apps: 34, position: GK, clean_sheets: 13 }
+    - { year: 2026, card: 1, number: 1, apps: 33, position: GK, clean_sheets: 11 }
 
 - id: joseph-adams
   name: "Joseph Adams"
@@ -42,6 +43,7 @@
     - { year: 2023, card: 4, number: 32, apps: 29, position: RB, goals: 0, assists: 0 }
     - { year: 2024, card: 4, number: 33, apps: 34, position: LB, goals: 1, assists: 1 }
     - { year: 2025, card: 6, number: 35, apps: 18, position: LB, goals: 0, assists: 5 }
+    - { year: 2026, card: 7, number: 36, apps: 21, position: LB, goals: 0, assists: 3 }
 
 - id: christian-maistrello
   name: "Christian Maistrello"
@@ -122,6 +124,7 @@
     - { year: 2023, card: 13, number: 8, apps: 30, position: CAM, goals: 1, assists: 0 }
     - { year: 2024, card: 9, number: 8, apps: 20, position: CAM, goals: 1, assists: 1 }
     - { year: 2025, card: 11, number: 8, apps: 31, position: CAM, goals: 1, assists: 2 }
+    - { year: 2026, card: 20, number: 39, apps: 23, position: CAM, goals: 1, assists: 1 }
 
 - id: benjamin-kuiper
   name: "Benjamin Kuiper"
@@ -141,6 +144,7 @@
     - { year: 2023, card: 15, number: 31, apps: 33, position: RM, goals: 1, assists: 9 }
     - { year: 2024, card: 18, number: 11, apps: 32, position: RW, goals: 4, assists: 11 }
     - { year: 2025, card: 19, number: 7, apps: 26, position: RW, goals: 2, assists: 8 }
+    - { year: 2026, card: 33, number: 34, apps: 29, position: RW, goals: 0, assists: 12 }
 
 - id: kyle-angell
   name: "Kyle Angell"
@@ -171,6 +175,7 @@
     - { year: 2023, card: 18, number: 36, apps: 18, position: CDM, goals: 0, assists: 2 }
     - { year: 2024, card: 12, number: 36, apps: 31, position: CDM, goals: 1, assists: 7 }
     - { year: 2025, card: 10, number: 6, apps: 30, position: CM, goals: 1, assists: 6 }
+    - { year: 2026, card: 25, number: , apps: 15, position: CM, goals: 0, assists: 6 }
 
 - id: michael-conan
   name: "Michael Conan"
@@ -179,6 +184,7 @@
   origin: "academy"
   seasons:
     - { year: 2023, card: 19, number: 41, apps: 9, position: LM, goals: 0, assists: 0 }
+    - { year: 2026, card: 22, number: , apps: 2, position: LM, goals: 0, assists: 0 }
 
 - id: alpha-diaby
   name: "Alpha Diaby"
@@ -195,6 +201,7 @@
   origin: "academy"
   seasons:
     - { year: 2023, card: 21, number: , apps: 15, position: CAM, goals: 2, assists: 4 }
+    - { year: 2026, card: 16, number: 10, apps: 7, position: CAM, goals: 2, assists: 1 }
 
 - id: matheo-beretti
   name: "Matheo Beretti"
@@ -232,7 +239,7 @@
 - id: leo-lamy
   name: "Léo Lamy"
   nationality: ca
-  born: 1999-02-08
+  born: 1999-08-02
   origin: "academy"
   seasons:
     - { year: 2023, card: 26, number: , apps: 13, position: RW, goals: 1, assists: 1 }
@@ -262,13 +269,14 @@
     - { year: 2024, card: 7, number: 47, apps: 9, position: CB, goals: 0, assists: 0 }
 
 - id: nial-hall
-  name: "Nial Hall"
+  name: "Niall Hall"
   nationality: ca
   born: 2007-06-19
   origin: "academy"
   seasons:
     - { year: 2024, card: 14, number: 41, apps: 28, position: CDM, goals: 1, assists: 0 }
     - { year: 2025, card: 15, number: 39, apps: 26, position: CDM, goals: 1, assists: 0 }
+    - { year: 2026, card: 27, number: , apps: 3, position: CDM, goals: 0, assists: 0 }
 
 - id: edgar-huerta
   name: "Edgar Huerta"
@@ -286,6 +294,7 @@
   seasons:
     - { year: 2024, card: 17, number: 10, apps: 14, position: ST, goals: 9, assists: 0 }
     - { year: 2025, card: 21, number: 10, apps: 35, position: ST, goals: 18, assists: 2 }
+    - { year: 2026, card: 31, number: 31, apps: 31, position: ST, goals: 8, assists: 1 }
 
 - id: nicolas-fleuriau-chateau
   name: "Nicolas Fleuriau Chateau"
@@ -303,6 +312,7 @@
   seasons:
     - { year: 2024, card: 20, number: 31, apps: 30, position: LW, goals: 1, assists: 5 }
     - { year: 2025, card: 13, number: 32, apps: 26, position: LM, goals: 0, assists: 4 }
+    - { year: 2026, card: 18, number: 30, apps: 31, position: LM, goals: 2, assists: 3 }
 
 - id: gauthier-aubert
   name: "Gauthier Aubert"
@@ -312,6 +322,7 @@
   seasons:
     - { year: 2024, card: 22, number: 44, apps: 5, position: RW, goals: 0, assists: 2 }
     - { year: 2025, card: 25, number: 41, apps: 11, position: RW, goals: 2, assists: 1 }
+    - { year: 2026, card: 32, number: 33, apps: 31, position: RW, goals: 5, assists: 4 }
 
 - id: samuel-ansah
   name: "Samuel Ansah"
@@ -336,6 +347,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2025, card: 4, number: 5, apps: 33, position: LB, goals: 0, assists: 1 }
+    - { year: 2026, card: 13, number: , apps: 1, position: LB, goals: 0, assists: 0 }
 
 - id: cedric-castillo
   name: "Cédric Castillo"
@@ -344,14 +356,16 @@
   origin: "Belenenses"
   seasons:
     - { year: 2025, card: 5, number: 13, apps: 14, position: CB, goals: 3, assists: 0 }
+    - { year: 2026, card: 4, number: 4, apps: 25, position: CB, goals: 2, assists: 0 }
 
 - id: tony-turkalj
-  name: "Tony Turkalj"
+  name: "Toni Turkalj"
   nationality: ca
   born: 1999-04-17
   origin: "CF Saint-Jean"
   seasons:
     - { year: 2025, card: 7, number: 37, apps: 33, position: RB, goals: 0, assists: 1 }
+    - { year: 2026, card: 14, number: , apps: 2, position: RB, goals: 0, assists: 0 }
 
 - id: milos-velickovic
   name: "Miloš Veličković"
@@ -360,6 +374,7 @@
   origin: "Lévis"
   seasons:
     - { year: 2025, card: 12, number: 12, apps: 16, position: CDM, goals: 0, assists: 0 }
+    - { year: 2026, card: 17, number: 14, apps: 33, position: CDM, goals: 2, assists: 5 }
 
 - id: ivica-beganovic
   name: "Ivica Beganovic"
@@ -376,6 +391,7 @@
   origin: "South Carolina United Bantams"
   seasons:
     - { year: 2025, card: 18, number: 45, apps: 3, position: CAM, goals: 0, assists: 1 }
+    - { year: 2026, card: 26, number: , apps: 5, position: CAM, goals: 1, assists: 0 }
 
 - id: nicola-domeniconi
   name: "Nicola Domeniconi"
@@ -384,6 +400,7 @@
   origin: "Plymouth Argyle"
   seasons:
     - { year: 2025, card: 20, number: 9, apps: 31, position: ST, goals: 7, assists: 2 }
+    - { year: 2026, card: 28, number: 9, apps: 28, position: ST, goals: 11, assists: 4 }
 
 - id: russell-diallo
   name: "Russell Diallo"
@@ -392,6 +409,7 @@
   origin: "Cavalry FC"
   seasons:
     - { year: 2025, card: 22, number: 11, apps: 11, position: ST, goals: 3, assists: 0 }
+    - { year: 2026, card: 30, number: 12, apps: 33, position: ST, goals: 14, assists: 3 }
 
 - id: roy-pusic
   name: "Roy Pusic"
@@ -408,3 +426,123 @@
   origin: "Petite-Bourgogne"
   seasons:
     - { year: 2025, card: 24, number: 34, apps: 27, position: ST, goals: 5, assists: 0 }
+
+- id: stephen-daniel
+  name: "Stephen Daniel"
+  nationality: ca
+  born: 2003-04-09
+  origin: "Pacific FC"
+  seasons:
+    - { year: 2026, card: 2, number: 13, apps: 8, position: GK, clean_sheets: 1 }
+
+- id: nicolas-dubuc
+  name: "Nicolas Dubuc"
+  nationality: ca
+  born: 2007-08-11
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2026, card: 3, number: 3, apps: 13, position: LB, goals: 0, assists: 1 }
+
+- id: jon-lacey
+  name: "Jon Lacey"
+  nationality: ca
+  born: 2007-07-04
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2026, card: 5, number: 6, apps: 30, position: CB, goals: 0, assists: 1 }
+
+- id: alessandro-bosch
+  name: "Alessandro Bosch"
+  nationality: ca
+  born: 2007-02-05
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2026, card: 6, number: 32, apps: 31, position: RB, goals: 0, assists: 2 }
+
+- id: neville-hook
+  name: "Neville Hook"
+  nationality: ca
+  born: 2007-12-04
+  origin: "Reading United"
+  seasons:
+    - { year: 2026, card: 8, number: 37, apps: 7, position: CB, goals: 1, assists: 0 }
+
+- id: szymon-wosz
+  name: "Szymon Wosz"
+  nationality: ca
+  born: 2007-09-29
+  origin: "Oly Town FC"
+  seasons:
+    - { year: 2026, card: 9, number: 40, apps: 7, position: CB, goals: 1, assists: 1 }
+
+- id: mark-goss
+  name: "Mark Goss"
+  nationality: ca
+  born: 2009-01-22
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 10, number: 44, apps: 4, position: CB, goals: 0, assists: 0 }
+
+- id: daniel-stepien
+  name: "Daniel Stępień"
+  nationality: ca
+  born: 2007-09-18
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 11, number: , apps: 4, position: CB, goals: 0, assists: 0 }
+
+- id: jayden-dobson
+  name: "Jayden Dobson"
+  nationality: ca
+  born: 2008-02-09
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 12, number: , apps: 3, position: RB, goals: 0, assists: 0 }
+
+- id: ewan-chagnaud
+  name: "Ewan Chagnaud"
+  nationality: ca
+  born: 2007-01-06
+  origin: "Locomotive"
+  seasons:
+    - { year: 2026, card: 15, number: 7, apps: 15, position: CDM, goals: 1, assists: 1 }
+
+- id: charles-manyozo
+  name: "Charles Manyozo"
+  nationality: ca
+  born: 2009-12-11
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 19, number: 35, apps: 18, position: CM, goals: 0, assists: 1 }
+
+- id: gregg-gunn
+  name: "Gregg Gunn"
+  nationality: ca
+  born: 1998-07-28
+  origin: "Heidenheim"
+  seasons:
+    - { year: 2026, card: 21, number: 42, apps: 11, position: CAM, goals: 0, assists: 2 }
+
+- id: fabio-kinnear
+  name: "Fabio Kinnear"
+  nationality: ca
+  born: 2009-09-06
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 23, number: , apps: 3, position: CM, goals: 0, assists: 0 }
+
+- id: luis-vargas
+  name: "Luis Vargas"
+  nationality: ca
+  born: 2006-03-14
+  origin: "Rouyn-Noranda"
+  seasons:
+    - { year: 2026, card: 24, number: , apps: 2, position: CM, goals: 0, assists: 0 }
+
+- id: umberto-di-vincenzo
+  name: "Umberto Di Vincenzo"
+  nationality: ca
+  born: 1998-09-20
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2026, card: 29, number: 11, apps: 33, position: ST, goals: 15, assists: 4 }

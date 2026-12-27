@@ -26,7 +26,7 @@ url: /clubs/hawkesbury_united/
 {{< club_kit "hawkesbury_away.png" "Hawkesbury United away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/hawkesbury_united/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/hawkesbury_united/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -50,15 +50,20 @@ The club plays home matches at Robert Harley Stadium in Hawkesbury. Robert Harle
 </thead>
 <tbody>
 <tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Elvis Petrovic</td></tr>
-<tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Calum Bennett</td></tr>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Vladan Kostić</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Killian Thibert</td></tr>
+<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mattia Fioriti</td></tr>
+<tr><td>3</td><td>LB</td><td><img src="/images/flags/hk.svg" width="18"> HKG</td><td>Chau Chun Sing</td></tr>
+<tr><td>4</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tom Archer</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/pt.svg" width="18"> POR</td><td>Luís Valente</td></tr>
 <tr><td>6</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fernando Simões</td></tr>
-<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andy Stevenson</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ante Zilic</td></tr>
 <tr><td>10</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lucas Thalamy</td></tr>
 <tr><td>11</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Malo Huet</td></tr>
 <tr><td>12</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Patrick Blaikner</td></tr>
-<tr><td>14</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Michał Zientarski</td></tr>
+<tr><td>13</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Antonin Maisonnave</td></tr>
+<tr><td>15</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Killian Thibert</td></tr>
+<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ivan Milikić</td></tr>
+<tr><td>31</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Paulo Patrício</td></tr>
+<tr><td>32</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Thibaud Le Douarin</td></tr>
 </tbody>
 </table>
 
@@ -67,16 +72,20 @@ The club plays home matches at Robert Harley Stadium in Hawkesbury. Robert Harle
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>30</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marco Baumann</td></tr>
-<tr><td>31</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Paulo Patricio</td></tr>
-<tr><td>32</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrea Longhi</td></tr>
 <tr><td>33</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Alessandro Bruni</td></tr>
-<tr><td>34</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Thibaud Le Douarin</td></tr>
-<tr><td>35</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Regnier</td></tr>
-<tr><td>36</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Christ</td></tr>
-<tr><td>37</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ivan Milikić</td></tr>
-<tr><td>38</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Evan Gil</td></tr>
+<tr><td>34</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Christ</td></tr>
+<tr><td>35</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Vladan Kostić</td></tr>
+<tr><td>36</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tiago Oliveira</td></tr>
+<tr><td>37</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Evan Gil</td></tr>
+<tr><td>38</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Regnier</td></tr>
 <tr><td>39</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matthew Brown</td></tr>
+<tr><td>40</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lenny Roger</td></tr>
+<tr><td>41</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Holden</td></tr>
+<tr><td>43</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Patrick Lemoine</td></tr>
+<tr><td>44</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marco Baumann</td></tr>
+<tr><td>46</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mika Inkilä</td></tr>
+<tr><td>47</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Will Archer</td></tr>
+<tr><td>49</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ian Fitzsimons</td></tr>
 </tbody>
 </table>
 </div>
@@ -88,7 +97,8 @@ The club plays home matches at Robert Harley Stadium in Hawkesbury. Robert Harle
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2024-</td><td>Elvis Petrovic</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2026-</td><td>Lucas Thalamy</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2024-2026</td><td>Elvis Petrovic</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023-2024</td><td>Luigi Morbidoni</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 </tbody>
 </table>
@@ -102,7 +112,7 @@ The club plays home matches at Robert Harley Stadium in Hawkesbury. Robert Harle
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Luke Jones</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 16, 2025 - Present</td><td>36</td><td>10</td><td>8</td><td>18</td><td>27%</td></tr>
+<tr><td>Luke Jones</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 16, 2025 - Present</td><td>75</td><td>20</td><td>20</td><td>35</td><td>26%</td></tr>
 <tr><td>Hugo Peron</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>November 7, 2023 - December 31, 2024</td><td>35</td><td>8</td><td>10</td><td>17</td><td>22%</td></tr>
 <tr><td>Daniel Thompson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 12, 2023 - October 7, 2023</td><td>18</td><td>3</td><td>5</td><td>10</td><td>16%</td></tr>
 <tr><td>Henri Schweitzer</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 5, 2023 - May 24, 2023</td><td>11</td><td>1</td><td>5</td><td>5</td><td>9%</td></tr>
@@ -156,6 +166,11 @@ The club plays home matches at Robert Harley Stadium in Hawkesbury. Robert Harle
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>9</td><td>8</td><td>17</td><td>35</td><td>52</td><td>-17</td><td>35</td><td>16th</td><td>R2</td><td>—</td><td>—</td>
   <td>—</td><td>3,380</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Andy Stevenson</td><td>13</td>
 </tr>
+<tr>
+  <td><a href="/clubs/hawkesbury_united/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>6</td><td>12</td><td>16</td><td>29</td><td>49</td><td>-20</td><td>30</td><td>15th</td><td>R-U</td><td>—</td><td>—</td>
+  <td>—</td><td>3,380</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Ante Zilic</td><td>10</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -164,4 +179,5 @@ The club plays home matches at Robert Harley Stadium in Hawkesbury. Robert Harle
 2023,18
 2024,16
 2025,16
+2026,15
 {{< /club_position_chart >}}

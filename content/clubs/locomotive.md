@@ -18,7 +18,7 @@ url: /clubs/locomotive/
 <tr><th>Stadium</th><td>Stade Desjardins</td></tr>
 <tr><th>Capacity</th><td>7,340</td></tr>
 <tr><th>Owner</th><td>Etienne Galmiche</td></tr>
-<tr><th>Head Coach</th><td>Danny Wilson</td></tr>
+<tr><th>Head Coach</th><td>Vacant</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -26,7 +26,7 @@ url: /clubs/locomotive/
 {{< club_kit "locomotive_away.png" "Locomotive away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/locomotive/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/locomotive/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -46,6 +46,8 @@ In January 2024, the $450K transfer of midfielder Jonathan Poulain to FC Metz in
 
 The 2025 season had Locomotive participating in five different competitions. This season was the first under new head coach Danny Wilson, who was appointed on December 30 2024, following Ilan Mercier’s departure to MLS side D.C. United at the end of the 2024 season. In April, Locomotive were presented La Supercoupe after a 2-0 win against Métabéroutin. In October, Locomotive were crowned La Ligue champions for a second season in a row. Danny Wilson became the second manager in history to win La Ligue in their first season.
 
+In December 2025, Danny Wilson left for MLS side Colorado Rapids and was replaced by Jérémy Deschamps. Much of the title-winning squad was also sold ahead of the 2026 season, with midfielder Bradley Wright joining Belgian side Union Saint-Gilloise for a club record $1.2M. Locomotive won their second La Supercoupe in a row with a 3-2 win against <a href="/clubs/lévis/">Lévis</a>, but finished 10th in La Ligue, their lowest finish yet. Deschamps was sacked on October 26, two days after the end of the season.
+
 ## Stadium
 The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium with a capacity of 7,340.
 
@@ -57,17 +59,18 @@ The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium wit
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Richie Bradbury</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lee Clarke</td></tr>
+<tr><td>2</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brandon Raynor</td></tr>
 <tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Petros Magakis</td></tr>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nemanja Hristić</td></tr>
-<tr><td>6</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Bruno Almeida</td></tr>
-<tr><td>7</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Darren Freeman</td></tr>
-<tr><td>8</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Christophe Clain</td></tr>
-<tr><td>9</td><td>ST</td><td><img src="/images/flags/bb.svg" width="18"> BRB</td><td>Teriq Williams</td></tr>
-<tr><td>10</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Serge Bouyer</td></tr>
-<tr><td>11</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Bradley Wright</td></tr>
-<tr><td>12</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joseph Giddings</td></tr>
-<tr><td>13</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Danilo Morales</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mike Finley</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ray Fernandes</td></tr>
+<tr><td>6</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Martin Marković</td></tr>
+<tr><td>7</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Keanan Kempf</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Emanuel Alhassan</td></tr>
+<tr><td>10</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Zlatko Dimitrijević</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nicolas Fleuriau Chateau</td></tr>
+<tr><td>12</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nemanja Hristić</td></tr>
+<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gennaro D'Amicis</td></tr>
 </tbody>
 </table>
 
@@ -76,17 +79,18 @@ The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium wit
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>14</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rui Santos</td></tr>
-<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gennaro D'Amicis</td></tr>
-<tr><td>32</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tomislav Musulin</td></tr>
-<tr><td>33</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marc Lefevre</td></tr>
-<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Florian Poulain</td></tr>
-<tr><td>35</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Chris Burke</td></tr>
-<tr><td>36</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ewan Chagnaud</td></tr>
-<tr><td>37</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Damian Mazur</td></tr>
-<tr><td>39</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rüdiger Kleine</td></tr>
-<tr><td>43</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lenny Renaud</td></tr>
-<tr><td>45</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jérémy Boyer</td></tr>
+<tr><td>31</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Danilo Morales</td></tr>
+<tr><td>32</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jean Pierre</td></tr>
+<tr><td>33</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rüdiger Kleine</td></tr>
+<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Damien Chalut Natal</td></tr>
+<tr><td>35</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Romain Aubert</td></tr>
+<tr><td>36</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Paul Kay</td></tr>
+<tr><td>37</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Calum Miles</td></tr>
+<tr><td>38</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Zhang Zilong</td></tr>
+<tr><td>39</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Morgan Graham</td></tr>
+<tr><td>40</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Chris Taylor</td></tr>
+<tr><td>41</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dan Brown</td></tr>
+<tr><td>42</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jan van Beek</td></tr>
 </tbody>
 </table>
 </div>
@@ -112,7 +116,8 @@ The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium wit
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Danny Wilson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>December 30, 2024 - Present</td><td>47</td><td>29</td><td>8</td><td>10</td><td>61%</td></tr>
+<tr><td>Jérémy Deschamps</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 11, 2026 - October 26, 2026</td><td>43</td><td>15</td><td>16</td><td>12</td><td>34%</td></tr>
+<tr><td>Danny Wilson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>December 30, 2024 - December 27, 2025</td><td>47</td><td>29</td><td>8</td><td>10</td><td>61%</td></tr>
 <tr><td>Ilan Mercier</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 6, 2023 - December 16, 2024</td><td>79</td><td>48</td><td>21</td><td>10</td><td>60%</td></tr>
 </tbody>
 </table>
@@ -138,8 +143,8 @@ The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium wit
 </tr>
   <tr>
 <td><a href="/competitions/la-supercoupe/">La Supercoupe</a></td>
-  <td>1</td>
-  <td>2025</td>
+  <td>2</td>
+  <td>2025, 2026</td>
 </tr>
 </tbody>
 </table>
@@ -190,6 +195,10 @@ The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium wit
   <td><a href="/clubs/locomotive/2025/">2025</a></td>
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>22</td><td>7</td><td>5</td><td>66</td><td>31</td><td>+35</td><td>73</td><td class="final-position--winner">1st</td><td>SF</td><td class="final-position--winner">Won</td><td>SF</td><td>R2</td><td>7,292</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Joseph Giddings<br><img src="/images/flags/ca.svg" width="18" alt=""> Rui Santos</td><td>14</td>
 </tr>
+<tr>
+  <td><a href="/clubs/locomotive/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>10</td><td>16</td><td>8</td><td>35</td><td>33</td><td>+2</td><td>46</td><td>10th</td><td>SF</td><td class="final-position--winner">Won</td><td>SF</td><td>—</td><td>7,312</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Nicolas Fleuriau Chateau<td>15</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -198,4 +207,5 @@ The club plays home matches at Stade Desjardins in Saint-Jérôme, a stadium wit
 2023,4
 2024,1
 2025,1
+2026,10
 {{< /club_position_chart >}}

@@ -20,7 +20,7 @@ aliases:
 <tr><th>Stadium</th><td>Stade Ernest-Lepage</td></tr>
 <tr><th>Capacity</th><td>5,870</td></tr>
 <tr><th>Owner</th><td>Michael Dubois</td></tr>
-<tr><th>Head Coach</th><td>Liam Lucas</td></tr>
+<tr><th>Head Coach</th><td>Elliot Lees</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -28,7 +28,7 @@ aliases:
 {{< club_kit "navigateurs_away.png" "Navigateurs de Rimouski away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/navigateurs_rimouski/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/navigateurs_rimouski/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -42,6 +42,8 @@ During their inaugural campaign, Rimouski parted ways with Head Coach Antonin Ma
 
 In 2024, the Navigateurs finished midtable at 9th with a goal difference of +1.
 
+Liam Lucas, who became head coach in June 2024, led the club to 6th in <a href="/clubs/navigateurs_rimouski/2025/">2025</a> before leaving at the end of the year. Under his successor Elliot Lees, Navigateurs finished 5th in <a href="/clubs/navigateurs_rimouski/2026/">2026</a>, the best finish in their history, and qualified for the Canadian Championship for the first time.
+
 ## Players & Staff
 #### First team squad
 <div class="squad-grid">
@@ -50,16 +52,18 @@ In 2024, the Navigateurs finished midtable at 9th with a goal difference of +1.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ahmed Pelletier</td></tr>
-<tr><td>3</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Eddy Roberton</td></tr>
+<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tom Weeks</td></tr>
+<tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gabriele Mungo</td></tr>
 <tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ross Wells</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rajee Salmon</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/jm.svg" width="18"> JAM</td><td>Rajee Salmon</td></tr>
 <tr><td>6</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Edvin Pepić</td></tr>
 <tr><td>7</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lucas Thuillier</td></tr>
 <tr><td>8</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Louis-Antoine Sauvage</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kevin Copeland</td></tr>
 <tr><td>11</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Benjamin Kuiper</td></tr>
-<tr><td>12</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamad Attye</td></tr>
-<tr><td>13</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gabriele Mungo</td></tr>
+<tr><td>12</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Alan Jackson</td></tr>
+<tr><td>13</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamad Attye</td></tr>
+<tr><td>16</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Freddie Williams</td></tr>
 </tbody>
 </table>
 
@@ -68,15 +72,18 @@ In 2024, the Navigateurs finished midtable at 9th with a goal difference of +1.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>14</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Alan Jackson</td></tr>
-<tr><td>22</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andy Burton</td></tr>
+<tr><td>18</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrew Mason</td></tr>
 <tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Josip Perković</td></tr>
-<tr><td>31</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Riccardo Lippiello</td></tr>
-<tr><td>32</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mael Andre</td></tr>
+<tr><td>31</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Robin Floch</td></tr>
+<tr><td>32</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mattia Fina</td></tr>
 <tr><td>33</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Guy Evans</td></tr>
-<tr><td>34</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mattia Fina</td></tr>
-<tr><td>35</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Steve McMahon</td></tr>
-<tr><td>36</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mattia Scardina</td></tr>
+<tr><td>34</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Cristiano Migliozzi</td></tr>
+<tr><td>35</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jakub Kasprzyk</td></tr>
+<tr><td>36</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Diogo Costa</td></tr>
+<tr><td>38</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mattia Scardina</td></tr>
+<tr><td>39</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Pascal Charron</td></tr>
+<tr><td>40</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ben Jones</td></tr>
+<tr><td>41</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Wang Long</td></tr>
 </tbody>
 </table>
 </div>
@@ -103,7 +110,8 @@ In 2024, the Navigateurs finished midtable at 9th with a goal difference of +1.
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Liam Lucas</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 11, 2024 - Present</td><td>58</td><td>27</td><td>10</td><td>21</td><td>46%</td></tr>
+<tr><td>Elliot Lees</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 18, 2026 - Present</td><td>37</td><td>17</td><td>11</td><td>9</td><td>45%</td></tr>
+<tr><td>Liam Lucas</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 11, 2024 - December 31, 2025</td><td>58</td><td>27</td><td>10</td><td>21</td><td>46%</td></tr>
 <tr><td>Marcel Villaume</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>July 17, 2023 - May 18, 2024</td><td>15</td><td>1</td><td>7</td><td>17</td><td>4%</td></tr>
 <tr><td>Antonin Mace</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 6, 2023 - June 17, 2023</td><td>16</td><td>3</td><td>7</td><td>6</td><td>18%</td></tr>
 </tbody>
@@ -153,8 +161,13 @@ In 2024, the Navigateurs finished midtable at 9th with a goal difference of +1.
 </tr>
 <tr>
   <td><a href="/clubs/navigateurs_rimouski/2025/">2025</a></td>
-  <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>16</td><td>15</td><td>13</td><td>47</td><td>40</td><td>+7</td><td>53</td><td>6th</td><td>QF</td><td>—</td><td>—</td>
+  <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>16</td><td>5</td><td>13</td><td>47</td><td>40</td><td>+7</td><td>53</td><td>6th</td><td>QF</td><td>—</td><td>—</td>
   <td>—</td><td>5,823</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Mael Andre</td><td>13</td>
+</tr>
+<tr>
+  <td><a href="/clubs/navigateurs_rimouski/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>15</td><td>11</td><td>8</td><td>51</td><td>40</td><td>+11</td><td>56</td><td>5th</td><td>QF</td><td>—</td><td>—</td>
+  <td>—</td><td>5,836</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Mattia Fina</td><td>13</td>
 </tr>
 </tbody>
 </table>
@@ -164,4 +177,5 @@ In 2024, the Navigateurs finished midtable at 9th with a goal difference of +1.
 2023,17
 2024,9
 2025,6
+2026,5
 {{< /club_position_chart >}}

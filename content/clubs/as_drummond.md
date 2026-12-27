@@ -15,8 +15,8 @@ url: /clubs/as_drummond/
 
 <table class="infobox-rows">
 <tr><th>Founded</th><td>2022</td></tr>
-<tr><th>Stadium</th><td>Stade Marchand</td></tr>
-<tr><th>Capacity</th><td>6,960</td></tr>
+<tr><th>Stadium</th><td>Stade AS Drummond</td></tr>
+<tr><th>Capacity</th><td>12,450</td></tr>
 <tr><th>Owner</th><td>Florent Vaillant</td></tr>
 <tr><th>Head Coach</th><td>Martin Hughes</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
@@ -26,7 +26,7 @@ url: /clubs/as_drummond/
 {{< club_kit "drummond_away.png" "AS Drummond away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/as_drummond/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/as_drummond/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -43,8 +43,10 @@ In the 2024 season, Drummondville reached the Coupe du Québec Semi Final.
 
 On March 28 2025, Drummondville native striker Aldo Morales was sold to Swedish team IF Elfsborg for a club record sale of $825,000.
 
+Ready only on their second home game of the 2026 season, the club moved homes from Stade Marchand (capacity of 6,960) to their brand new 12,450 capacity Stade AS Drummond. Financed entirely by the club, the stadium was built to accomodate the extremely high demand of tickets for the yellow and black club. Stade AS Drummond was built with under-soil heating and a grass surface.
+
 ## Stadium
-The club plays home matches at Stade Marchand in Drummondville. Since their foundation, every home game has been sold out.
+The club plays home matches at Stade AS Drummond in Drummondville. Before moving to their newly built stadium in April 2026, every competitive home game at Stade Marchand had sold out since 2023.
 
 
 ## Players & Staff
@@ -55,14 +57,17 @@ The club plays home matches at Stade Marchand in Drummondville. Since their foun
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joseph Adams</td></tr>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joe Peake</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Markus Graf</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Philipp Blaß</td></tr>
+<tr><td>2</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Louis Pineau</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jamie Gibbs</td></tr>
 <tr><td>6</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Corentin Dumont</td></tr>
 <tr><td>7</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gianmarco Franceschini</td></tr>
-<tr><td>7</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Rowley</td></tr>
-<tr><td>9</td><td>CAM</td><td><img src="/images/flags/lb.svg" width="18"> LBN</td><td>Mohammad Rustom</td></tr>
-<tr><td>10</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dornell Lewis</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/bb.svg" width="18"> BRB</td><td>Teriq Williams</td></tr>
+<tr><td>10</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Geoffrey Daguerre</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rui Santos</td></tr>
+<tr><td>12</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dornell Lewis</td></tr>
+<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Richie Bradbury</td></tr>
+<tr><td>30</td><td>CAM</td><td><img src="/images/flags/lb.svg" width="18"> LBN</td><td>Mohammad Rustom</td></tr>
 </tbody>
 </table>
 
@@ -71,15 +76,16 @@ The club plays home matches at Stade Marchand in Drummondville. Since their foun
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jordan Barton</td></tr>
-<tr><td>30</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lewis Baldwin</td></tr>
-<tr><td>31</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Romain Aubert</td></tr>
-<tr><td>32</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marko Vugrinec</td></tr>
-<tr><td>33</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Oliver Stevens</td></tr>
-<tr><td>35</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mario Picariello</td></tr>
-<tr><td>36</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Luke Stewart</td></tr>
-<tr><td>37</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Juan Tena</td></tr>
-<tr><td>39</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tony Schreuder</td></tr>
+<tr><td>31</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>José Ferrer</td></tr>
+<tr><td>32</td><td>CM</td><td><img src="/images/flags/co.svg" width="18"> COL</td><td>Diego Mejía</td></tr>
+<tr><td>33</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Markus Graf</td></tr>
+<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nathan Wright</td></tr>
+<tr><td>35</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Oliver Stevens</td></tr>
+<tr><td>36</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Chris Burke</td></tr>
+<tr><td>37</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dylan Coulson</td></tr>
+<tr><td>38</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>José Alfredo Gómez</td></tr>
+<tr><td>39</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mario Picariello</td></tr>
+<tr><td>40</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Juan Tena</td></tr>
 </tbody>
 </table>
 </div>
@@ -104,7 +110,7 @@ The club plays home matches at Stade Marchand in Drummondville. Since their foun
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Martin Hughes</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - Present</td><td>109</td><td>41</td><td>34</td><td>34</td><td>37%</td></tr>
+<tr><td>Martin Hughes</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - Present</td><td>145</td><td>60</td><td>45</td><td>40</td><td>41%</td></tr>
 </tbody>
 </table>
 </div>
@@ -155,6 +161,11 @@ The club plays home matches at Stade Marchand in Drummondville. Since their foun
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>15</td><td>7</td><td>12</td><td>42</td><td>36</td><td>+6</td><td>52</td><td>8th</td><td>R2</td><td>—</td><td>—</td>
   <td>—</td><td>6,960</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Lewis Baldwin<br><img src="/images/flags/ca.svg" width="18" alt=""> Gianmarco Franceschini<br><img src="/images/flags/ca.svg" width="18" alt=""> Mario Picariello</td><td>5</td>
 </tr>
+<tr>
+  <td><a href="/clubs/as_drummond/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>18</td><td>11</td><td>5</td><td>49</td><td>31</td><td>+18</td><td>65</td><td>2nd</td><td>R2</td><td>—</td><td>—</td>
+  <td>—</td><td>11,824</td><td><img src="/images/flags/bb.svg" width="18" alt=""> Teriq Williams</td><td>14</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -163,4 +174,5 @@ The club plays home matches at Stade Marchand in Drummondville. Since their foun
 2023,9
 2024,8
 2025,8
+2026,2
 {{< /club_position_chart >}}

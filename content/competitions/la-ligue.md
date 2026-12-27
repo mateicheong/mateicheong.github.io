@@ -22,9 +22,9 @@ aliases:
 <tr><th>Confederation</th><td>CONCACAF</td></tr>
 <tr><th>Number of clubs</th><td>18</td></tr>
 <tr><th>Domestic cup</th><td>Canadian Championship</td></tr>
-<tr><th>Current champions</th><td><a href="/clubs/locomotive/">Locomotive</a> (2)</td></tr>
+<tr><th>Current champions</th><td><a href="/clubs/club_du_fjord/">Club du Fjord</a> (1)</td></tr>
 <tr><th>Most championships</th><td><a href="/clubs/locomotive/">Locomotive</a> (2)</td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/seasons/2025/">2025 La Ligue</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/seasons/2026/">2026 La Ligue</a></td></tr>
 </table>
 </div>
 
@@ -65,7 +65,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
     <span>AS Drummond</span>
   </a></td>
       <td>Drummondville</td>
-      <td>Stade Marchand</td>
+      <td>Stade AS Drummond</td>
       <td>2022</td>
       <td>0</td>
     </tr>
@@ -97,7 +97,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
       <td>Saguenay</td>
       <td>Stade Saguenay</td>
       <td>2022</td>
-      <td>0</td>
+      <td>1</td>
     </tr>
     <tr>
       <td><a href="/clubs/cs_chateauguay/" class="club-chip club-chip--cs-chateauguay">
@@ -235,7 +235,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
     <span>Zénith</span>
   </a></td>
       <td>Mégantic</td>
-      <td>Stade Fernand-Grenier</td>
+      <td>Stade Zénith</td>
       <td>2022</td>
       <td>0</td>
     </tr>

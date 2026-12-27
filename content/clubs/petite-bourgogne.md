@@ -21,7 +21,7 @@ aliases:
 <tr><th>Capacity</th><td>11,340</td></tr>
 <tr><th>Owner</th><td>Fan owned</td></tr>
 <tr><th>Chairman</th><td>Mateus Chont</td></tr>
-<tr><th>Head Coach</th><td>Jamie Hodge</td></tr>
+<tr><th>Head Coach</th><td>Andy Galloway</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -29,7 +29,7 @@ aliases:
 {{< club_kit "petitebourgogne_away.png" "Petite-Bourgogne away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/petite-bourgogne/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/petite-bourgogne/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -52,16 +52,18 @@ In their first professional season in 2023, Petite-Bourgogne won the 2023 editio
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Charlie Leigh</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Laurent Bonenfant</td></tr>
 <tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Adnan Hodžić</td></tr>
+<tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Luigi Morbidoni</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan Geraerts</td></tr>
 <tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lee Latham</td></tr>
-<tr><td>6</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Sam Reid</td></tr>
-<tr><td>7</td><td>CM</td><td><img src="/images/flags/co.svg" width="18"> COL</td><td>Diego Mejía</td></tr>
-<tr><td>10</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Zlatko Dimitrijević</td></tr>
-<tr><td>12</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>George Miles</td></tr>
+<tr><td>7</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Yassine Reynaud</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamed Saadi</td></tr>
+<tr><td>10</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Faris Skrijelj</td></tr>
+<tr><td>11</td><td>LM</td><td><img src="/images/flags/nl.svg" width="18"> NED</td><td>Carmelo Segura</td></tr>
+<tr><td>12</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mark Perez</td></tr>
 <tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lewis Urquhart</td></tr>
-<tr><td>14</td><td>CDM</td><td><img src="/images/flags/hk.svg" width="18"> HKG</td><td>Kwok Wing Fai</td></tr>
-<tr><td>18</td><td>ST</td><td><img src="/images/flags/ht.svg" width="18"> HTI</td><td>Aubelin Joseph</td></tr>
+<tr><td>18</td><td>ST</td><td><img src="/images/flags/ht.svg" width="18"> HAI</td><td>Aubelin Joseph</td></tr>
 </tbody>
 </table>
 
@@ -70,16 +72,18 @@ In their first professional season in 2023, Petite-Bourgogne won the 2023 editio
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>30</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mark Perez</td></tr>
-<tr><td>31</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marin Mijatović</td></tr>
-<tr><td>32</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nicholas Santos</td></tr>
-<tr><td>33</td><td>CB</td><td><img src="/images/flags/tt.svg" width="18"> TRI</td><td>Jabari Brown</td></tr>
-<tr><td>34</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Thibault Lefevre</td></tr>
-<tr><td>35</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Vincenzo Auletta</td></tr>
-<tr><td>36</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gianlucca Carannante</td></tr>
-<tr><td>37</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jérémy Horn</td></tr>
-<tr><td>38</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohammad Chaaban</td></tr>
-<tr><td>39</td><td>RM</td><td><img src="/images/flags/co.svg" width="18"> COL</td><td>Jhon Orozco</td></tr>
+<tr><td>30</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohammad Chaaban</td></tr>
+<tr><td>31</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>James Duffy</td></tr>
+<tr><td>32</td><td>CDM</td><td><img src="/images/flags/hk.svg" width="18"> HKG</td><td>Kwok Wing Fai</td></tr>
+<tr><td>33</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kristijan Halilovic</td></tr>
+<tr><td>34</td><td>CB</td><td><img src="/images/flags/tt.svg" width="18"> TRI</td><td>Jabari Brown</td></tr>
+<tr><td>35</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Michel Yavorsky</td></tr>
+<tr><td>36</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Thibault Lefevre</td></tr>
+<tr><td>37</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Bruce Mbanjwa</td></tr>
+<tr><td>40</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tommaso Erba</td></tr>
+<tr><td>41</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marko Softić</td></tr>
+<tr><td>42</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Miloš Seferovic</td></tr>
+<tr><td>43</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Frédéric Labat</td></tr>
 </tbody>
 </table>
 </div>
@@ -91,7 +95,8 @@ In their first professional season in 2023, Petite-Bourgogne won the 2023 editio
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2024-</td><td>Zlatko Dimitrijević</td><td><img src="/images/flags/ca.svg" width="18"> Canada</td></tr>
+<tr><td>2026-</td><td>Luigi Morbidoni</td><td><img src="/images/flags/ca.svg" width="18"> Canada</td></tr>
+<tr><td>2024-2026</td><td>Zlatko Dimitrijević</td><td><img src="/images/flags/ca.svg" width="18"> Canada</td></tr>
 <tr><td>2023</td><td>Jonathan Hogg</td><td><img src="/images/flags/ca.svg" width="18"> Canada</td></tr>
 </tbody>
 </table>
@@ -105,7 +110,8 @@ In their first professional season in 2023, Petite-Bourgogne won the 2023 editio
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Jamie Hodge</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>June 7, 2025 - Present</td><td>22</td><td>8</td><td>3</td><td>11</td><td>36%</td></tr>
+<tr><td>Andy Galloway</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>January 20, 2026 - Present</td><td>35</td><td>11</td><td>8</td><td>16</td><td>31%</td></tr>
+<tr><td>Jamie Hodge</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>June 7, 2025 - January 10, 2026</td><td>22</td><td>8</td><td>3</td><td>11</td><td>36%</td></tr>
 <tr><td>Jérémy Deschamps</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>June 8, 2024 - May 21, 2025</td><td>36</td><td>15</td><td>9</td><td>12</td><td>42%</td></tr>
 <tr><td>Andy Cook</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>April 5, 2023 - May 22, 2024</td><td>54</td><td>25</td><td>13</td><td>16</td><td>46%</td></tr>
 </tbody>
@@ -173,6 +179,10 @@ In their first professional season in 2023, Petite-Bourgogne won the 2023 editio
   <td><a href="/clubs/petite-bourgogne/2025/">2025</a></td>
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>12</td><td>4</td><td>18</td><td>41</td><td>54</td><td>-13</td><td>40</td><td>14th</td><td class="final-position--">R2</td><td>—</td><td>—</td><td>—</td><td>11,108</td><td><img src="/images/flags/ht.svg" width="18" alt=""> Aubelin Joseph<br><img src="/images/flags/ca.svg" width="18" alt=""> Mark Perez</td><td>8</td>
 </tr>
+<tr>
+  <td><a href="/clubs/petite-bourgogne/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>11</td><td>8</td><td>15</td><td>38</td><td>44</td><td>-6</td><td>41</td><td>11th</td><td class="final-position--">R1</td><td>—</td><td>—</td><td>—</td><td>11,116</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Faris Skrijelj<td>8</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -181,4 +191,5 @@ In their first professional season in 2023, Petite-Bourgogne won the 2023 editio
 2023,2
 2024,6
 2025,14
+2026,11
 {{< /club_position_chart >}}

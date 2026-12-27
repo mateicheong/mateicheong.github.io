@@ -25,6 +25,7 @@
     - { year: 2023, card: 2, number: 34, apps: 0, position: GK, clean_sheets: 0 }
     - { year: 2024, card: 1, number: 13, apps: 29, position: GK, clean_sheets: 6 }
     - { year: 2025, card: 2, number: 13, apps: 21, position: GK, clean_sheets: 2 }
+    - { year: 2026, card: 2, number: 13, apps: 18, position: GK, clean_sheets: 3 }
 
 - id: reynald-diebolt
   name: "Reynald Diebolt"
@@ -43,6 +44,7 @@
     - { year: 2023, card: 4, number: 2, apps: 11, position: RB, goals: 0, assists: 1 }
     - { year: 2024, card: 5, number: 2, apps: 33, position: RB, goals: 3, assists: 3 }
     - { year: 2025, card: 4, number: 2, apps: 34, position: RB, goals: 2, assists: 2 }
+    - { year: 2026, card: 4, number: 2, apps: 34, position: RB, goals: 1, assists: 4 }
 
 - id: alexis-teixeira
   name: "Alexis Teixeira"
@@ -123,6 +125,7 @@
     - { year: 2023, card: 13, number: 10, apps: 38, position: CM, goals: 2, assists: 4 }
     - { year: 2024, card: 14, number: 10, apps: 41, position: CM, goals: 3, assists: 11 }
     - { year: 2025, card: 14, number: 10, apps: 35, position: CM, goals: 0, assists: 12 }
+    - { year: 2026, card: 23, number: , apps: 4, position: CM, goals: 0, assists: 0 }
 
 - id: ousmane-blot
   name: "Ousmane Blot"
@@ -150,7 +153,7 @@
     - { year: 2024, card: 19, number: , apps: 12, position: LM, goals: 1, assists: 1 }
 
 - id: lucas-o-regan
-  name: "Lucas O'Regan"
+  name: "Lukas O'Regan"
   nationality: ca
   born: 2007-04-08
   origin: "academy"
@@ -158,6 +161,7 @@
     - { year: 2023, card: 17, number: 36, apps: 0, position: CAM, goals: 0, assists: 0 }
     - { year: 2024, card: 17, number: 36, apps: 35, position: CAM, goals: 0, assists: 2 }
     - { year: 2025, card: 21, number: , apps: 17, position: CAM, goals: 2, assists: 0 }
+    - { year: 2026, card: 21, number: , apps: 1, position: CAM, goals: 0, assists: 0 }
 
 - id: ewan-chagnaud
   name: "Ewan Chagnaud"
@@ -218,6 +222,7 @@
     - { year: 2023, card: 24, number: 18, apps: 2, position: ST, goals: 1, assists: 0 }
     - { year: 2024, card: 22, number: 18, apps: 34, position: ST, goals: 9, assists: 1 }
     - { year: 2025, card: 22, number: 18, apps: 28, position: ST, goals: 8, assists: 0 }
+    - { year: 2026, card: 26, number: 18, apps: 24, position: ST, goals: 6, assists: 3 }
 
 - id: sean-duffy
   name: "Sean Duffy"
@@ -236,6 +241,7 @@
     - { year: 2023, card: 26, number: 35, apps: 1, position: ST, goals: 0, assists: 0 }
     - { year: 2024, card: 23, number: 30, apps: 22, position: ST, goals: 2, assists: 0 }
     - { year: 2025, card: 25, number: , apps: 2, position: ST, goals: 0, assists: 0 }
+    - { year: 2026, card: 28, number: 35, apps: 10, position: ST, goals: 0, assists: 0 }
 
 - id: joseph-adams
   name: "Joseph Adams"
@@ -253,6 +259,7 @@
   seasons:
     - { year: 2024, card: 4, number: 37, apps: 0, position: GK, clean_sheets: 0 }
     - { year: 2025, card: 3, number: 37, apps: 1, position: GK, clean_sheets: 0 }
+    - { year: 2026, card: 3, number: , apps: 3, position: GK, clean_sheets: 0 }
 
 - id: bruce-mbanjwa
   name: "Bruce Mbanjwa"
@@ -262,6 +269,7 @@
   seasons:
     - { year: 2024, card: 9, number: 32, apps: 10, position: CB, goals: 0, assists: 1 }
     - { year: 2025, card: 11, number: , apps: 3, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 10, number: 37, apps: 0, position: CB, goals: 0, assists: 0 }
 
 - id: vincenzo-auletta
   name: "Vincenzo Auletta"
@@ -273,7 +281,7 @@
     - { year: 2025, card: 8, number: 35, apps: 17, position: CB, goals: 1, assists: 0 }
 
 - id: gianlucca-carannante
-  name: "Gianlucca Carannante"
+  name: "Gianluca Carannante"
   nationality: ca
   born: 2008-03-23
   origin: "academy"
@@ -297,6 +305,7 @@
   seasons:
     - { year: 2024, card: 16, number: 15, apps: 18, position: RM, goals: 5, assists: 0 }
     - { year: 2025, card: 15, number: 12, apps: 25, position: RM, goals: 3, assists: 2 }
+    - { year: 2026, card: 22, number: , apps: 21, position: RM, goals: 1, assists: 4 }
 
 - id: mohammad-chaaban
   name: "Mohammad Chaaban"
@@ -306,6 +315,7 @@
   seasons:
     - { year: 2024, card: 18, number: 39, apps: 2, position: CM, goals: 0, assists: 0 }
     - { year: 2025, card: 18, number: 38, apps: 34, position: CM, goals: 1, assists: 1 }
+    - { year: 2026, card: 16, number: 30, apps: 17, position: CM, goals: 1, assists: 2 }
 
 - id: guillaume-burger
   name: "Guillaume Burger"
@@ -338,6 +348,7 @@
   origin: "Midwest United"
   seasons:
     - { year: 2025, card: 5, number: 5, apps: 8, position: CB, goals: 1, assists: 0 }
+    - { year: 2026, card: 7, number: 5, apps: 28, position: CB, goals: 4, assists: 1 }
 
 - id: jabari-brown
   name: "Jabari Brown"
@@ -346,6 +357,7 @@
   origin: "Mont-Royal Outremont"
   seasons:
     - { year: 2025, card: 7, number: 33, apps: 16, position: CB, goals: 0, assists: 1 }
+    - { year: 2026, card: 9, number: 34, apps: 7, position: CB, goals: 2, assists: 0 }
 
 - id: sam-reid
   name: "Sam Reid"
@@ -370,6 +382,7 @@
   origin: "Halifax Wanderers FC"
   seasons:
     - { year: 2025, card: 16, number: 14, apps: 10, position: CDM, goals: 2, assists: 1 }
+    - { year: 2026, card: 17, number: 32, apps: 33, position: CDM, goals: 0, assists: 2 }
 
 - id: thibault-lefevre
   name: "Thibault Lefevre"
@@ -378,6 +391,7 @@
   origin: "Navigateurs"
   seasons:
     - { year: 2025, card: 17, number: 34, apps: 24, position: LM, goals: 3, assists: 0 }
+    - { year: 2026, card: 18, number: 36, apps: 1, position: LM, goals: 0, assists: 0 }
 
 - id: jhon-orozco
   name: "Jhon Orozco"
@@ -394,6 +408,7 @@
   origin: "Toronto FC Academy"
   seasons:
     - { year: 2025, card: 23, number: 30, apps: 32, position: LW, goals: 8, assists: 1 }
+    - { year: 2026, card: 25, number: 12, apps: 29, position: LW, goals: 2, assists: 2 }
 
 - id: marin-mijatovic
   name: "Marin Mijatović"
@@ -402,3 +417,116 @@
   origin: "Kichi Sibi"
   seasons:
     - { year: 2025, card: 24, number: 31, apps: 30, position: ST, goals: 2, assists: 0 }
+    - { year: 2026, card: 30, number: , apps: 1, position: ST, goals: 0, assists: 0 }
+
+- id: laurent-bonenfant
+  name: "Laurent Bonenfant"
+  nationality: ca
+  born: 2007-11-16
+  origin: "Swan City SC"
+  seasons:
+    - { year: 2026, card: 1, number: 1, apps: 14, position: GK, clean_sheets: 4 }
+
+- id: luigi-morbidoni
+  name: "Luigi Morbidoni"
+  nationality: ca
+  born: 1998-08-26
+  origin: "CF Saint-Jean"
+  seasons:
+    - { year: 2026, card: 5, number: 3, apps: 30, position: LB, goals: 0, assists: 1 }
+
+- id: ryan-geraerts
+  name: "Ryan Geraerts"
+  nationality: ca
+  born: 2009-09-29
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 6, number: 4, apps: 22, position: CB, goals: 1, assists: 1 }
+
+- id: kristijan-halilovic
+  name: "Kristijan Halilovic"
+  nationality: ca
+  born: 2009-10-21
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 8, number: 33, apps: 19, position: CB, goals: 0, assists: 0 }
+
+- id: tommaso-erba
+  name: "Tommaso Erba"
+  nationality: ca
+  born: 2007-02-15
+  origin: "AZ Arsenal"
+  seasons:
+    - { year: 2026, card: 11, number: 40, apps: 15, position: CB, goals: 0, assists: 5 }
+
+- id: milos-seferovic
+  name: "Miloš Seferovic"
+  nationality: ca
+  born: 2007-05-27
+  origin: "Dayton Dutch Lions"
+  seasons:
+    - { year: 2026, card: 12, number: 42, apps: 15, position: LB, goals: 1, assists: 1 }
+
+- id: yassine-reynaud
+  name: "Yassine Reynaud"
+  nationality: ca
+  born: 2000-04-24
+  origin: "Antalyaspor"
+  seasons:
+    - { year: 2026, card: 13, number: 7, apps: 10, position: RM, goals: 4, assists: 0 }
+
+- id: faris-skrijelj
+  name: "Faris Skrijelj"
+  nationality: ca
+  born: 1995-01-10
+  origin: "CF Montréal"
+  seasons:
+    - { year: 2026, card: 14, number: 10, apps: 28, position: CAM, goals: 8, assists: 3 }
+
+- id: carmelo-segura
+  name: "Carmelo Segura"
+  nationality: nl
+  born: 1999-10-16
+  origin: "Atlético Ottawa"
+  seasons:
+    - { year: 2026, card: 15, number: 11, apps: 31, position: LM, goals: 2, assists: 2 }
+
+- id: frederic-labat
+  name: "Frédéric Labat"
+  nationality: ca
+  born: 2007-03-12
+  origin: "Brevard FC"
+  seasons:
+    - { year: 2026, card: 19, number: 43, apps: 9, position: RM, goals: 1, assists: 0 }
+
+- id: jake-white
+  name: "Jake White"
+  nationality: ca
+  born: 2009-09-28
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 20, number: , apps: 4, position: CDM, goals: 0, assists: 0 }
+
+- id: mohamed-saadi
+  name: "Mohamed Saadi"
+  nationality: ca
+  born: 2009-01-12
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 24, number: 9, apps: 16, position: ST, goals: 0, assists: 0 }
+
+- id: james-duffy
+  name: "James Duffy"
+  nationality: ca
+  born: 2006-06-05
+  origin: "Northern Virginia FC"
+  seasons:
+    - { year: 2026, card: 27, number: 31, apps: 32, position: RW, goals: 1, assists: 3 }
+
+- id: marko-softic
+  name: "Marko Softić"
+  nationality: ca
+  born: 2007-10-18
+  origin: "Parish AC"
+  seasons:
+    - { year: 2026, card: 29, number: 41, apps: 11, position: ST, goals: 2, assists: 0 }

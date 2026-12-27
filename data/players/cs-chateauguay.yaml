@@ -68,6 +68,7 @@
   seasons:
     - { year: 2023, card: 7, number: 31, apps: 25, position: LB, goals: 0, assists: 0 }
     - { year: 2024, card: 7, number: 34, apps: 28, position: LB, goals: 0, assists: 1 }
+    - { year: 2026, card: 7, number: 31, apps: 17, position: LB, goals: 0, assists: 0 }
 
 - id: luca-paradiso
   name: "Luca Paradiso"
@@ -78,6 +79,7 @@
     - { year: 2023, card: 8, number: 35, apps: 27, position: CB, goals: 0, assists: 1 }
     - { year: 2024, card: 6, number: 32, apps: 10, position: CB, goals: 1, assists: 0 }
     - { year: 2025, card: 4, number: 4, apps: 9, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 11, number: , apps: 1, position: CB, goals: 0, assists: 0 }
 
 - id: anthony-bowles
   name: "Anthony Bowles"
@@ -122,6 +124,7 @@
     - { year: 2023, card: 13, number: 14, apps: 28, position: CAM, goals: 3, assists: 3 }
     - { year: 2024, card: 16, number: 14, apps: 32, position: CAM, goals: 7, assists: 4 }
     - { year: 2025, card: 15, number: 14, apps: 30, position: CAM, goals: 2, assists: 3 }
+    - { year: 2026, card: 15, number: 14, apps: 28, position: CAM, goals: 4, assists: 5 }
 
 - id: henri-ardouin
   name: "Henri Ardouin"
@@ -132,6 +135,7 @@
     - { year: 2023, card: 14, number: 30, apps: 23, position: CAM, nationality: ca, goals: 1, assists: 2 }
     - { year: 2024, card: 21, number: 35, apps: 20, position: CAM, goals: 0, assists: 1 }
     - { year: 2025, card: 13, number: 10, apps: 28, position: CAM, goals: 0, assists: 5 }
+    - { year: 2026, card: 14, number: 10, apps: 1, position: CAM, goals: 0, assists: 0 }
 
 - id: nigel-wickham
   name: "Nigel Wickham"
@@ -142,6 +146,7 @@
     - { year: 2023, card: 15, number: 32, apps: 34, position: RM, goals: 3, assists: 2 }
     - { year: 2024, card: 12, number: 6, apps: 31, position: RM, goals: 2, assists: 2 }
     - { year: 2025, card: 11, number: 6, apps: 35, position: LM, goals: 1, assists: 3 }
+    - { year: 2026, card: 12, number: 6, apps: 29, position: LM, goals: 3, assists: 4 }
 
 - id: jack-manning
   name: "Jack Manning"
@@ -211,6 +216,7 @@
   seasons:
     - { year: 2024, card: 8, number: 36, apps: 12, position: CB, goals: 0, assists: 0 }
     - { year: 2025, card: 7, number: 41, apps: 32, position: CB, goals: 2, assists: 1 }
+    - { year: 2026, card: 8, number: 35, apps: 30, position: CB, goals: 2, assists: 1 }
 
 - id: alain-zimmermann
   name: "Alain Zimmermann"
@@ -260,6 +266,7 @@
   seasons:
     - { year: 2024, card: 20, number: 33, apps: 34, position: CDM, goals: 1, assists: 1 }
     - { year: 2025, card: 10, number: 5, apps: 36, position: CDM, goals: 1, assists: 3 }
+    - { year: 2026, card: 17, number: 33, apps: 28, position: CDM, goals: 0, assists: 4 }
 
 - id: dustin-stearns
   name: "Dustin Stearns"
@@ -269,6 +276,7 @@
   seasons:
     - { year: 2024, card: 23, number: 9, apps: 34, position: ST, goals: 8, assists: 2 }
     - { year: 2025, card: 20, number: 12, apps: 33, position: ST, goals: 9, assists: 1 }
+    - { year: 2026, card: 23, number: 11, apps: 32, position: ST, goals: 6, assists: 1 }
 
 - id: will-hall-jones
   name: "Will Hall-Jones"
@@ -277,6 +285,7 @@
   origin: "Laval Nord"
   seasons:
     - { year: 2025, card: 1, number: 1, apps: 35, position: GK, clean_sheets: 2 }
+    - { year: 2026, card: 1, number: 1, apps: 6, position: GK, clean_sheets: 0 }
 
 - id: david-amsalem
   name: "David Amsalem"
@@ -285,6 +294,7 @@
   origin: "Cavalry FC"
   seasons:
     - { year: 2025, card: 2, number: 2, apps: 31, position: RB, goals: 3, assists: 2 }
+    - { year: 2026, card: 6, number: 12, apps: 23, position: RB, goals: 1, assists: 2 }
 
 - id: george-bostock
   name: "George Bostock"
@@ -293,6 +303,7 @@
   origin: "AS Drummond"
   seasons:
     - { year: 2025, card: 3, number: 3, apps: 35, position: LB, goals: 0, assists: 1 }
+    - { year: 2026, card: 4, number: 3, apps: 31, position: LB, goals: 1, assists: 0 }
 
 - id: jacques-neptune
   name: "Jacques Neptune"
@@ -301,6 +312,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 6, number: 36, apps: 14, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 10, number: 40, apps: 1, position: CB, goals: 0, assists: 0 }
 
 - id: wang-jianyu
   name: "Wang Jianyu"
@@ -309,6 +321,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 9, number: , apps: 0, position: RB, goals: 0, assists: 0 }
+    - { year: 2026, card: 3, number: 2, apps: 28, position: RB, goals: 1, assists: 0 }
 
 - id: david-jakubov
   name: "David Jakubov"
@@ -325,6 +338,7 @@
   origin: "Zénith"
   seasons:
     - { year: 2025, card: 14, number: 10, apps: 36, position: CDM, goals: 1, assists: 0 }
+    - { year: 2026, card: 13, number: 7, apps: 31, position: CDM, goals: 0, assists: 1 }
 
 - id: erik-rushton
   name: "Erik Rushton"
@@ -333,6 +347,7 @@
   origin: "Guelph United FC"
   seasons:
     - { year: 2025, card: 16, number: 30, apps: 6, position: RM, goals: 1, assists: 1 }
+    - { year: 2026, card: 18, number: 36, apps: 14, position: RM, goals: 0, assists: 1 }
 
 - id: dino-dervisevic
   name: "Dino Dervišević"
@@ -349,6 +364,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 18, number: 32, apps: 21, position: LM, goals: 1, assists: 0 }
+    - { year: 2026, card: 19, number: 38, apps: 2, position: LM, goals: 0, assists: 0 }
 
 - id: kevin-haughton
   name: "Kevin Haughton"
@@ -365,6 +381,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 21, number: 31, apps: 36, position: ST, goals: 6, assists: 3 }
+    - { year: 2026, card: 22, number: 9, apps: 32, position: ST, goals: 6, assists: 0 }
 
 - id: lucas-basset
   name: "Lucas Basset"
@@ -373,3 +390,76 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 22, number: , apps: 0, position: ST, goals: 0, assists: 0 }
+    - { year: 2026, card: 25, number: 34, apps: 30, position: ST, goals: 7, assists: 1 }
+
+- id: joseph-adams
+  name: "Joseph Adams"
+  nationality: ca
+  born: 1996-04-30
+  origin: "AS Drummond"
+  seasons:
+    - { year: 2026, card: 2, number: 13, apps: 29, position: GK, clean_sheets: 5 }
+
+- id: damian-mazur
+  name: "Damian Mazur"
+  nationality: ca
+  born: 2007-04-30
+  origin: "Locomotive"
+  seasons:
+    - { year: 2026, card: 5, number: 5, apps: 18, position: CB, goals: 0, assists: 1 }
+
+- id: gavin-ayres
+  name: "Gavin Ayres"
+  nationality: ca
+  born: 2007-05-12
+  origin: "Weston FC"
+  seasons:
+    - { year: 2026, card: 9, number: 37, apps: 12, position: CB, goals: 0, assists: 0 }
+
+- id: nuno-garcia
+  name: "Nuno Garcia"
+  nationality: ca
+  born: 2008-03-18
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2026, card: 16, number: 30, apps: 15, position: LM, goals: 0, assists: 0 }
+
+- id: tyler-walker
+  name: "Tyler Walker"
+  nationality: ca
+  born: 2007-05-02
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 20, number: , apps: 1, position: RM, goals: 0, assists: 0 }
+
+- id: mohammed-haidar
+  name: "Mohammed Haidar"
+  nationality: ca
+  born: 1996-03-26
+  origin: "Lévis"
+  seasons:
+    - { year: 2026, card: 21, number: 8, apps: 30, position: RW, goals: 1, assists: 5 }
+
+- id: steve-mcmahon
+  name: "Steve McMahon"
+  nationality: ca
+  born: 2007-12-07
+  origin: "Navigateurs"
+  seasons:
+    - { year: 2026, card: 24, number: 32, apps: 29, position: RW, goals: 2, assists: 2 }
+
+- id: carlos-ramirez
+  name: "Carlos Ramírez"
+  nationality: ca
+  born: 2007-05-23
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 26, number: , apps: 1, position: ST, goals: 0, assists: 0 }
+
+- id: elouan-jeanjean
+  name: "Elouan Jeanjean"
+  nationality: ca
+  born: 2007-07-18
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 27, number: , apps: 1, position: ST, goals: 0, assists: 0 }

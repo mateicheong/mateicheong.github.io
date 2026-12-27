@@ -1,0 +1,35 @@
+{{- /*
+  Club pages: adds the total of the transfer fees to the "In" and "Out" headings
+  of the season pages, for example "In ($57K)".
+  The total is worked out from the Fee column of the table under the heading, so it
+  updates by itself when a fee changes. Fees are written like $950, $28.5K or $1.2M;
+  "Free" counts as 0. No total is shown while the table still says "To be added".
+  All other headings are printed the normal way.
+*/ -}}
+{{- $total := "" -}}
+{{- if and (eq .Level 4) (in (slice "In" "Out") .PlainText) -}}
+  {{- $table := index (findRE (printf `(?s)\n#### %s[ \t]*\r?\n.*?</table>` .PlainText) .Page.RawContent 1) 0 -}}
+  {{- if and $table (not (in $table "To be added")) -}}
+    {{- $sum := 0.0 -}}
+    {{- range findRESubmatch `<td>\s*\$([0-9.,]+)([KM]?)\s*</td>\s*</tr>` $table -}}
+      {{- $fee := float (replace (index . 1) "," "") -}}
+      {{- if eq (index . 2) "K" }}{{ $fee = mul $fee 1000.0 }}{{ end -}}
+      {{- if eq (index . 2) "M" }}{{ $fee = mul $fee 1000000.0 }}{{ end -}}
+      {{- $sum = add $sum $fee -}}
+    {{- end -}}
+    {{- /* Clean numbers: $1.2M, $57K, $7.3K, $950 */ -}}
+    {{- if ge $sum 999500.0 -}}
+      {{- $total = printf "$%vM" (div (math.Round (div $sum 100000.0)) 10.0) -}}
+    {{- else if ge $sum 9950.0 -}}
+      {{- $total = printf "$%vK" (math.Round (div $sum 1000.0)) -}}
+    {{- else if ge $sum 1000.0 -}}
+      {{- $total = printf "$%vK" (div (math.Round (div $sum 100.0)) 10.0) -}}
+    {{- else -}}
+      {{- $total = printf "$%v" (math.Round $sum) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<h{{ .Level }} id="{{ .Anchor }}"
+  {{- range $k, $v := .Attributes }}{{ if and $v (ne $k "id") }}{{ printf " %s=%q" $k (string $v) | safeHTMLAttr }}{{ end }}{{ end -}}
+>{{ .Text }}{{ with $total }} ({{ . }}){{ end }}</h{{ .Level }}>
+{{- /**/ -}}

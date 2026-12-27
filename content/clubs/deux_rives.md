@@ -18,9 +18,9 @@ aliases:
 <table class="infobox-rows">
 <tr><th>Founded</th><td>2022</td></tr>
 <tr><th>Stadium</th><td>Jardins Dorion</td></tr>
-<tr><th>Capacity</th><td>5,460</td></tr>
+<tr><th>Capacity</th><td>12,100</td></tr>
 <tr><th>Owner</th><td>Antoine Marco</td></tr>
-<tr><th>Head Coach</th><td>Chris Wilson</td></tr>
+<tr><th>Head Coach</th><td>Daniel Thompson</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -28,7 +28,7 @@ aliases:
 {{< club_kit "deuxrives_away.png" "Deux-Rives away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/deux-rives/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/deux-rives/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -39,7 +39,7 @@ aliases:
 Deux-Rives was officially unveiled on May 10, 2022. 
 
 ## Stadium
-The club plays home matches at Jardins Dorion in Vaudreuil-Dorion.
+The club plays home matches at Jardins Dorion in Vaudreuil-Dorion. The stadium was renovated prior to the 2026 season. Capacity growing from 5,460 to 12,100 to accommodate the huge interest in the West-Island of Montréal.
 
 ## Players & Staff
 #### First team squad
@@ -50,15 +50,17 @@ The club plays home matches at Jardins Dorion in Vaudreuil-Dorion.
 </thead>
 <tbody>
 <tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Quentin Iribarne</td></tr>
-<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Adam Bond</td></tr>
+<tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Finley Scott</td></tr>
 <tr><td>4</td><td>CB</td><td><img src="/images/flags/pk.svg" width="18"> PAK</td><td>Zahid Ullah</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jamie Gibbs</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Satoshi Omori</td></tr>
 <tr><td>6</td><td>LM</td><td><img src="/images/flags/jp.svg" width="18"> JPN</td><td>Sota Shimmura</td></tr>
-<tr><td>7</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jordan Alvarez</td></tr>
+<tr><td>8</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Shi Zhiyong</td></tr>
 <tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tommaso Siciliano</td></tr>
+<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Yoann Reyes</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/jm.svg" width="18"> JAM</td><td>Vassel Cousins</td></tr>
+<tr><td>12</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Michał Kujawa</td></tr>
 <tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Yuri Pasquini</td></tr>
-<tr><td>14</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan Brossard</td></tr>
-<tr><td>30</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Momir Đurić</td></tr>
+<tr><td>30</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Grzegorz Kozłowski</td></tr>
 </tbody>
 </table>
 
@@ -67,17 +69,18 @@ The club plays home matches at Jardins Dorion in Vaudreuil-Dorion.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>31</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tom Proctor</td></tr>
-<tr><td>32</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mathys Hériveau</td></tr>
-<tr><td>33</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan Webb</td></tr>
-<tr><td>34</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jonas König</td></tr>
-<tr><td>35</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Karan Kumar</td></tr>
-<tr><td>36</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Scott Derbyshire</td></tr>
-<tr><td>37</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joy Sameer</td></tr>
-<tr><td>38</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Martin Vonk</td></tr>
-<tr><td>41</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Michael Hemmings</td></tr>
-<tr><td>42</td><td>ST</td><td><img src="/images/flags/jm.svg" width="18"> JAM</td><td>Andre Neil</td></tr>
-<tr><td>43</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Blake Christie</td></tr>
+<tr><td>31</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matthew Polster</td></tr>
+<tr><td>32</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tom Proctor</td></tr>
+<tr><td>33</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Luigi Massari</td></tr>
+<tr><td>34</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Karan Kumar</td></tr>
+<tr><td>35</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Starkey</td></tr>
+<tr><td>36</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mathys Hériveau</td></tr>
+<tr><td>37</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>James Beattie</td></tr>
+<tr><td>38</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan Webb</td></tr>
+<tr><td>39</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Martin Vonk</td></tr>
+<tr><td>40</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Scott Derbyshire</td></tr>
+<tr><td>43</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Sami Sellier</td></tr>
+<tr><td>46</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>George Wakefield</td></tr>
 </tbody>
 </table>
 </div>
@@ -89,7 +92,8 @@ The club plays home matches at Jardins Dorion in Vaudreuil-Dorion.
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2025-</td><td>Adam Bond</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2026-</td><td>Zahid Ullah</td><td><img src="/images/flags/pk.svg" width="18" alt=""> Pakistan</td></tr>
+<tr><td>2025</td><td>Adam Bond</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2024-2025</td><td>Slobodan Veselinović</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2024</td><td>Eliott Duhau</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023-2024</td><td>Stuart Reilly</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
@@ -106,7 +110,8 @@ The club plays home matches at Jardins Dorion in Vaudreuil-Dorion.
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Chris Wilson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 8, 2023 - Present</td><td>111</td><td>38</td><td>24</td><td>49</td><td>34%</td></tr>
+<tr><td>Daniel Thompson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>October 10, 2026 - Present</td><td>3</td><td>0</td><td>1</td><td>2</td><td>0%</td></tr>
+<tr><td>Chris Wilson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 8, 2023 - September 13, 2026</td><td>141</td><td>47</td><td>29</td><td>65</td><td>33%</td></tr>
 </tbody>
 </table>
 </div>
@@ -157,6 +162,11 @@ The club plays home matches at Jardins Dorion in Vaudreuil-Dorion.
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>11</td><td>7</td><td>16</td><td>38</td><td>46</td><td>-8</td><td>40</td><td>13th</td><td>R1</td><td>—</td><td>—</td>
   <td>—</td><td>5,459</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Tommaso Siciliano</td><td>9</td>
 </tr>
+<tr>
+  <td><a href="/clubs/deux-rives/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>8</td><td>6</td><td>20</td><td>27</td><td>54</td><td>-27</td><td>30</td><td>16th</td><td>R2</td><td>—</td><td>—</td>
+  <td>—</td><td>11,374</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Tommaso Siciliano</td><td>8</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -165,4 +175,5 @@ The club plays home matches at Jardins Dorion in Vaudreuil-Dorion.
 2023,5
 2024,17
 2025,13
+2026,16
 {{< /club_position_chart >}}

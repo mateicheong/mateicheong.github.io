@@ -20,7 +20,7 @@ aliases:
 <tr><th>Stadium</th><td>Stade de la Chaudière</td></tr>
 <tr><th>Capacity</th><td>8,430</td></tr>
 <tr><th>Owner</th><td>Baptiste Clément-Larre</td></tr>
-<tr><th>Head Coach</th><td>Matthieu Barthes</td></tr>
+<tr><th>Head Coach</th><td>Chris Wilson</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -28,15 +28,23 @@ aliases:
 {{< club_kit "levis_away.png" "Lévis away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/lévis/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/lévis/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
 <p class="club-lead-intro"><strong>Lévis</strong> is a professional football club based in Lévis, Québec.</p>
+
+The club won the <a href="/competitions/coupe_du_québec/2025/">2025 Coupe du Québec</a>, their first trophy.
 </div>
 
 ## History
-In 2025, Lévis won the <a href="/competitions/coupe_du_québec/">Coupe du Québec</a> and qualified for the 2026 CONCACAF Champions Cup.
+Ruben Grisoni was the club's first head coach, leaving in May 2023 after 12 games. Under his replacement Richard Manning, Lévis finished their inaugural season 11th and reached the Quarter Final of the <a href="/competitions/coupe_du_québec/">Coupe du Québec</a>.
+
+In 2024, the club finished last in La Ligue. Manning's successor, Daniel Thompson, left in July and was replaced by Matthieu Barthes in August.
+
+In 2025, a year after their last place finish, Lévis won the <a href="/competitions/coupe_du_québec/">Coupe du Québec</a> and qualified for the 2026 CONCACAF Champions Cup. Barthes' team knocked out defending champions <a href="/clubs/locomotive/">Locomotive</a> on penalties in the Semi Final, then beat <a href="/clubs/laval_nord/">Laval Nord</a> 2-0 in the Final at the Olympic Stadium with goals from Tomislav Janković and Théo Thomas.
+
+In 2026, Lévis finished 6th, their best-ever position in La Ligue. They lost <a href="/competitions/la-supercoupe/">La Supercoupe</a> 3-2 to Locomotive, and went out of the CONCACAF Champions Cup in the First Round against Costa Rican side Alajuelense. Barthes left in August after two years in charge, and was replaced by Chris Wilson.
 
 ## Stadium
 The club plays home matches at Stade de la Chaudière in Lévis.
@@ -49,15 +57,17 @@ The club plays home matches at Stade de la Chaudière in Lévis.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Eliott Duhau</td></tr>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Philip Purewal</td></tr>
-<tr><td>6</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Timo Jaatinen</td></tr>
-<tr><td>7</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohammed Haidar</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jesús Abad</td></tr>
+<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>James Russell</td></tr>
+<tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Piotr Feret</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Leigh Soares</td></tr>
+<tr><td>5</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nabil Mercier</td></tr>
+<tr><td>6</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lenny Smith</td></tr>
+<tr><td>8</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Rowley</td></tr>
 <tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tomislav Janković</td></tr>
-<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gianluigi Pasqualini</td></tr>
-<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Emanuel Alhassan</td></tr>
-<tr><td>12</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Cristian Peduzzi</td></tr>
-<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jesús Abad</td></tr>
+<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tyler Harding</td></tr>
+<tr><td>11</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tom King</td></tr>
+<tr><td>12</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Yacine Zouaoui</td></tr>
 </tbody>
 </table>
 
@@ -66,15 +76,17 @@ The club plays home matches at Stade de la Chaudière in Lévis.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
+<tr><td>13</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Philip Purewal</td></tr>
 <tr><td>14</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Théo Thomas</td></tr>
-<tr><td>30</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Raúl Franco</td></tr>
-<tr><td>31</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tarik Besic</td></tr>
-<tr><td>32</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nathan Simpson</td></tr>
-<tr><td>33</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Paul Betts-Johnson</td></tr>
-<tr><td>34</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Maytham Hussein</td></tr>
-<tr><td>35</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gautier Tisserand</td></tr>
-<tr><td>39</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tom Nelson</td></tr>
-<tr><td>43</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamed Lefeuvre</td></tr>
+<tr><td>15</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Irman Hodzic</td></tr>
+<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamed Lefeuvre</td></tr>
+<tr><td>31</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Leonardo Tanzillo</td></tr>
+<tr><td>32</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Paul Betts-Johnson</td></tr>
+<tr><td>33</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Youssouf Kouyaté</td></tr>
+<tr><td>34</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Simun Kukrika</td></tr>
+<tr><td>35</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Samir Räsänen</td></tr>
+<tr><td>36</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gianluigi Pasqualini</td></tr>
+<tr><td>37</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>George Miles</td></tr>
 </tbody>
 </table>
 </div>
@@ -86,7 +98,8 @@ The club plays home matches at Stade de la Chaudière in Lévis.
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2024-</td><td>Mohammed Haidar</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2026-</td><td>Théo Thomas</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2024-2026</td><td>Mohammed Haidar</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023-2024</td><td>Emanuel Alhassan</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023</td><td>Joseph Holt</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 </tbody>
@@ -101,7 +114,8 @@ The club plays home matches at Stade de la Chaudière in Lévis.
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Matthieu Barthes</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>August 25, 2024 - Present</td><td>48</td><td>19</td><td>9</td><td>20</td><td>39%</td></tr>
+<tr><td>Chris Wilson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>September 13, 2026 - Present</td><td>6</td><td>1</td><td>4</td><td>1</td><td>16%</td></tr>
+<tr><td>Matthieu Barthes</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>August 25, 2024 - August 27, 2026</td><td>77</td><td>30</td><td>19</td><td>28</td><td>38%</td></tr>
 <tr><td>Daniel Thompson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 1, 2024 - July 26, 2024</td><td>22</td><td>6</td><td>5</td><td>11</td><td>27%</td></tr>
 <tr><td>Richard Manning</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 21, 2023 - December 31, 2023</td><td>21</td><td>9</td><td>3</td><td>9</td><td>42%</td></tr>
 <tr><td>Ruben Grisoni</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 6, 2023 - May 27, 2023</td><td>12</td><td>3</td><td>3</td><td>6</td><td>25%</td></tr>
@@ -173,6 +187,11 @@ The club plays home matches at Stade de la Chaudière in Lévis.
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>12</td><td>8</td><td>14</td><td>37</td><td>44</td><td>-7</td><td>44</td><td>10th</td><td class="final-position--winner">Won</td><td>—</td><td>—</td>
   <td>—</td><td>8,390</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Tomislav Janković<br><img src="/images/flags/ca.svg" width="18" alt=""> Emanuel Alhassan</td><td>10</td>
 </tr>
+<tr>
+  <td><a href="/clubs/lévis/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>14</td><td>13</td><td>7</td><td>41</td><td>25</td><td>+16</td><td>55</td><td>6th</td><td>R1</td><td>R-U</td><td>—</td>
+  <td>R1</td><td>8,397</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Tomislav Janković<td>14</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -181,4 +200,5 @@ The club plays home matches at Stade de la Chaudière in Lévis.
 2023,11
 2024,18
 2025,10
+2026,6
 {{< /club_position_chart >}}

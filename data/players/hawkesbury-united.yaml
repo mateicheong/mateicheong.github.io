@@ -24,6 +24,7 @@
     - { year: 2023, card: 2, number: 30, apps: 4, position: GK, clean_sheets: 1 }
     - { year: 2024, card: 1, number: 1, apps: 30, position: GK, clean_sheets: 6 }
     - { year: 2025, card: 1, number: 1, apps: 30, position: GK, clean_sheets: 6 }
+    - { year: 2026, card: 1, number: 1, apps: 33, position: GK, clean_sheets: 7 }
 
 - id: josh-young
   name: "Josh Young"
@@ -51,6 +52,7 @@
   seasons:
     - { year: 2023, card: 5, number: 5, apps: 13, position: RB, goals: 0, assists: 0 }
     - { year: 2024, card: 4, number: 5, apps: 24, position: RB, goals: 0, assists: 1 }
+    - { year: 2026, card: 11, number: 41, apps: 1, position: RB, goals: 0, assists: 0 }
 
 - id: vladan-kostic
   name: "Vladan Kostić"
@@ -61,6 +63,7 @@
     - { year: 2023, card: 6, number: 31, apps: 25, position: CB, goals: 1, assists: 0 }
     - { year: 2024, card: 5, number: 32, apps: 30, position: CB, goals: 2, assists: 0 }
     - { year: 2025, card: 4, number: 4, apps: 26, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 8, number: 35, apps: 1, position: CB, goals: 0, assists: 0 }
 
 - id: toufik-mercier
   name: "Toufik Mercier"
@@ -97,6 +100,7 @@
     - { year: 2023, card: 10, number: 12, apps: 31, position: CAM, goals: 1, assists: 1 }
     - { year: 2024, card: 13, number: 12, apps: 31, position: CAM, goals: 1, assists: 0 }
     - { year: 2025, card: 12, number: 12, apps: 30, position: CAM, goals: 0, assists: 1 }
+    - { year: 2026, card: 20, number: 12, apps: 34, position: CAM, goals: 0, assists: 1 }
 
 - id: luis-vargas
   name: "Luis Vargas"
@@ -124,6 +128,7 @@
     - { year: 2023, card: 13, number: 34, apps: 30, position: CAM, goals: 0, assists: 2 }
     - { year: 2024, card: 17, number: 36, apps: 30, position: CAM, goals: 2, assists: 5 }
     - { year: 2025, card: 15, number: 33, apps: 32, position: CAM, goals: 1, assists: 8 }
+    - { year: 2026, card: 23, number: 33, apps: 37, position: CAM, goals: 2, assists: 5 }
 
 - id: malo-huet
   name: "Malo Huet"
@@ -134,6 +139,7 @@
     - { year: 2023, card: 14, number: 35, apps: 15, position: RM, goals: 0, assists: 0 }
     - { year: 2024, card: 12, number: 11, apps: 29, position: RM, goals: 1, assists: 5 }
     - { year: 2025, card: 11, number: 11, apps: 29, position: RM, goals: 3, assists: 5 }
+    - { year: 2026, card: 19, number: 11, apps: 31, position: RM, goals: 1, assists: 2 }
 
 - id: evan-gil
   name: "Evan Gil"
@@ -144,6 +150,7 @@
     - { year: 2023, card: 15, number: 36, apps: 16, position: LM, goals: 0, assists: 1 }
     - { year: 2024, card: 14, number: 33, apps: 7, position: LM, goals: 0, assists: 0 }
     - { year: 2025, card: 19, number: 38, apps: 18, position: LW, goals: 0, assists: 1 }
+    - { year: 2026, card: 29, number: 37, apps: 24, position: LW, goals: 0, assists: 0 }
 
 - id: thibaud-le-douarin
   name: "Thibaud Le Douarin"
@@ -154,6 +161,7 @@
     - { year: 2023, card: 16, number: 37, apps: 19, position: RM, goals: 1, assists: 1 }
     - { year: 2024, card: 18, number: 38, apps: 10, position: RM, goals: 2, assists: 2 }
     - { year: 2025, card: 16, number: 34, apps: 7, position: RM, goals: 1, assists: 0 }
+    - { year: 2026, card: 22, number: 32, apps: 7, position: RM, goals: 0, assists: 1 }
 
 - id: chris-burke
   name: "Chris Burke"
@@ -198,6 +206,7 @@
   seasons:
     - { year: 2024, card: 2, number: , apps: 4, position: GK, clean_sheets: 1 }
     - { year: 2025, card: 2, number: 37, apps: 6, position: GK, clean_sheets: 0 }
+    - { year: 2026, card: 2, number: 30, apps: 5, position: GK, clean_sheets: 0 }
 
 - id: will-archer
   name: "Will Archer"
@@ -206,6 +215,7 @@
   origin: "academy"
   seasons:
     - { year: 2024, card: 6, number: 37, apps: 11, position: CB, goals: 0, assists: 1 }
+    - { year: 2026, card: 15, number: 47, apps: 2, position: CB, goals: 0, assists: 0 }
 
 - id: guy-riviere
   name: "Guy Riviere"
@@ -223,6 +233,7 @@
   seasons:
     - { year: 2024, card: 11, number: 10, apps: 24, position: CAM, goals: 0, assists: 5 }
     - { year: 2025, card: 10, number: 10, apps: 33, position: CAM, goals: 0, assists: 3 }
+    - { year: 2026, card: 18, number: 10, apps: 37, position: CAM, goals: 2, assists: 4 }
 
 - id: fernando-simoes
   name: "Fernando Simões"
@@ -232,6 +243,7 @@
   seasons:
     - { year: 2024, card: 16, number: 35, apps: 28, position: RM, goals: 1, assists: 2 }
     - { year: 2025, card: 9, number: 6, apps: 29, position: RM, goals: 3, assists: 1 }
+    - { year: 2026, card: 17, number: 6, apps: 33, position: RM, goals: 5, assists: 4 }
 
 - id: edward-beltman
   name: "Edward Beltman"
@@ -256,6 +268,7 @@
   origin: "Lévis"
   seasons:
     - { year: 2024, card: 22, number: 39, apps: 13, position: ST, goals: 1, assists: 0 }
+    - { year: 2026, card: 31, number: 40, apps: 1, position: ST, goals: 0, assists: 0 }
 
 - id: calum-bennett
   name: "Calum Bennett"
@@ -264,6 +277,7 @@
   origin: "Zénith"
   seasons:
     - { year: 2025, card: 3, number: 3, apps: 32, position: LB, goals: 0, assists: 0 }
+    - { year: 2026, card: 16, number: , apps: 20, position: LB, goals: 0, assists: 2 }
 
 - id: killian-thibert
   name: "Killian Thibert"
@@ -272,6 +286,7 @@
   origin: "Cavalry FC"
   seasons:
     - { year: 2025, card: 5, number: 5, apps: 30, position: CB, goals: 1, assists: 0 }
+    - { year: 2026, card: 7, number: 15, apps: 30, position: CB, goals: 0, assists: 0 }
 
 - id: marco-baumann
   name: "Marco Baumann"
@@ -280,6 +295,7 @@
   origin: "Draveurs"
   seasons:
     - { year: 2025, card: 6, number: 30, apps: 3, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 13, number: 44, apps: 16, position: CB, goals: 0, assists: 1 }
 
 - id: andrea-longhi
   name: "Andrea Longhi"
@@ -296,22 +312,24 @@
   origin: "AS Drummond"
   seasons:
     - { year: 2025, card: 8, number: 35, apps: 25, position: RB, goals: 1, assists: 0 }
+    - { year: 2026, card: 10, number: 38, apps: 6, position: RB, goals: 0, assists: 0 }
 
 - id: michal-zientarski
   name: "Michał Zientarski"
   nationality: ca
-  born: 2004-02-10
+  born: 2000-02-10
   origin: "Zénith"
   seasons:
     - { year: 2025, card: 13, number: 14, apps: 32, position: CM, goals: 4, assists: 4 }
 
 - id: paulo-patricio
-  name: "Paulo Patricio"
+  name: "Paulo Patrício"
   nationality: ca
   born: 1998-08-22
   origin: "Deux-Rives"
   seasons:
     - { year: 2025, card: 14, number: 31, apps: 27, position: CAM, goals: 2, assists: 1 }
+    - { year: 2026, card: 21, number: 31, apps: 38, position: CAM, goals: 0, assists: 5 }
 
 - id: david-christ
   name: "David Christ"
@@ -320,11 +338,101 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 18, number: 36, apps: 30, position: ST, goals: 4, assists: 0 }
+    - { year: 2026, card: 28, number: 34, apps: 26, position: ST, goals: 3, assists: 0 }
 
 - id: matthew-brown
   name: "Matthew Brown"
   nationality: ca
-  born: 2009-09-29
+  born: 2008-09-29
   origin: "academy"
   seasons:
     - { year: 2025, card: 20, number: 39, apps: 6, position: RW, goals: 0, assists: 1 }
+    - { year: 2026, card: 30, number: 39, apps: 2, position: RW, goals: 0, assists: 0 }
+
+- id: mattia-fioriti
+  name: "Mattia Fioriti"
+  nationality: ca
+  born: 2009-08-18
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 3, number: 2, apps: 34, position: RB, goals: 2, assists: 2 }
+
+- id: chau-chun-sing
+  name: "Chau Chun Sing"
+  nationality: hk
+  born: 2007-02-17
+  origin: "Pacific FC"
+  seasons:
+    - { year: 2026, card: 4, number: 3, apps: 12, position: LB, goals: 1, assists: 1 }
+
+- id: tom-archer
+  name: "Tom Archer"
+  nationality: ca
+  born: 2007-03-16
+  origin: "Project 510"
+  seasons:
+    - { year: 2026, card: 5, number: 4, apps: 12, position: LB, goals: 0, assists: 1 }
+
+- id: luis-valente
+  name: "Luís Valente"
+  nationality: pt
+  born: 2001-05-11
+  origin: "Cavalry FC"
+  seasons:
+    - { year: 2026, card: 6, number: 5, apps: 31, position: CB, goals: 0, assists: 0 }
+
+- id: tiago-oliveira
+  name: "Tiago Oliveira"
+  nationality: ca
+  born: 2009-06-13
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 9, number: 36, apps: 4, position: RB, goals: 1, assists: 0 }
+
+- id: patrick-lemoine
+  name: "Patrick Lemoine"
+  nationality: ca
+  born: 2008-04-29
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 12, number: 43, apps: 1, position: CB, goals: 0, assists: 0 }
+
+- id: mika-inkila
+  name: "Mika Inkilä"
+  nationality: ca
+  born: 2007-04-25
+  origin: "Blainville"
+  seasons:
+    - { year: 2026, card: 14, number: 46, apps: 1, position: LB, goals: 0, assists: 0 }
+
+- id: ian-fitzsimons
+  name: "Ian Fitzsimons"
+  nationality: ca
+  born: 2007-08-09
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 24, number: 49, apps: 5, position: CM, goals: 0, assists: 0 }
+
+- id: inaki-acedo
+  name: "Iñaki Acedo"
+  nationality: ca
+  born: 2006-12-29
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 25, number: , apps: 1, position: LM, goals: 0, assists: 0 }
+
+- id: ante-zilic
+  name: "Ante Zilic"
+  nationality: ca
+  born: 2007-01-23
+  origin: "CF Montréal Academy"
+  seasons:
+    - { year: 2026, card: 26, number: 9, apps: 33, position: ST, goals: 10, assists: 1 }
+
+- id: antonin-maisonnave
+  name: "Antonin Maisonnave"
+  nationality: ca
+  born: 2007-08-15
+  origin: "AS Drummond"
+  seasons:
+    - { year: 2026, card: 27, number: 13, apps: 32, position: ST, goals: 6, assists: 0 }

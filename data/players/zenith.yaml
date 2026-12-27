@@ -16,6 +16,7 @@
     - { year: 2023, card: 1, number: 18, apps: 33, position: GK, clean_sheets: 6 }
     - { year: 2024, card: 1, number: 18, apps: 33, position: GK, clean_sheets: 9 }
     - { year: 2025, card: 1, number: 18, apps: 30, position: GK, clean_sheets: 6 }
+    - { year: 2026, card: 1, number: 18, apps: 33, position: GK, clean_sheets: 1 }
 
 - id: liam-higham
   name: "Liam Higham"
@@ -35,6 +36,7 @@
     - { year: 2023, card: 3, number: 2, apps: 32, position: CB, goals: 0, assists: 3 }
     - { year: 2024, card: 3, number: 2, apps: 33, position: CB, goals: 0, assists: 1 }
     - { year: 2025, card: 3, number: 2, apps: 20, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 3, number: 2, apps: 28, position: CB, goals: 2, assists: 1 }
 
 - id: luigi-massari
   name: "Luigi Massari"
@@ -90,6 +92,7 @@
     - { year: 2023, card: 9, number: 35, apps: 33, position: CB, goals: 2, assists: 4 }
     - { year: 2024, card: 7, number: 12, apps: 32, position: CB, goals: 4, assists: 1 }
     - { year: 2025, card: 6, number: 12, apps: 33, position: CB, goals: 0, assists: 3 }
+    - { year: 2026, card: 12, number: , apps: 23, position: CB, goals: 1, assists: 1 }
 
 - id: jean-louis-baptiste
   name: "Jean-Louis Baptiste"
@@ -99,6 +102,7 @@
   seasons:
     - { year: 2023, card: 10, number: 36, apps: 31, position: CB, goals: 6, assists: 3 }
     - { year: 2024, card: 9, number: 35, apps: 8, position: CB, goals: 1, assists: 0 }
+    - { year: 2025, card: 21, number: , apps: 5, position: CB, goals: 0, assists: 0 }
 
 - id: jaime-martinez
   name: "Jaime Martínez"
@@ -107,6 +111,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2023, card: 11, number: 37, apps: 6, position: CB, goals: 0, assists: 0 }
+    - { year: 2026, card: 10, number: , apps: 1, position: CB, goals: 0, assists: 0 }
 
 - id: hasan-ali-mohammed
   name: "Hasan Ali Mohammed"
@@ -151,6 +156,7 @@
     - { year: 2023, card: 16, number: 38, apps: 32, position: CDM, goals: 0, assists: 1 }
     - { year: 2024, card: 18, number: 33, apps: 32, position: CDM, goals: 1, assists: 7 }
     - { year: 2025, card: 10, number: 8, apps: 33, position: CDM, goals: 1, assists: 2 }
+    - { year: 2026, card: 16, number: 7, apps: 33, position: CDM, goals: 0, assists: 5 }
 
 - id: michal-zientarski
   name: "Michał Zientarski"
@@ -220,6 +226,7 @@
   seasons:
     - { year: 2024, card: 6, number: 5, apps: 31, position: CB, goals: 2, assists: 0 }
     - { year: 2025, card: 5, number: 5, apps: 30, position: CB, goals: 2, assists: 0 }
+    - { year: 2026, card: 13, number: , apps: 4, position: CB, goals: 0, assists: 0 }
 
 - id: ben-norris
   name: "Ben Norris"
@@ -228,6 +235,7 @@
   origin: "academy"
   seasons:
     - { year: 2024, card: 8, number: 34, apps: 7, position: CB, goals: 0, assists: 1 }
+    - { year: 2026, card: 5, number: 4, apps: 3, position: CB, goals: 0, assists: 0 }
 
 - id: chris-ward
   name: "Chris Ward"
@@ -253,11 +261,12 @@
   seasons:
     - { year: 2024, card: 19, number: 38, apps: 11, position: CAM, goals: 2, assists: 2 }
     - { year: 2025, card: 11, number: 37, apps: 32, position: CAM, goals: 1, assists: 1 }
+    - { year: 2026, card: 20, number: 37, apps: 31, position: CAM, goals: 1, assists: 4 }
 
 - id: tommaso-siciliano
   name: "Tommaso Siciliano"
   nationality: ca
-  born: 1999-12-04
+  born: 1999-02-27
   origin: "Bastions"
   seasons:
     - { year: 2024, card: 20, number: 9, apps: 26, position: ST, goals: 7, assists: 2 }
@@ -285,6 +294,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 2, number: , apps: 0, position: GK, clean_sheets: 0 }
+    - { year: 2026, card: 2, number: 30, apps: 2, position: GK, clean_sheets: 1 }
 
 - id: michael-powell
   name: "Michael Powell"
@@ -301,6 +311,7 @@
   origin: "Athlétique de Montréal"
   seasons:
     - { year: 2025, card: 8, number: 32, apps: 21, position: RB, goals: 1, assists: 0 }
+    - { year: 2026, card: 14, number: , apps: 1, position: RB, goals: 0, assists: 0 }
 
 - id: maurizio-bisconti
   name: "Maurizio Bisconti"
@@ -309,6 +320,7 @@
   origin: "Lévis"
   seasons:
     - { year: 2025, card: 9, number: 7, apps: 31, position: CAM, goals: 0, assists: 2 }
+    - { year: 2026, card: 15, number: 6, apps: 28, position: LM, goals: 1, assists: 3 }
 
 - id: armand-barthelemy
   name: "Armand Barthelemy"
@@ -317,6 +329,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 12, number: 39, apps: 16, position: CM, goals: 1, assists: 1 }
+    - { year: 2026, card: 19, number: 36, apps: 1, position: CM, goals: 0, assists: 0 }
 
 - id: davide-viscomi
   name: "Davide Viscomi"
@@ -333,6 +346,7 @@
   origin: "Rouyn-Noranda"
   seasons:
     - { year: 2025, card: 14, number: 6, apps: 28, position: RW, goals: 0, assists: 7 }
+    - { year: 2026, card: 24, number: 8, apps: 29, position: RW, goals: 0, assists: 4 }
 
 - id: marco-petrosino
   name: "Marco Petrosino"
@@ -341,6 +355,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2025, card: 16, number: 10, apps: 33, position: ST, goals: 10, assists: 0 }
+    - { year: 2026, card: 30, number: 34, apps: 20, position: ST, goals: 3, assists: 0 }
 
 - id: roger-neal
   name: "Roger Neal"
@@ -349,6 +364,7 @@
   origin: "Rouyn-Noranda"
   seasons:
     - { year: 2025, card: 17, number: 11, apps: 12, position: ST, goals: 5, assists: 1 }
+    - { year: 2026, card: 28, number: 32, apps: 26, position: ST, goals: 7, assists: 0 }
 
 - id: martijn-strijbosch-tukker
   name: "Martijn Strijbosch-Tukker"
@@ -357,6 +373,7 @@
   origin: "Deux-Rives"
   seasons:
     - { year: 2025, card: 18, number: 30, apps: 33, position: ST, goals: 8, assists: 2 }
+    - { year: 2026, card: 29, number: 33, apps: 15, position: ST, goals: 2, assists: 1 }
 
 - id: hendrik-springer
   name: "Hendrik Springer"
@@ -365,6 +382,7 @@
   origin: "Atlético Ottawa"
   seasons:
     - { year: 2025, card: 19, number: 31, apps: 10, position: ST, goals: 1, assists: 0 }
+    - { year: 2026, card: 25, number: 9, apps: 26, position: ST, goals: 3, assists: 0 }
 
 - id: jody-john
   name: "Jody John"
@@ -373,3 +391,116 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 20, number: , apps: 15, position: LW, goals: 1, assists: 0 }
+    - { year: 2026, card: 31, number: 40, apps: 1, position: LW, goals: 0, assists: 0 }
+
+- id: morgan-breuil
+  name: "Morgan Breuil"
+  nationality: ca
+  born: 1998-07-27
+  origin: "Laval Nord"
+  seasons:
+    - { year: 2026, card: 4, number: 3, apps: 31, position: LB, goals: 0, assists: 0 }
+
+- id: joshua-gould
+  name: "Joshua Gould"
+  nationality: ca
+  born: 1999-06-25
+  origin: "Forge FC"
+  seasons:
+    - { year: 2026, card: 6, number: 12, apps: 24, position: RB, goals: 2, assists: 1 }
+
+- id: claude-bourquin
+  name: "Claude Bourquin"
+  nationality: ca
+  born: 2009-10-31
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 7, number: 35, apps: 9, position: CB, goals: 0, assists: 0 }
+
+- id: christian-maistrello
+  name: "Christian Maistrello"
+  nationality: ca
+  born: 2002-10-14
+  origin: "Athlétique de Montréal"
+  seasons:
+    - { year: 2026, card: 8, number: 38, apps: 23, position: CB, goals: 0, assists: 0 }
+
+- id: matt-joyce
+  name: "Matt Joyce"
+  nationality: ca
+  born: 2007-10-29
+  origin: "Laval Nord"
+  seasons:
+    - { year: 2026, card: 9, number: 42, apps: 11, position: CB, goals: 0, assists: 0 }
+
+- id: aaron-bell
+  name: "Aaron Bell"
+  nationality: ca
+  born: 2007-03-12
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 11, number: , apps: 1, position: CB, goals: 0, assists: 0 }
+
+- id: neil-mcconnell
+  name: "Neil McConnell"
+  nationality: gb-nir
+  born: 1996-05-24
+  origin: "Vancouver FC"
+  seasons:
+    - { year: 2026, card: 17, number: 13, apps: 12, position: CDM, goals: 0, assists: 1 }
+
+- id: carlos-caldwell
+  name: "Carlos Caldwell"
+  nationality: ca
+  born: 1998-12-11
+  origin: "Laval Nord"
+  seasons:
+    - { year: 2026, card: 18, number: 31, apps: 12, position: LM, goals: 0, assists: 0 }
+
+- id: vladimir-korolev
+  name: "Vladimir Korolev"
+  nationality: ca
+  born: 2007-04-06
+  origin: "Oly Town FC"
+  seasons:
+    - { year: 2026, card: 21, number: 39, apps: 6, position: RM, goals: 0, assists: 0 }
+
+- id: jimmy-frugier
+  name: "Jimmy Frugier"
+  nationality: ca
+  born: 2007-08-16
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 22, number: , apps: 1, position: CDM, goals: 0, assists: 1 }
+
+- id: jean-francois-raynaud
+  name: "Jean-François Raynaud"
+  nationality: ca
+  born: 2007-11-10
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 23, number: , apps: 1, position: CM, goals: 0, assists: 0 }
+
+- id: freddie-barton
+  name: "Freddie Barton"
+  nationality: ca
+  born: 2007-06-29
+  origin: "Whitecaps Academy"
+  seasons:
+    - { year: 2026, card: 26, number: 10, apps: 31, position: ST, goals: 6, assists: 0 }
+
+- id: ryan-brossard
+  name: "Ryan Brossard"
+  nationality: ca
+  born: 1999-05-23
+  origin: "Deux-Rives"
+  seasons:
+    - { year: 2026, card: 27, number: 14, apps: 20, position: RW, goals: 2, assists: 2 }
+
+- id: riccardo-marra
+  name: "Riccardo Marra"
+  nationality: ca
+  born: 2004-05-09
+  origin: "Lévis"
+  seasons:
+    - { year: 2026, card: 32, number: , apps: 1, position: RW, goals: 0, assists: 0 }

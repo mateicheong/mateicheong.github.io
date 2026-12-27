@@ -18,7 +18,7 @@ url: /clubs/bastions_de_quebec/
 <tr><th>Stadium</th><td>Stade Beauport</td></tr>
 <tr><th>Capacity</th><td>17,620</td></tr>
 <tr><th>Owner</th><td>Stéphane Lachevre</td></tr>
-<tr><th>Head Coach</th><td>Anthony Andre</td></tr>
+<tr><th>Head Coach</th><td>Richard Manning</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -26,7 +26,7 @@ url: /clubs/bastions_de_quebec/
 {{< club_kit "bastions_away.png" "Bastions de Québec away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/bastions_de_quebec/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/bastions_de_quebec/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -37,6 +37,8 @@ url: /clubs/bastions_de_quebec/
 In September 2021, Bastions was announced as an addition to La Ligue with four other locations. As part of the league announcement, the team’s colours were revealed to be walnut and sand. Later on February 19, 2022, the Bastions revealed their branding. Inspired by the city's heritage, the badge features walls and a simplified illustration of the Citadelle of Quebec.
 
 The Bastions were awarded a spot in the Canadian Championship for their inaugural season, reaching the Quarter-finals and losing to Toronto FC 4-2 in aggregate. While finishing 6th in the domestic league, the club enjoyed success in their first season defeating local rivals <a href="/clubs/lévis/">Lévis</a> twice.
+
+In 2025 and 2026, the Québec City club finished in La Ligue last twice in a row.
 
 ## Stadium
 The club plays home matches at Stade Beauport in Québec City. The original indoor complex was renovated before the start of Bastions' season, turning the previously indoor only stadium into a stadium boasting a retractable roof and a grass surface with a capacity of 17,620. They share their stadium with Ligue1 Québec club Royal-Sélect de Beauport.
@@ -49,14 +51,18 @@ The club plays home matches at Stade Beauport in Québec City. The original indo
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Sergio Mateo</td></tr>
-<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jon Howarth</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Richard Shiels</td></tr>
+<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jordan Miller</td></tr>
 <tr><td>3</td><td>LB</td><td><img src="/images/flags/rs.svg" width="18"> SRB</td><td>Zoran Mirosavljević</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roydean Herrera</td></tr>
-<tr><td>6</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Cristian Giuliani</td></tr>
-<tr><td>8</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jake Belcher-Heard</td></tr>
-<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fred Mukiele</td></tr>
-<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jamie Coates</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lenny Renaud</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nathanael Bossard</td></tr>
+<tr><td>6</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Sam Reid</td></tr>
+<tr><td>7</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Cristian Giuliani</td></tr>
+<tr><td>8</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matt Harden</td></tr>
+<tr><td>9</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Noah Guegan</td></tr>
+<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Žarko Stojić</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fred Mukiele</td></tr>
+<tr><td>12</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Salvatore Grazioli</td></tr>
 </tbody>
 </table>
 
@@ -65,14 +71,18 @@ The club plays home matches at Stade Beauport in Québec City. The original indo
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>14</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Christopher Campbell</td></tr>
-<tr><td>31</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Noah Guegan</td></tr>
-<tr><td>32</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Baptiste Berger</td></tr>
-<tr><td>33</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dorian Giroud</td></tr>
-<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>David Kenny</td></tr>
-<tr><td>35</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Evan Jardim</td></tr>
-<tr><td>36</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matt Harden</td></tr>
-<tr><td>38</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Victor Trofimov</td></tr>
+<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Aarón Carrillo</td></tr>
+<tr><td>17</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Muhammad Ullah</td></tr>
+<tr><td>30</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Vladimir Noskov</td></tr>
+<tr><td>31</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ousmane Conté</td></tr>
+<tr><td>32</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Eliott Duhau</td></tr>
+<tr><td>33</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Riccardo Lippiello</td></tr>
+<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roydean Herrera</td></tr>
+<tr><td>35</td><td>LM</td><td><img src="/images/flags/ch.svg" width="18"> SUI</td><td>Felix Zimmermann</td></tr>
+<tr><td>36</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tim Forsbach</td></tr>
+<tr><td>37</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fergus Barnes</td></tr>
+<tr><td>38</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Luca Blaise</td></tr>
+<tr><td>39</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Evan Jardim</td></tr>
 </tbody>
 </table>
 </div>
@@ -99,7 +109,8 @@ The club plays home matches at Stade Beauport in Québec City. The original indo
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Anthony Andre</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 18, 2024 - Present</td><td>55</td><td>12</td><td>16</td><td>27</td><td>21%</td></tr>
+<tr><td>Richard Manning</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 19, 2026 - Present</td><td>35</td><td>2</td><td>7</td><td>26</td><td>5%</td></tr>
+<tr><td>Anthony Andre</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 18, 2024 - December 31, 2025</td><td>55</td><td>12</td><td>16</td><td>27</td><td>21%</td></tr>
 <tr><td>Katsuhiko Sasaki</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - May 31, 2024</td><td>53</td><td>18</td><td>15</td><td>20</td><td>33%</td></tr>
 </tbody>
 </table>
@@ -151,6 +162,11 @@ The club plays home matches at Stade Beauport in Québec City. The original indo
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>4</td><td>7</td><td>23</td><td>21</td><td>54</td><td>-33</td><td>19</td><td>18th</td><td>R2</td><td>—</td><td>—</td>
   <td>—</td><td>11,180</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Jamie Coates</td><td>6</td>
 </tr>
+<tr>
+  <td><a href="/clubs/bastions_de_quebec/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>2</td><td>7</td><td>25</td><td>22</td><td>61</td><td>-39</td><td>13</td><td>18th</td><td>R1</td><td>—</td><td>—</td>
+  <td>—</td><td>11,326</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Salvatore Grazioli</td><td>6</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -159,4 +175,5 @@ The club plays home matches at Stade Beauport in Québec City. The original indo
 2023,6
 2024,13
 2025,18
+2026,18
 {{< /club_position_chart >}}

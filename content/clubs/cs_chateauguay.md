@@ -16,9 +16,9 @@ url: /clubs/cs_chateauguay/
 <table class="infobox-rows">
 <tr><th>Founded</th><td>2022</td></tr>
 <tr><th>Stadium</th><td>Stade du Lac Saint-Louis</td></tr>
-<tr><th>Capacity</th><td>5,920</td></tr>
+<tr><th>Capacity</th><td>11,400</td></tr>
 <tr><th>Owner</th><td>Baba Lareaux</td></tr>
-<tr><th>Head Coach</th><td>Fares Poulin</td></tr>
+<tr><th>Head Coach</th><td>Harrison Connor</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -26,7 +26,7 @@ url: /clubs/cs_chateauguay/
 {{< club_kit "chateauguay_away.png" "CS Châteauguay away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/cs_chateauguay/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/cs_chateauguay/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -39,7 +39,7 @@ CS Châteauguay was officially unveiled on May 18, 2022. As well as confirming t
 Through 13 games, from the May 17 2025 to July 16 2025, Châteauguay failed to win a single match. The club ended the season 17th with 28 points. 
 
 ## Stadium
-The club plays home matches at Stade du Lac Saint-Louis in the south of Châteauguay close to the city of Mercier.
+The club plays home matches at Stade du Lac Saint-Louis in the south of Châteauguay close to the city of Mercier. The stadium was expanded before the start of the 2026 season, going from a capacity of 5,920 to 11,400.
 
 ## Players & Staff
 #### First team squad
@@ -50,15 +50,17 @@ The club plays home matches at Stade du Lac Saint-Louis in the south of Château
 </thead>
 <tbody>
 <tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Will Hall-Jones</td></tr>
-<tr><td>2</td><td>RB</td><td><img src="/images/flags/il.svg" width="18"> ISR</td><td>David Amsalem</td></tr>
+<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Wang Jianyu</td></tr>
 <tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>George Bostock</td></tr>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Luca Paradiso</td></tr>
-<tr><td>5</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joe Hill</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Damian Mazur</td></tr>
 <tr><td>6</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nigel Wickham</td></tr>
-<tr><td>7</td><td>RM</td><td><img src="/images/flags/cz.svg" width="18"> CZE</td><td>David Jakubov</td></tr>
-<tr><td>9</td><td>ST</td><td><img src="/images/flags/jm.svg" width="18"> JAM</td><td>Kevin Haughton</td></tr>
+<tr><td>7</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrés Aldao</td></tr>
+<tr><td>8</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohammed Haidar</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jean-Max Basquiat</td></tr>
 <tr><td>10</td><td>CAM</td><td><img src="/images/flags/ht.svg" width="18"> HAI</td><td>Henri Ardouin</td></tr>
-<tr><td>10</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrés Aldao</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dustin Stearns</td></tr>
+<tr><td>12</td><td>RB</td><td><img src="/images/flags/il.svg" width="18"> ISR</td><td>David Amsalem</td></tr>
+<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joseph Adams</td></tr>
 </tbody>
 </table>
 
@@ -67,16 +69,17 @@ The club plays home matches at Stade du Lac Saint-Louis in the south of Château
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>12</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dustin Stearns</td></tr>
-<tr><td>13</td><td>CB</td><td><img src="/images/flags/ch.svg" width="18"> SUI</td><td>Keke Aznar</td></tr>
 <tr><td>14</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Reece Mason</td></tr>
-<tr><td>30</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Erik Rushton</td></tr>
-<tr><td>31</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jean-Max Basquiat</td></tr>
-<tr><td>32</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dino Dervišević</td></tr>
-<tr><td>32</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Clive Clunan</td></tr>
-<tr><td>36</td><td>CB</td><td><img src="/images/flags/ht.svg" width="18"> HAI</td><td>Jacques Neptune</td></tr>
-<tr><td>41</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Robert Kraljević</td></tr>
-<tr><td>43</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>José Boli</td></tr>
+<tr><td>30</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nuno Garcia</td></tr>
+<tr><td>31</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Baptiste Geffroy</td></tr>
+<tr><td>32</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Steve McMahon</td></tr>
+<tr><td>33</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joe Hill</td></tr>
+<tr><td>34</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lucas Basset</td></tr>
+<tr><td>35</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Robert Kraljević</td></tr>
+<tr><td>36</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Erik Rushton</td></tr>
+<tr><td>37</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gavin Ayres</td></tr>
+<tr><td>38</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Clive Clunan</td></tr>
+<tr><td>40</td><td>CB</td><td><img src="/images/flags/ht.svg" width="18"> HAI</td><td>Jacques Neptune</td></tr>
 </tbody>
 </table>
 </div>
@@ -88,7 +91,8 @@ The club plays home matches at Stade du Lac Saint-Louis in the south of Château
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2024-</td><td>Dustin Stearns</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2026</td><td>Reece Mason</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2024-2025</td><td>Dustin Stearns</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2024</td><td>Tom Weeks</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023-2024</td><td>Andrea Longhi</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 </tbody>
@@ -103,7 +107,8 @@ The club plays home matches at Stade du Lac Saint-Louis in the south of Château
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Fares Poulin</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 5, 2023 - Present</td><td>108</td><td>30</td><td>28</td><td>50</td><td>27%</td></tr>
+<tr><td>Harrison Connor</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>August 5, 2026 - Present</td><td>12</td><td>3</td><td>2</td><td>7</td><td>25%</td></tr>
+<tr><td>Fares Poulin</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 5, 2023 - July 31, 2026</td><td>130</td><td>36</td><td>37</td><td>57</td><td>27%</td></tr>
 </tbody>
 </table>
 </div>
@@ -141,7 +146,7 @@ The club plays home matches at Stade du Lac Saint-Louis in the south of Château
 <tbody>
 <tr>
   <td><a href="/clubs/cs_chateauguay/2023/">2023</a></td>
-  <td><a href="/seasons/2024/">LLQ</a></td><td>34</td><td>12</td><td>8</td><td>14</td><td>48</td><td>52</td><td>-4</td><td>44</td><td>10th</td><td>R1</td><td>—</td><td>—</td>
+  <td><a href="/seasons/2023/">LLQ</a></td><td>34</td><td>12</td><td>8</td><td>14</td><td>48</td><td>52</td><td>-4</td><td>44</td><td>10th</td><td>R1</td><td>—</td><td>—</td>
   <td>—</td><td>5,910</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Nikola Blažević</td><td>14</td>
 </tr>
 <tr>
@@ -154,6 +159,11 @@ The club plays home matches at Stade du Lac Saint-Louis in the south of Château
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>5</td><td>13</td><td>16</td><td>32</td><td>55</td><td>-23</td><td>28</td><td>17th</td><td>QF</td><td>—</td><td>—</td>
   <td>—</td><td>5,916</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Dustin Stearns</td><td>9</td>
 </tr>
+<tr>
+  <td><a href="/clubs/cs_chateauguay/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>9</td><td>11</td><td>14</td><td>35</td><td>44</td><td>-9</td><td>38</td><td>12th</td><td>R1</td><td>—</td><td>—</td>
+  <td>—</td><td>11,118</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Lucas Basset</td><td>7</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -162,4 +172,5 @@ The club plays home matches at Stade du Lac Saint-Louis in the south of Château
 2023,10
 2024,14
 2025,17
+2026,12
 {{< /club_position_chart >}}

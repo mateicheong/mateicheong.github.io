@@ -20,7 +20,7 @@ url: /clubs/rouyn_noranda/
 <tr><th>Owner</th><td>Jean-Paul Carre</td></tr>
 <tr><th>Head Coach</th><td>Spencer Lay</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/rouyn_noranda/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/rouyn_noranda/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -30,9 +30,13 @@ url: /clubs/rouyn_noranda/
 ## History
 In September 2022, as a late addition to <a href="/competitions/la-ligue/">La Ligue</a>, Rouyn-Noranda were officially announced as a founding member.
 
-On their first season as a team, and in the first ever La Ligue season, the club took home their first ever trophy home. The title was decided on goal difference, being tied on points with <a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a>.
+On their first season as a team, and in the first ever La Ligue season, the club took home their first ever trophy. The title was decided on goal difference, being tied on points with <a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a>.
 
-In April 2024, following their league win, the Rouyn-Noranda won the first <a href="/competitions/la-supercoupe/">La Supercoupe</a>, a trophy contested against last season's <a href="/competitions/coupe_du_québec/">Coupe du Québec</a> winners <a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a>.
+In April 2024, following their league win, Rouyn-Noranda won the first <a href="/competitions/la-supercoupe/">La Supercoupe</a>, a trophy contested against last season's <a href="/competitions/coupe_du_québec/">Coupe du Québec</a> winners <a href="/clubs/petite-bourgogne/">Petite-Bourgogne</a>.
+
+The rest of the <a href="/clubs/rouyn_noranda/2024/">2024 season</a> was more difficult, as the defending champions finished 10th in the league. Spencer Lay became head coach in September 2024 and led the club back up to 5th in <a href="/clubs/rouyn_noranda/2025/">2025</a>.
+
+In <a href="/clubs/rouyn_noranda/2026/">October 2026</a>, Rouyn-Noranda won their first <a href="/competitions/coupe_du_québec/2026/">Coupe du Québec</a>, beating <a href="/clubs/hawkesbury_united/">Hawkesbury United</a> 2-0 at the Olympic Stadium in Montréal. They became the second club after <a href="/clubs/locomotive/">Locomotive</a> to have won all three of Québec's major trophies.
 
 ## Stadium
 The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium boasts a dome that covers the field to accomodate year round use. Setting up these facilities required a tremendous amount of effort and extensive discussions with the provincial government to secure funding. It was a necessity into bringing a team in the Abitibi-Témiscamingue region in Québec. 
@@ -45,15 +49,19 @@ The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium bo
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lucas Narciso</td></tr>
 <tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Hugo Silva</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan van Duijn</td></tr>
+<tr><td>5</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Adis Ivanović</td></tr>
 <tr><td>6</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Les Thomas</td></tr>
 <tr><td>8</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Juan David Carabalí</td></tr>
-<tr><td>9</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Johan Arnaud</td></tr>
-<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Connor Burke</td></tr>
-<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jonathan Hogg</td></tr>
-<tr><td>12</td><td>RM</td><td><img src="/images/flags/cn.svg" width="18"> CHN</td><td>Zhang Ya</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Connor Burke</td></tr>
+<tr><td>10</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>George Forrester</td></tr>
+<tr><td>11</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Johan Arnaud</td></tr>
+<tr><td>12</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jonathan Hogg</td></tr>
+<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Olivier Dos Santos</td></tr>
+<tr><td>14</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan van Duijn</td></tr>
+<tr><td>15</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Niall Hall</td></tr>
+<tr><td>30</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>John Gallagher</td></tr>
+<tr><td>31</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nikola Blažević</td></tr>
 </tbody>
 </table>
 
@@ -62,14 +70,18 @@ The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium bo
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Olivier Dos Santos</td></tr>
-<tr><td>15</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Adis Ivanović</td></tr>
-<tr><td>30</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Branko Stamenković</td></tr>
-<tr><td>31</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mark Warren</td></tr>
-<tr><td>32</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Felipe Ybom</td></tr>
-<tr><td>33</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jordan Miller</td></tr>
-<tr><td>35</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matteo Mosciatti</td></tr>
-<tr><td>36</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brian Rowland</td></tr>
+<tr><td>32</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Branko Stamenković</td></tr>
+<tr><td>33</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamed Soumah</td></tr>
+<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marko Ivančić</td></tr>
+<tr><td>35</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lucas Narciso</td></tr>
+<tr><td>36</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tony Walcott</td></tr>
+<tr><td>37</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matteo Mosciatti</td></tr>
+<tr><td>38</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brian Rowland</td></tr>
+<tr><td>39</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Philippe Geneste</td></tr>
+<tr><td>40</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Blagojce Stankovski</td></tr>
+<tr><td>41</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Robert Kersten</td></tr>
+<tr><td>42</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mihajlo Mašić</td></tr>
+<tr><td>44</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan Copeland</td></tr>
 </tbody>
 </table>
 </div>
@@ -81,7 +93,8 @@ The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium bo
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2024-</td><td>Umberto Di Vincenzo</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2026-</td><td>Johan Arnaud</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2024</td><td>Umberto Di Vincenzo</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023</td><td>Robin Graff</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023</td><td>Mickael Thebault</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 </tbody>
@@ -96,7 +109,7 @@ The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium bo
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Spencer Lay</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>September 23, 2024 - Present</td><td>41</td><td>17</td><td>9</td><td>15</td><td>41%</td></tr>
+<tr><td>Spencer Lay</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>September 23, 2024 - Present</td><td>83</td><td>37</td><td>19</td><td>27</td><td>44%</td></tr>
 <tr><td>Richard Manning</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>December 31, 2023 - August 31, 2024</td><td>31</td><td>11</td><td>10</td><td>10</td><td>35%</td></tr>
 <tr><td>Yanis Campana</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 6, 2023 - December 15, 2023</td><td>38</td><td>23</td><td>9</td><td>6</td><td>60%</td></tr>
 </tbody>
@@ -111,14 +124,21 @@ The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium bo
 </thead>
 <tbody>
 <tr>
-<td rowspan="2" class="season-league-table__qual-block">Domestic</td>
+<td rowspan="3" class="season-league-table__qual-block">Domestic</td>
   <td><a href="/competitions/la-ligue/">La Ligue</a></td>
   <td>1</td>
   <td><a href="/seasons/2023/">2023</a></td>
 </tr>
-  <td><a href="/competitions/la-supercoupe/">La Supercoupe</a></td>
+  <tr>
+<td><a href="/competitions/coupe_du_québec/">Coupe du Québec</a></td>
+  <td>1</td>
+  <td><a href="/competitions/coupe_du_québec/2026/">2026</a></td>
+</tr>
+  <tr>
+<td><a href="/competitions/la-supercoupe/">La Supercoupe</a></td>
   <td>1</td>
   <td>2024</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -167,6 +187,10 @@ The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium bo
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>15</td><td>9</td><td>10</td><td>41</td><td>36</td><td>+5</td><td>54</td><td>5th</td><td>R1</td><td>—</td><td>—</td>
   <td>—</td><td>5,334</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Jonathan Hogg</td><td>11</td>
 </tr>
+<tr>
+  <td><a href="/clubs/rouyn_noranda/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>14</td><td>10</td><td>10</td><td>41</td><td>32</td><td>+9</td><td>52</td><td>9th</td><td class="final-position--winner">Won</td><td>—</td><td>QF</td><td>—</td><td>5,308</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Jonathan Hogg</td><td>11</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -175,4 +199,5 @@ The club plays at Place Osisko in Rouyn-Noranda (capacity 5,340). The stadium bo
 2023,1
 2024,10
 2025,5
+2026,9
 {{< /club_position_chart >}}

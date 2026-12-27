@@ -26,7 +26,7 @@ url: /clubs/laval_nord/
 {{< club_kit "laval_away.png" "Laval Nord away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/laval_nord/2025/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/laval_nord/2026/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -53,18 +53,19 @@ Laval Nord plays home matches at Parc Cartier in Laval.
 </thead>
 <tbody>
 <tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Noah Guth</td></tr>
-<tr><td>4</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Josh Morrison</td></tr>
-<tr><td>5</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Giacomo Sanna</td></tr>
-<tr><td>7</td><td>RM</td><td><img src="/images/flags/gb-nir.svg" width="18"> NIR</td><td>Lewis Mooney</td></tr>
-<tr><td>8</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Darren Howell</td></tr>
-<tr><td>8</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Guillaume Ott</td></tr>
-<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Valentin Savitskiy</td></tr>
-<tr><td>10</td><td>ST</td><td><img src="/images/flags/ua.svg" width="18"> UKR</td><td>Oleh Sydorenko</td></tr>
+<tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nicodème Pruvot</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Alexis Teixeira</td></tr>
+<tr><td>5</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Josh Morrison</td></tr>
+<tr><td>6</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Guillaume Maurin</td></tr>
+<tr><td>8</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ben Hill</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ua.svg" width="18"> UKR</td><td>Oleh Sydorenko</td></tr>
+<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lucas Ozimec</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Guillaume Burger</td></tr>
+<tr><td>12</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Toni Turkalj</td></tr>
 <tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jack Ryan</td></tr>
-<tr><td>23</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kévin Papon</td></tr>
-<tr><td>30</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Carlos Caldwell</td></tr>
-<tr><td>31</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Omar Chen</td></tr>
-<tr><td>32</td><td>CM</td><td><img src="/images/flags/ua.svg" width="18"> UKR</td><td>Dmytro Zubkov</td></tr>
+<tr><td>14</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Steve Richardson</td></tr>
+<tr><td>30</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kamil Ducasse</td></tr>
+<tr><td>31</td><td>RM</td><td><img src="/images/flags/tr.svg" width="18"> TUR</td><td>Meftun Karaoğlan</td></tr>
 </tbody>
 </table>
 
@@ -73,20 +74,20 @@ Laval Nord plays home matches at Parc Cartier in Laval.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>33</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Alain Zimmermann</td></tr>
-<tr><td>34</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Morgan Breuil</td></tr>
-<tr><td>35</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matt Joyce</td></tr>
-<tr><td>36</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gilbert Bootsma</td></tr>
-<tr><td>37</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tim Forsbach</td></tr>
-<tr><td>38</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Killian Ruiz</td></tr>
-<tr><td>39</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kamil Ducasse</td></tr>
-<tr><td>40</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Pierre Morisse</td></tr>
+<tr><td>32</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Omar Chen</td></tr>
+<tr><td>33</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Théo Gibert</td></tr>
+<tr><td>34</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Darren Howell</td></tr>
+<tr><td>35</td><td>CM</td><td><img src="/images/flags/ua.svg" width="18"> UKR</td><td>Dmytro Zubkov</td></tr>
+<tr><td>36</td><td>CB</td><td><img src="/images/flags/sy.svg" width="18"> SYR</td><td>Ammar Haddad</td></tr>
+<tr><td>37</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrea Aiello</td></tr>
+<tr><td>38</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gilbert Bootsma</td></tr>
+<tr><td>39</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Killian Ruiz</td></tr>
+<tr><td>40</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Valentin Savitskiy</td></tr>
 <tr><td>41</td><td>CB</td><td><img src="/images/flags/ua.svg" width="18"> UKR</td><td>Vladyslav Davydov</td></tr>
-<tr><td>42</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dean Blackburn</td></tr>
-<tr><td>43</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Paolo Morello</td></tr>
-<tr><td>44</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Iván Huerta</td></tr>
-<tr><td>45</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jarid Budd</td></tr>
-<tr><td>46</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Théo Gibert</td></tr>
+<tr><td>42</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Giacomo Sanna</td></tr>
+<tr><td>43</td><td>LM</td><td><img src="/images/flags/me.svg" width="18"> MNE</td><td>Nenad Vujović</td></tr>
+<tr><td>44</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jarid Budd</td></tr>
+<tr><td>48</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Raúl Franco</td></tr>
 </tbody>
 </table>
 </div>
@@ -114,7 +115,7 @@ Laval Nord plays home matches at Parc Cartier in Laval.
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Henri Schweitzer</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 25, 2023 - Present</td><td>98</td><td>33</td><td>18</td><td>47</td><td>33%</td></tr>
+<tr><td>Henri Schweitzer</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 25, 2023 - Present</td><td>134</td><td>48</td><td>30</td><td>56</td><td>35%</td></tr>
 <tr><td>Cédric Heitz</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 9, 2023 - June 3, 2023</td><td>14</td><td>2</td><td>6</td><td>6</td><td>14%</td></tr>
 </tbody>
 </table>
@@ -166,6 +167,11 @@ Laval Nord plays home matches at Parc Cartier in Laval.
   <td><a href="/seasons/2025/">LLQ</a></td><td>34</td><td>11</td><td>8</td><td>15</td><td>40</td><td>49</td><td>-9</td><td>41</td><td>12th</td><td>R-U</td><td>—</td><td>—</td>
   <td>—</td><td>10,195</td><td><img src="/images/flags/ua.svg" width="18" alt=""> Oleh Sydorenko</td><td>12</td>
 </tr>
+<tr>
+  <td><a href="/clubs/laval_nord/2026/">2026</a></td>
+  <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>14</td><td>12</td><td>8</td><td>51</td><td>38</td><td>+13</td><td>54</td><td>7th</td><td>R2</td><td>—</td><td>—</td>
+  <td>—</td><td>10,215</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Lucas Ozimec</td><td>17</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -174,4 +180,5 @@ Laval Nord plays home matches at Parc Cartier in Laval.
 2023,15
 2024,15
 2025,12
+2026,7
 {{< /club_position_chart >}}

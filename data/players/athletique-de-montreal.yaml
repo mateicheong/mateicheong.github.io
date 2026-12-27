@@ -32,6 +32,7 @@
     - { year: 2023, card: 3, number: 37, apps: 2, position: GK, clean_sheets: 0 }
     - { year: 2024, card: 2, number: 30, apps: 27, position: GK, clean_sheets: 15 }
     - { year: 2025, card: 2, number: 30, apps: 33, position: GK, clean_sheets: 8 }
+    - { year: 2026, card: 2, number: 30, apps: 30, position: GK, clean_sheets: 6 }
 
 - id: scott-nguyen
   name: "Scott Nguyen"
@@ -51,6 +52,7 @@
     - { year: 2023, card: 5, number: 5, apps: 16, position: CB, goals: 0, assists: 0 }
     - { year: 2024, card: 7, number: 5, apps: 32, position: CB, goals: 1, assists: 2 }
     - { year: 2025, card: 8, number: 5, apps: 30, position: CB, goals: 0, assists: 2 }
+    - { year: 2026, card: 6, number: 4, apps: 28, position: CB, goals: 0, assists: 1 }
 
 - id: jannik-bruckert
   name: "Jannik Bruckert"
@@ -61,6 +63,7 @@
     - { year: 2023, card: 6, number: 30, apps: 36, position: LB, goals: 0, assists: 0 }
     - { year: 2024, card: 5, number: 3, apps: 30, position: LB, goals: 1, assists: 0 }
     - { year: 2025, card: 6, number: 3, apps: 28, position: LB, goals: 0, assists: 2 }
+    - { year: 2026, card: 9, number: 34, apps: 33, position: LB, goals: 0, assists: 3 }
 
 - id: coen-westra
   name: "Coen Westra"
@@ -153,6 +156,7 @@
     - { year: 2023, card: 16, number: 32, apps: 27, position: LM, goals: 0, assists: 1 }
     - { year: 2024, card: 22, number: , apps: 1, position: LM, goals: 2, assists: 0 }
     - { year: 2025, card: 20, number: 39, apps: 2, position: LM, goals: 0, assists: 0 }
+    - { year: 2026, card: 21, number: 35, apps: 1, position: LM, goals: 0, assists: 0 }
 
 - id: joe-charlesworth
   name: "Joe Charlesworth"
@@ -243,6 +247,7 @@
     - { year: 2023, card: 26, number: 31, apps: 34, position: ST, goals: 5, assists: 2 }
     - { year: 2024, card: 25, number: 11, apps: 37, position: ST, goals: 12, assists: 3 }
     - { year: 2025, card: 22, number: 11, apps: 36, position: ST, goals: 6, assists: 0 }
+    - { year: 2026, card: 28, number: 13, apps: 31, position: ST, goals: 8, assists: 4 }
 
 - id: marko-kovacevic
   name: "Marko Kovacevic"
@@ -294,6 +299,7 @@
   seasons:
     - { year: 2024, card: 3, number: 41, apps: 0, position: GK, clean_sheets: 0 }
     - { year: 2025, card: 3, number: , apps: 0, position: GK, clean_sheets: 0 }
+    - { year: 2026, card: 3, number: 31, apps: 0, position: GK, clean_sheets: 0 }
 
 - id: joshua-gould
   name: "Joshua Gould"
@@ -311,6 +317,7 @@
   seasons:
     - { year: 2024, card: 6, number: 4, apps: 34, position: CB, goals: 2, assists: 0 }
     - { year: 2025, card: 7, number: 4, apps: 32, position: CB, goals: 0, assists: 3 }
+    - { year: 2026, card: 14, number: , apps: 4, position: CB, goals: 0, assists: 0 }
 
 - id: andrea-longhi
   name: "Andrea Longhi"
@@ -337,6 +344,7 @@
   seasons:
     - { year: 2024, card: 12, number: 43, apps: 0, position: RB, goals: 0, assists: 0 }
     - { year: 2025, card: 12, number: 41, apps: 15, position: RB, goals: 0, assists: 0 }
+    - { year: 2026, card: 12, number: 39, apps: 3, position: RB, goals: 0, assists: 0 }
 
 - id: andrew-mason
   name: "Andrew Mason"
@@ -354,6 +362,7 @@
   origin: "Victoria Highlanders"
   seasons:
     - { year: 2025, card: 1, number: 1, apps: 3, position: GK, clean_sheets: 2 }
+    - { year: 2026, card: 1, number: 1, apps: 7, position: GK, clean_sheets: 2 }
 
 - id: herve-guegan
   name: "Hervé Guegan"
@@ -362,6 +371,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2025, card: 5, number: 2, apps: 0, position: LB, goals: 0, assists: 0 }
+    - { year: 2026, card: 13, number: 40, apps: 1, position: RB, goals: 0, assists: 0 }
 
 - id: jorge-moreira
   name: "Jorge Moreira"
@@ -370,6 +380,7 @@
   origin: "Whitecaps Academy"
   seasons:
     - { year: 2025, card: 9, number: 10, apps: 5, position: LB, goals: 0, assists: 0 }
+    - { year: 2026, card: 8, number: 10, apps: 20, position: LB, goals: 0, assists: 0 }
 
 - id: andrija-dokic
   name: "Andrija Đokić"
@@ -378,6 +389,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 13, number: 45, apps: 15, position: CB, goals: 1, assists: 0 }
+    - { year: 2026, card: 11, number: 38, apps: 9, position: CB, goals: 0, assists: 0 }
 
 - id: louka-gil
   name: "Louka Gil"
@@ -386,6 +398,7 @@
   origin: "Hawkesbury United"
   seasons:
     - { year: 2025, card: 15, number: 9, apps: 29, position: CM, goals: 3, assists: 1 }
+    - { year: 2026, card: 18, number: 12, apps: 32, position: CAM, goals: 4, assists: 1 }
 
 - id: guillaume-heitz
   name: "Guillaume Heitz"
@@ -394,6 +407,7 @@
   origin: "Kichi Sibi"
   seasons:
     - { year: 2025, card: 16, number: 34, apps: 34, position: CM, goals: 2, assists: 5 }
+    - { year: 2026, card: 25, number: , apps: 4, position: CM, goals: 0, assists: 0 }
 
 - id: rodrigo-marques
   name: "Rodrigo Marques"
@@ -410,6 +424,7 @@
   origin: "Locomotive"
   seasons:
     - { year: 2025, card: 21, number: 49, apps: 12, position: LM, goals: 1, assists: 1 }
+    - { year: 2026, card: 22, number: 37, apps: 21, position: LM, goals: 0, assists: 2 }
 
 - id: marc-coicou
   name: "Marc Coicou"
@@ -418,6 +433,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 25, number: 40, apps: 27, position: RW, goals: 1, assists: 1 }
+    - { year: 2026, card: 29, number: 32, apps: 2, position: RW, nationality: ht, goals: 0, assists: 0 }
 
 - id: buhle-sithole
   name: "Buhle Sithole"
@@ -426,3 +442,108 @@
   origin: "Pacific FC"
   seasons:
     - { year: 2025, card: 26, number: 42, apps: 6, position: ST, goals: 1, assists: 0 }
+    - { year: 2026, card: 26, number: 9, apps: 33, position: ST, goals: 4, assists: 0 }
+
+- id: silvio-messina
+  name: "Silvio Messina"
+  nationality: ca
+  born: 2009-09-01
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 4, number: 2, apps: 0, position: RB, goals: 0, assists: 0 }
+
+- id: marko-vugrinec
+  name: "Marko Vugrinec"
+  nationality: ca
+  born: 2003-10-24
+  origin: "AS Drummond"
+  seasons:
+    - { year: 2026, card: 5, number: 3, apps: 31, position: RB, goals: 2, assists: 3 }
+
+- id: brandon-swinburn
+  name: "Brandon Swinburn"
+  nationality: ca
+  born: 1997-03-13
+  origin: "Kichi Sibi"
+  seasons:
+    - { year: 2026, card: 7, number: 5, apps: 26, position: CB, goals: 0, assists: 0 }
+
+- id: francisco-dominguez
+  name: "Francisco Domínguez"
+  nationality: ca
+  born: 2009-04-08
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 10, number: 36, apps: 13, position: CB, goals: 1, assists: 0 }
+
+- id: milton-sarmiento
+  name: "Milton Sarmiento"
+  nationality: co
+  born: 1996-01-12
+  origin: "Cavalry FC"
+  seasons:
+    - { year: 2026, card: 15, number: 6, apps: 35, position: CM, goals: 2, assists: 6 }
+
+- id: kyle-angell
+  name: "Kyle Angell"
+  nationality: ca
+  born: 2007-05-21
+  origin: "Métabéroutin"
+  seasons:
+    - { year: 2026, card: 16, number: 7, apps: 29, position: RM, goals: 6, assists: 1 }
+
+- id: brima-kargbo
+  name: "Brima Kargbo"
+  nationality: sl
+  born: 2008-11-01
+  origin: "Draveurs"
+  seasons:
+    - { year: 2026, card: 17, number: 8, apps: 34, position: CDM, goals: 2, assists: 4 }
+
+- id: mathys-comte
+  name: "Mathys Comte"
+  nationality: ca
+  born: 2007-02-23
+  origin: "CF Montréal Academy"
+  seasons:
+    - { year: 2026, card: 19, number: 17, apps: 34, position: CDM, goals: 1, assists: 1 }
+
+- id: tjeerd-inge
+  name: "Tjeerd Inge"
+  nationality: ca
+  born: 2003-10-03
+  origin: "Kichi Sibi"
+  seasons:
+    - { year: 2026, card: 20, number: 33, apps: 6, position: RM, goals: 0, assists: 0 }
+
+- id: mikolaj-stolarski
+  name: "Mikołaj Stolarski"
+  nationality: ca
+  born: 2007-09-27
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 23, number: 41, apps: 3, position: CM, goals: 1, assists: 0 }
+
+- id: tayeb-belahouel
+  name: "Tayeb Belahouel"
+  nationality: ca
+  born: 2007-04-11
+  origin: "Brevard FC"
+  seasons:
+    - { year: 2026, card: 24, number: 43, apps: 15, position: CM, goals: 0, assists: 2 }
+
+- id: felipe-ybom
+  name: "Felipe Ybom"
+  nationality: ca
+  born: 2007-08-14
+  origin: "Rouyn-Noranda"
+  seasons:
+    - { year: 2026, card: 27, number: 11, apps: 32, position: LW, goals: 0, assists: 1 }
+
+- id: denys-konovalov
+  name: "Denys Konovalov"
+  nationality: ca
+  born: 2009-12-18
+  origin: "academy"
+  seasons:
+    - { year: 2026, card: 30, number: 42, apps: 2, position: ST, goals: 0, assists: 0 }
