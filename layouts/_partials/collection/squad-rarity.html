@@ -13,6 +13,8 @@
 
   The squad is then ranked by score: the top 11% (at least 1) are Epic, the next 24% Rare, the rest
   Common, the same overall mix as the earlier rule. Equal scores: lower card number first.
+  Players in the Team of the season (on the season pages) are always at least Epic, on top of those. Nobody
+  else's rarity changes because of it.
   While goals and assists are empty, output counts as 0 and playing time decides.
 */}}
 {{- $club := .club -}}
@@ -28,14 +30,20 @@
 -}}
 
 {{- /* The squad that season, and the team's total output. */ -}}
+{{- $stars := slice -}}
+{{- $clubName := (partialCached "collection/club.html" $club $club).name -}}
+{{- range partialCached "players/awards.html" "all" "all" -}}
+  {{- if and (eq .title "Team of the season") (eq .year $year) (eq .club $clubName) }}{{ $stars = $stars | append .name }}{{ end -}}
+{{- end -}}
 {{- $squad := slice -}}
 {{- $team := 0.0 -}}
 {{- range index site.Data.players $club -}}
+  {{- $star := in $stars .name -}}
   {{- range .seasons -}}
     {{- if eq (string .year) $year -}}
       {{- $out := add (float (.goals | default 0)) (mul 0.7 (float (.assists | default 0))) -}}
       {{- if ne .position "GK" }}{{ $team = add $team $out }}{{ end -}}
-      {{- $squad = $squad | append (dict "card" (int .card) "position" .position "apps" (float .apps) "out" $out "cs" (float (.clean_sheets | default 0))) -}}
+      {{- $squad = $squad | append (dict "card" (int .card) "star" $star "position" .position "apps" (float .apps) "out" $out "cs" (float (.clean_sheets | default 0))) -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
@@ -51,7 +59,7 @@
   {{- end -}}
   {{- $score := add (mul (sub 1 $w) (div .apps $matches)) (mul $w $output) -}}
   {{- /* tiny tie-break so equal scores keep card order */ -}}
-  {{- $scored = $scored | append (dict "card" .card "key" (sub $score (mul .card 0.000001))) -}}
+  {{- $scored = $scored | append (dict "card" .card "star" .star "key" (sub $score (mul .card 0.000001))) -}}
 {{- end -}}
 
 {{- $n := len $scored -}}
@@ -60,7 +68,7 @@
 {{- $result := dict -}}
 {{- range $i, $e := sort $scored "key" "desc" -}}
   {{- $r := "common" -}}
-  {{- if lt $i $epic }}{{ $r = "epic" }}{{ else if lt $i (add $epic $rare) }}{{ $r = "rare" }}{{ end -}}
+  {{- if or $e.star (lt $i $epic) }}{{ $r = "epic" }}{{ else if lt $i (add $epic $rare) }}{{ $r = "rare" }}{{ end -}}
   {{- $result = merge $result (dict (string $e.card) $r) -}}
 {{- end -}}
 {{- return $result -}}

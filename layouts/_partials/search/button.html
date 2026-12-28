@@ -1,0 +1,18 @@
+{{/* Search: the button in the header and the search box it opens (assets/js/site-search.js, assets/css/site-search.css). */}}
+{{- $css := resources.Get "css/site-search.css" | minify | fingerprint -}}
+{{- $js := resources.Get "js/site-search.js" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<button type="button" class="site-search-open" id="site-search-open" aria-haspopup="dialog" aria-label="Search" title="Search ( / )">
+{{ partial "lucide.html" (dict "name" "search" "size" 16) }}
+<span class="site-search-open__text">Search</span>
+</button>
+<dialog class="site-search" id="site-search" aria-label="Search" data-list="{{ partialCached "search/index.html" "all" "all" }}">
+<div class="site-search__bar">
+{{ partial "lucide.html" (dict "name" "search" "size" 20) }}
+<input type="text" id="site-search-input" class="site-search__input" placeholder="Search La Ligue" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-label="Search La Ligue" aria-expanded="false" aria-controls="site-search-results" aria-autocomplete="list">
+<button type="button" class="site-search__close" id="site-search-close">Close</button>
+</div>
+<p class="site-search__note" id="site-search-note" role="status"></p>
+<div class="site-search__results" id="site-search-results" role="listbox" aria-label="Results"></div>
+</dialog>
+<script src="{{ $js.RelPermalink }}" defer></script>

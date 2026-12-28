@@ -13,27 +13,33 @@
         </div>
 
         <div id="header_right">
+            {{ partial "search/button.html" . }}
             {{- /* Collection (card-collecting) section link */ -}}
-            <a href="{{ "collection/" | relURL }}" class="header-collection-link{{ if eq .Section "collection" }} is-active{{ end }}">Collection</a>
+            <a href="{{ "collection/" | relURL }}" class="header-collection-link{{ if eq .Section "collection" }} is-active{{ end }}">{{ partial "lucide.html" (dict "name" "playing-cards-fan" "size" 18) }}Collection</a>
             <style>
                 header .header-collection-link {
                     display: inline-flex;
                     align-items: center;
-                    padding: 6px 14px;
+                    gap: 7px;
+                    padding: 6px 14px 6px 11px;
                     font-size: 15px;
                     font-weight: 700;
                     line-height: 1.2;
-                    color: var(--color-text);
+                    color: #fff;
                     text-decoration: none;
-                    border: 1px solid rgba(255, 255, 255, 0.14);
+                    background: #1B6FAB;
+                    border: 1px solid transparent;
                     border-radius: 999px;
                     transition: border-color 0.15s, background-color 0.15s;
                 }
                 header .header-collection-link:hover,
                 header .header-collection-link:focus-visible,
                 header .header-collection-link.is-active {
-                    background: rgba(255, 255, 255, 0.06);
-                    border-color: rgba(255, 255, 255, 0.35);
+                    background: #2383C7;
+                }
+                @media (max-width: 400px) {
+                    header .header-collection-link { padding: 6px 12px; }
+                    header .header-collection-link svg { display: none; }
                 }
             </style>
             {{ if hugo.IsMultilingual }}

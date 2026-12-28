@@ -1,0 +1,73 @@
+{{/*
+  Search: the list of everything that can be found, made by itself from the pages and data. Context ignored
+  (use with partialCached). Returns the address of a small JSON file, only loaded when someone opens the search.
+  One entry: n (name), d (description), u (address), l (logo), r (rank). Lower ranks come first when two results match equally well.
+  A logo is a number: its place in "logos" (-1: none).
+*/}}
+{{- $positions := site.Data.player_pages.positions -}}
+{{- $list := slice }}{{ $logos := slice }}{{ $clubs := dict -}}
+{{- range $id, $c := site.Data.collection_clubs -}}
+  {{- $club := partialCached "collection/club.html" $id $id -}}
+  {{- $info := dict "name" $club.name "logo" (len $logos) -}}
+  {{- $clubs = merge $clubs (dict $id $info $c.page $info) -}}
+  {{- $logos = $logos | append ($club.logo | relURL) -}}
+{{- end -}}
+{{- $league := len $logos }}{{ $logos = $logos | append ("/images/competitions/la_ligue.png" | relURL) -}}
+{{- $cup := len $logos }}{{ $logos = $logos | append ("/images/competitions/coupe_du_québec.png" | relURL) -}}
+{{- $super := len $logos }}{{ $logos = $logos | append ("/images/competitions/la_supercoupe.png" | relURL) -}}
+
+{{- /* Clubs, seasons and competitions. */ -}}
+{{- range site.Pages -}}
+  {{- if and (in (slice "clubs" "seasons" "competitions") .Section) (or .IsPage .Params.url) -}}
+    {{- $url := .Params.url | default (printf "%s/" .Path) -}}
+    {{- $club := index $clubs (index (findRE `^/clubs/[^/]+/` $url) 0 | default "") -}}
+    {{- $year := findRE `/\d{4}/$` $url -}}
+    {{- $what := "Competition" }}{{ $rank := 1 }}{{ $logo := $league -}}
+    {{- if $club -}}
+      {{- $what = cond (gt (len $year) 0) "Club season" "Club" }}{{ $rank = cond (gt (len $year) 0) 4 0 }}{{ $logo = $club.logo -}}
+    {{- else -}}
+      {{- if in $url "coupe" }}{{ $logo = $cup }}{{ end }}{{ if in $url "supercoupe" }}{{ $logo = $super }}{{ end -}}
+      {{- if $year }}{{ $rank = cond (eq .Section "seasons") 2 3 }}{{ $what = cond (eq .Section "seasons") "League season" "Cup season" }}{{ end -}}
+    {{- end -}}
+    {{- $list = $list | append (dict "n" .Title "d" $what "u" .RelPermalink "l" $logo "r" $rank) -}}
+  {{- end -}}
+{{- end -}}
+{{- with site.GetPage "/collection" }}{{ $list = $list | append (dict "n" "Collection" "d" "Collect cards of every player, club and season" "u" .RelPermalink "l" $league "r" 1) }}{{ end -}}
+{{- with site.GetPage "/about" }}{{ $list = $list | append (dict "n" .Title "d" "About this wiki" "u" .RelPermalink "l" $league "r" 5) }}{{ end -}}
+
+{{- /* Coaches. */ -}}
+{{- $coaches := partialCached "coaches/people.html" "all" "all" -}}
+{{- range $coaches -}}
+  {{- if not .played -}}
+    {{- $last := index .tenures 0 }}{{ $club := index $clubs $last.club -}}
+    {{- $list = $list | append (dict "n" .name "d" (printf "%s · %s" (cond $last.now "Head coach" "Former head coach") $club.name) "u" (.url | relURL) "l" (cond $last.now $club.logo -1) "r" (cond $last.now 5 7)) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Players. */ -}}
+{{- range partialCached "players/people.html" "all" "all" -}}
+  {{- $clubId := "" }}{{ $former := false }}{{ $position := .position -}}
+  {{- if .entries -}}
+    {{- $career := partialCached "players/career.html" . .slug -}}
+    {{- $clubId = $career.last.clubId }}{{ with $career.lent }}{{ $clubId = .fromId }}{{ end -}}
+    {{- $former = $career.former }}{{ $position = $career.last.pos -}}
+  {{- else -}}
+    {{- $status := partialCached "players/short-status.html" . .slug -}}
+    {{- $clubId = $status.clubId }}{{ $former = $status.former -}}
+  {{- end -}}
+  {{- /* No club found: leave it out and say who it is, instead of stopping the whole site. */ -}}
+  {{- $club := dict "name" "" "logo" -1 -}}
+  {{- with $clubId }}{{ with index $clubs . }}{{ $club = . }}{{ end }}{{ end -}}
+  {{- if not $club.name }}{{ warnf "Search: no club found for the player %q. If you just changed files, restart the local server." .name }}{{ end -}}
+  {{- $what := index $positions ($position | default "-") | default "player" -}}
+  {{- $what = cond $former (printf "Former %s" $what) (strings.FirstUpper $what) -}}
+  {{- $rank := cond $former 7 5 }}{{ $logo := cond $former -1 $club.logo -}}
+  {{- $coach := index $coaches .name -}}
+  {{- if and $coach $coach.played .onlyOne -}}
+    {{- $last := index $coach.tenures 0 -}}
+    {{- if $last.now }}{{ $club = index $clubs $last.club }}{{ $what = "Head coach" }}{{ $rank = 5 }}{{ $logo = $club.logo }}{{ end -}}
+  {{- end -}}
+  {{- $list = $list | append (dict "n" .name "d" (cond (eq $club.name "") $what (printf "%s · %s" $what $club.name)) "u" (printf "/players/%s/" .slug | relURL) "l" $logo "r" $rank) -}}
+{{- end -}}
+{{- $file := resources.FromString "search/list.json" (dict "logos" $logos "list" $list | jsonify) | fingerprint -}}
+{{- return $file.RelPermalink -}}

@@ -1,0 +1,26 @@
+{{/*
+  Player pages: the transfers and current club of a player who was never in a squad. Used by the short player page and the
+  search. Context: one entry of players/people.html. Returns a dict: moves (latest first), now (the latest move),
+  clubId, gone (left the league), former, lent (out on loan).
+*/}}
+{{- $person := . -}}
+{{- $moveList := partialCached "players/moves.html" "all" "all" -}}
+{{- $moves := slice }}{{ $seen := slice -}}
+{{- range $id, $_ := site.Data.collection_clubs -}}
+  {{- range index $moveList (printf "%s|%s" $id $person.name) -}}
+    {{- if not (in $seen .same) }}{{ $moves = $moves | append . }}{{ $seen = $seen | append .same }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $moves = sort $moves "sort" "desc" -}}
+{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
+{{- $latest = string (int $latest) -}}
+
+{{- /* The newest move says where the player is: lent out, bought by a club of the league, or gone. */ -}}
+{{- $now := index $moves 0 -}}
+{{- $clubId := $now.fromId }}{{ if and (not $now.loan) $now.toId }}{{ $clubId = $now.toId }}{{ end -}}
+{{- if and $now.loan (not $now.fromId) }}{{ $clubId = $now.toId }}{{ end -}}
+{{- $gone := and (not $now.loan) (not $now.toId) -}}
+{{- $until := cond $now.loan (substr $now.untilSort 0 4) (substr $now.sort 0 4) -}}
+{{- $former := or $gone (lt $until $latest) -}}
+{{- $lent := and $now.loan (not $former) $now.fromId -}}
+{{- return dict "moves" $moves "now" $now "clubId" $clubId "gone" $gone "former" $former "lent" $lent -}}

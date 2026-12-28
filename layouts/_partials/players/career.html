@@ -1,0 +1,52 @@
+{{/*
+  Player pages: a player's transfers and seasons, and whether they still play in La Ligue. Used by the player page and
+  the search. Context: one entry of players/people.html, with entries. Returns a dict:
+    moves   transfers, latest first        rows    one per season and club, oldest first       last    the last row
+    latest  latest season on the wiki      exit    the move away from the last club, or false
+    lent    the current loan to a club outside the league, or false                            former  true or false
+*/}}
+{{- $person := . -}}
+{{- $moveList := partialCached "players/moves.html" "all" "all" -}}
+{{- /* Transfers: the same move is on both clubs' pages, keep it once. */ -}}
+{{- $moves := slice }}{{ $seen := slice -}}
+{{- /* From every club's pages, also the ones whose squad the player was never in. Players who share their
+       name with someone: only the clubs they played for. */ -}}
+{{- $moveClubs := slice -}}
+{{- if $person.onlyOne }}{{ range $id, $_ := site.Data.collection_clubs }}{{ $moveClubs = $moveClubs | append $id }}{{ end -}}
+{{- else }}{{ range $person.entries }}{{ $moveClubs = $moveClubs | append .club }}{{ end }}{{ end -}}
+{{- range $moveClubs -}}
+  {{- range index $moveList (printf "%s|%s" . $person.name) -}}
+    {{- if not (in $seen .same) }}{{ $moves = $moves | append . }}{{ $seen = $seen | append .same }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $moves }}{{ $moves = sort $moves "sort" "desc" }}{{ end -}}
+
+{{- /* One row per season and club, oldest first. Two clubs in one year: the one joined later comes second. */ -}}
+{{- $rows := slice -}}
+{{- range $person.entries -}}
+  {{- $id := .club -}}
+  {{- range .player.seasons -}}
+    {{- $year := string .year -}}
+    {{- $pos := index (dict "DM" "CDM" "AM" "CAM") .position | default .position -}}
+    {{- $joined := "0000" -}}
+    {{- range $moves }}{{ if and (eq .toId $id) (hasPrefix .sort $year) (not .loan) }}{{ $joined = .sort }}{{ end }}{{ end -}}
+    {{- $rows = $rows | append (dict "order" (printf "%s %s" $year $joined) "year" $year "clubId" $id "pos" $pos "s" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- $rows = sort $rows "order" -}}
+{{- $last := index (last 1 $rows) 0 -}}
+
+{{- /* Former player: not in a squad of the latest season on the wiki, or sold since to a club outside the league,
+       or to one in the league without ever being in its squad.
+       $exit is the move away from the last club, when there is one on the season pages. */ -}}
+{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
+{{- $latest = int $latest -}}
+{{- $exit := false -}}
+{{- range first 1 (where $moves "loan" false) }}{{ if and (ne .toId $last.clubId) (ge (substr .sort 0 4) $last.year) }}{{ $exit = . }}{{ end }}{{ end -}}
+{{- /* Lent to a club outside the league until the latest season or later: still a player of the club that
+       lent them, even without being in its latest squad. */ -}}
+{{- $lent := false -}}
+{{- with $moves }}{{ with index . 0 }}{{ if and .loan .fromId (not .toId) (ge (int (substr .untilSort 0 4)) $latest) }}{{ $lent = . }}{{ end }}{{ end }}{{ end -}}
+{{- $former := or $exit (lt (int $last.year) $latest) -}}
+{{- if $lent }}{{ $former = false }}{{ end -}}
+{{- return dict "moves" $moves "rows" $rows "last" $last "latest" $latest "exit" $exit "lent" $lent "former" $former -}}
