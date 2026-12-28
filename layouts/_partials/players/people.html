@@ -1,0 +1,72 @@
+{{/*
+  Player pages: everyone who has a page. Context ignored (use with partialCached).
+  Returns a dict: slug -> slug, name, born, nationality, bio, entries, onlyOne (nobody else has that name).
+  Players who are only in transfer tables have no entries, but clubs (club IDs).
+  entries: one per club, with "club" (club ID) and "player" (the entry of data/players/<club>.yaml).
+  The same name AND birth date in several club files is the same person.
+*/}}
+{{- $all := dict -}}
+{{- /* Coaches with the same name as a player are different people, unless data/coaches.yaml says they also played. */ -}}
+{{- $coaches := slice }}{{ range partialCached "coaches/people.html" "all" "all" }}{{ if not .played }}{{ $coaches = $coaches | append .name }}{{ end }}{{ end -}}
+{{- $sameId := dict -}}
+{{- range $club, $players := site.Data.players -}}
+  {{- range $players -}}
+    {{- $born := time .born | time.Format "2006-01-02" -}}
+    {{- $key := printf "%s|%s" .name $born -}}
+    {{- $entry := dict "club" $club "player" . "key" $key -}}
+    {{- $all = merge $all (dict $key (index $all $key | default slice | append $entry)) -}}
+    {{- $others := index $sameId .id | default slice -}}
+    {{- if not (in $others $born) }}{{ $sameId = merge $sameId (dict .id ($others | append $born)) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Who gets a page: see data/player_pages.yaml. */ -}}
+{{- $chosen := slice -}}
+{{- range site.Data.player_pages.clubs -}}
+  {{- range index site.Data.players . }}{{ $chosen = $chosen | append . }}{{ end -}}
+{{- end -}}
+{{- range $one := site.Data.player_pages.players -}}
+  {{- $found := where (index site.Data.players .club) "id" .id -}}
+  {{- if not $found }}{{ errorf "player_pages.yaml: no player %q in data/players/%s.yaml" .id .club }}{{ end -}}
+  {{- range $found }}{{ $chosen = $chosen | append . }}{{ end -}}
+{{- end -}}
+
+{{- $people := dict -}}
+{{- range $p := $chosen -}}
+  {{- $born := time $p.born | time.Format "2006-01-02" -}}
+  {{- /* Two different players with the same name: add the birth year to the address, or the year and
+         month (tom-archer-2007-03) when they were born in the same year. */ -}}
+  {{- /* One page per person, also when the id is not spelled the same in every club's file: the id used most,
+         then the longest one (niall-hall, not nial-hall). */ -}}
+  {{- $id := $p.id }}{{ $best := 0 -}}
+  {{- $theirs := index $all (printf "%s|%s" $p.name $born) -}}
+  {{- range $one := $theirs -}}
+    {{- $score := add (mul 100 (len (where $theirs "player.id" $one.player.id))) (len $one.player.id) -}}
+    {{- if gt $score $best }}{{ $best = $score }}{{ $id = $one.player.id }}{{ end -}}
+  {{- end -}}
+  {{- $slug := $id -}}
+  {{- $births := index $sameId $id -}}
+  {{- if gt (len $births) 1 -}}
+    {{- $years := slice }}{{ range $births }}{{ $years = $years | append (substr . 0 4) }}{{ end -}}
+    {{- $slug = printf "%s-%s" $id (substr $born 0 (cond (eq (len (uniq $years)) (len $births)) 4 7)) -}}
+  {{- end -}}
+  {{- $entries := index $all (printf "%s|%s" $p.name $born) -}}
+  {{- $bio := "" }}{{ range $entries }}{{ with .player.bio }}{{ $bio = . }}{{ end }}{{ end -}}
+  {{- $people = merge $people (dict $slug (dict
+    "slug" $slug "name" $p.name "born" $born "nationality" $p.nationality "bio" $bio "entries" $entries
+    "onlyOne" (and (eq (len (index $sameId $id)) 1) (not (in $coaches $p.name))))) -}}
+{{- end -}}
+
+{{- /* Players who are only in transfer tables get a short page (players/short.html): no entries. */ -}}
+{{- range partial "players/transfer-only.html" "all" -}}
+  {{- if intersect .clubs site.Data.player_pages.clubs -}}
+    {{- $slug := partial "players/slug.html" .name -}}
+    {{- if index $people $slug -}}
+      {{- warnf "Player pages: %q in a transfer table looks like %q in a squad (different spelling?)" .name (index $people $slug).name -}}
+    {{- else -}}
+      {{- $people = merge $people (dict $slug (dict
+        "slug" $slug "name" .name "nationality" .nationality "position" .position "entries" slice "clubs" .clubs "onlyOne" (not (in $coaches .name)))) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $people -}}

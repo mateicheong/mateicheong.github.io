@@ -41,7 +41,7 @@ During the first three seasons, AS Drummond has consistently ranked midtable in 
 
 In the 2024 season, Drummondville reached the Coupe du Québec Semi Final.
 
-On March 28 2025, Drummondville native striker Aldo Morales was sold to Swedish team IF Elfsborg for a club record sale of $825,000.
+On March 28 2025, Drummondville native striker Aldo Morales was sold to Swedish team IF Elfsborg for a club record sale of $600,000.
 
 Ready only on their second home game of the 2026 season, the club moved homes from Stade Marchand (capacity of 6,960) to their brand new 12,450 capacity Stade AS Drummond. Financed entirely by the club, the stadium was built to accomodate the extremely high demand of tickets for the yellow and black club. Stade AS Drummond was built with under-soil heating and a grass surface.
 

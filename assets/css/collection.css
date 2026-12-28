@@ -650,6 +650,21 @@
   outline: none;
 }
 
+/* ---------- Owned cards open too ---------- */
+.cc-slot.is-owned .cc-slot__card {
+  cursor: pointer;
+}
+.cc-slot__card .cc-card {
+  transition: box-shadow 0.15s;
+}
+.cc-slot__card:hover .cc-card,
+.cc-slot__card:focus-visible .cc-card {
+  box-shadow: 0 0 0 3px #15130f, 0 0 0 6px rgba(255, 255, 255, 0.45);
+}
+.cc-slot__card:focus-visible {
+  outline: none;
+}
+
 /* ---------- Buttons ---------- */
 .cc-btn {
   display: inline-flex;
@@ -979,47 +994,68 @@
   margin-right: 8px;
 }
 
-/* Buying */
-.cc-dialog:has(.cc-info),
-.cc-dialog:has(.cc-buy) {
+/* ---------- The opened card: owned, or missing with its price ---------- */
+.cc-dialog:has(.cc-info) {
   width: min(380px, 94vw);
 }
-
-.cc-buy {
+.cc-dialog:has(.cc-open) {
+  width: min(400px, 94vw);
+}
+/* As large as the card's own size, smaller when the window is low. */
+.cc-open {
+  width: min(320px, 100%, calc((92vh - 190px) * 0.64));
+  min-width: 180px;
+  margin: 0 auto;
+}
+.cc-open__missing {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 320 / 500;
+  padding: 20px;
   text-align: center;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
 }
-
-.cc-buy p {
-  margin: 0;
+.cc-open__missing .cc-slot__name {
+  font-size: 22px;
+  opacity: 0.85;
 }
-
-.cc-buy__code {
-  font-size: 13px;
+.cc-open__missing .cc-slot__type {
+  font-size: 12px;
   opacity: 0.55;
 }
-
-.cc-buy__name {
-  margin-top: 6px !important;
-  font-size: 18px;
-  font-weight: 700;
+.cc-open p {
+  margin: 0;
 }
-
-.cc-buy__type {
-  margin-top: 4px !important;
-  font-size: 13px;
-  opacity: 0.75;
-}
-
-.cc-buy__cost {
-  margin-top: 16px !important;
+.cc-open .cc-open__cost {
+  margin-top: 28px;
   font-size: 24px;
   font-weight: 700;
 }
-
-.cc-buy__balance {
-  margin-top: 4px !important;
+.cc-open__balance {
   font-size: 13px;
+  line-height: 1.5;
   opacity: 0.65;
+}
+.cc-open .cc-open__code {
+  margin-top: 12px;
+  font-size: 13px;
+  text-align: center;
+  opacity: 0.65;
+  font-variant-numeric: tabular-nums;
+}
+.cc-open .cc-dialog__actions {
+  margin-top: 16px;
+}
+.cc-open__buy {
+  width: 100%;
+}
+a.cc-btn {
+  text-decoration: none;
 }
 
 /* ---------- Toasts: BoardUI's Toast in its dark theme (see collection.js) ---------- */
@@ -1060,6 +1096,13 @@
   animation: cc-toast-in 0.25s ease-out;
 }
 
+/* Over an opened card: at the very bottom, clear of its buttons (the pack bar is behind the dialog). */
+.cc-dialog .cc-toasts {
+  bottom: 12px;
+}
+.cc-toasts.is-moved .cc-toast:not(.is-leaving) {
+  animation: none;
+}
 .cc-toast.is-leaving {
   position: absolute;
   pointer-events: none;

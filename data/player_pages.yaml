@@ -1,0 +1,73 @@
+# Player pages (/players/<name>/). The pages are made by themselves from data/players/*.yaml.
+#
+# Every player of these clubs has a page, from every season. Players who are only in the transfer tables
+# of these clubs get a short page.
+# To write a few lines about a player, add  bio: "..."  to them in data/players/<club>.yaml.
+
+clubs:
+  - as-drummond
+  - athletique-de-montreal
+  - bastions-de-quebec
+  - cf-saint-jean
+  - club-du-fjord
+  - cs-chateauguay
+  - deux-rives
+  - draveurs-sherbrooke
+  - hawkesbury-united
+  - kichi-sibi-gatineau
+  - laval-nord
+  - levis
+  - locomotive
+  - metaberoutin
+  - navigateurs-rimouski
+  - petite-bourgogne
+  - rouyn-noranda
+  - zenith
+
+positions:
+  GK: goalkeeper
+  CB: centre-back
+  LB: left-back
+  RB: right-back
+  LWB: left wing-back
+  RWB: right wing-back
+  CDM: defensive midfielder
+  CM: central midfielder
+  CAM: attacking midfielder
+  LM: left midfielder
+  RM: right midfielder
+  LW: left winger
+  RW: right winger
+  CF: centre-forward
+  ST: striker
+
+# Flag code: country name and adjective. A code that isn't here only shows its flag.
+countries:
+  ca: { name: "Canada", adjective: "Canadian" }
+  bb: { name: "Barbados", adjective: "Barbadian" }
+  ch: { name: "Switzerland", adjective: "Swiss" }
+  ci: { name: "Côte d'Ivoire", adjective: "Ivorian" }
+  cn: { name: "China", adjective: "Chinese" }
+  co: { name: "Colombia", adjective: "Colombian" }
+  cz: { name: "Czechia", adjective: "Czech" }
+  gb-nir: { name: "Northern Ireland", adjective: "Northern Irish" }
+  hk: { name: "Hong Kong", adjective: "Hong Kong" }
+  ht: { name: "Haiti", adjective: "Haitian" }
+  il: { name: "Israel", adjective: "Israeli" }
+  it: { name: "Italy", adjective: "Italian" }
+  jm: { name: "Jamaica", adjective: "Jamaican" }
+  jp: { name: "Japan", adjective: "Japanese" }
+  kn: { name: "Saint Kitts and Nevis", adjective: "Kittitian" }
+  lb: { name: "Lebanon", adjective: "Lebanese" }
+  me: { name: "Montenegro", adjective: "Montenegrin" }
+  mx: { name: "Mexico", adjective: "Mexican" }
+  nl: { name: "Netherlands", adjective: "Dutch" }
+  pk: { name: "Pakistan", adjective: "Pakistani" }
+  pt: { name: "Portugal", adjective: "Portuguese" }
+  rs: { name: "Serbia", adjective: "Serbian" }
+  sl: { name: "Sierra Leone", adjective: "Sierra Leonean" }
+  sy: { name: "Syria", adjective: "Syrian" }
+  tr: { name: "Türkiye", adjective: "Turkish" }
+  tt: { name: "Trinidad and Tobago", adjective: "Trinidadian" }
+  ua: { name: "Ukraine", adjective: "Ukrainian" }
+  za: { name: "South Africa", adjective: "South African" }

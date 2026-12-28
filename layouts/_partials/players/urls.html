@@ -1,0 +1,13 @@
+{{/*
+  Player pages: the address of a player's page from an entry of data/players/<club>.yaml.
+  Context ignored (use with partialCached). Returns a dict: "club ID|player id|birth date" -> "/players/<name>/".
+*/}}
+{{- $urls := dict -}}
+{{- range partialCached "players/people.html" "all" "all" -}}
+  {{- $slug := .slug -}}
+  {{- $born := .born -}}
+  {{- range .entries -}}
+    {{- $urls = merge $urls (dict (printf "%s|%s|%s" .club .player.id $born) (printf "/players/%s/" $slug)) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $urls -}}

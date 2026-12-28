@@ -6,7 +6,7 @@
 */}}
 {{- $cards := slice -}}
 {{- range $id, $_ := site.Data.collection_clubs -}}
-  {{- $cc := partial "collection/club-cards.html" $id -}}
+  {{- $cc := partialCached "collection/club-cards.html" $id $id -}}
   {{- $groups := slice (dict "url" (printf "collection/%s/" $id) "cards" $cc.top) -}}
   {{- range $cc.seasons }}{{ $groups = $groups | append (dict "url" (printf "collection/%s/%s/" $id .year) "cards" .cards) }}{{ end -}}
   {{- range $groups -}}

@@ -6,6 +6,8 @@
 {{- $card := "" -}}
 {{- with $club.kits -}}
   {{- $card = dict
+    "page" $club.page
+    "pageLabel" "Club page"
     "id" (printf "%s-kit-%s" $club.id $.side)
     "type" "kit"
     "typeLabel" "Kit"

@@ -1,0 +1,27 @@
+{{/*
+  Coach pages: the titles won while a coach was in charge. Context: the coach's tenures.
+  Returns the same list as the players' honours: title, url, year, club.
+  La Ligue goes to the coach on the last day of the season ("Dates" on the season page), the cup to the coach on
+  the day of the final. The Supercoupe is always played in the first days of April.
+*/}}
+{{- $honours := slice -}}
+{{- range $t := . -}}
+  {{- $c := partialCached "collection/club.html" .club .club -}}
+  {{- range $year, $season := index site.Data.seasons .club -}}
+    {{- $won := slice -}}
+    {{- if eq $season.league 1 -}}
+      {{- $day := "24" -}}
+      {{- with index (findRESubmatch `<th>Dates</th>\s*<td>[^<]* - October (\d+)` (os.ReadFile (printf "content/seasons/%s.md" $year))) 0 }}{{ $day = index . 1 }}{{ end -}}
+      {{- $won = $won | append (dict "title" "La Ligue" "url" (printf "/seasons/%s/" $year) "on" (printf "%s-10-%s" $year $day)) -}}
+    {{- end -}}
+    {{- if eq $season.cup "Won" -}}
+      {{- $day := "14" -}}
+      {{- with index (findRESubmatch `final was played on October (\d+)` (os.ReadFile (printf "content/competitions/coupe-du-quebec/%s.md" $year))) 0 }}{{ $day = index . 1 }}{{ end -}}
+      {{- $won = $won | append (dict "title" "Coupe du Québec" "url" (printf "/competitions/coupe_du_québec/%s/" $year) "on" (printf "%s-10-%s" $year $day)) -}}
+    {{- end -}}
+    {{- if eq $season.supercoupe "Won" }}{{ $won = $won | append (dict "title" "La Supercoupe" "url" "/competitions/la-supercoupe/" "on" (printf "%s-04-05" $year)) }}{{ end -}}
+    {{- range $won }}{{ if and (ge .on $t.start) (le .on $t.end) }}{{ $honours = $honours | append (merge . (dict "year" (string $year) "club" $c)) }}{{ end }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $honours }}{{ $honours = sort $honours "year" }}{{ end -}}
+{{- return $honours -}}

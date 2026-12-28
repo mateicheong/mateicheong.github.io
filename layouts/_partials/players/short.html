@@ -1,0 +1,61 @@
+{{/*
+  Short player page: a player who is only in the transfer tables, never in a squad. There is no birth
+  date and there are no statistics, so it shows the position, nationality, club and transfers.
+  Context: the page.
+*/}}
+{{- $person := index (partialCached "players/people.html" "all" "all") .Params.player -}}
+{{- $moveList := partialCached "players/moves.html" "all" "all" -}}
+{{- $cfg := site.Data.player_pages -}}
+{{- $moves := slice }}{{ $seen := slice -}}
+{{- range $id, $_ := site.Data.collection_clubs -}}
+  {{- range index $moveList (printf "%s|%s" $id $person.name) -}}
+    {{- if not (in $seen .same) }}{{ $moves = $moves | append . }}{{ $seen = $seen | append .same }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $moves = sort $moves "sort" "desc" -}}
+{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
+{{- $latest = string (int $latest) -}}
+
+{{- /* The newest move says where the player is: lent out, bought by a club of the league, or gone. */ -}}
+{{- $now := index $moves 0 -}}
+{{- $clubId := $now.fromId }}{{ if and (not $now.loan) $now.toId }}{{ $clubId = $now.toId }}{{ end -}}
+{{- if and $now.loan (not $now.fromId) }}{{ $clubId = $now.toId }}{{ end -}}
+{{- $gone := and (not $now.loan) (not $now.toId) -}}
+{{- $until := cond $now.loan (substr $now.untilSort 0 4) (substr $now.sort 0 4) -}}
+{{- $former := or $gone (lt $until $latest) -}}
+{{- $lent := and $now.loan (not $former) $now.fromId -}}
+{{- $club := partialCached "collection/club.html" $clubId $clubId -}}
+{{- $css := cond (eq $clubId "kichi-sibi-gatineau") "kichi-sibi" $clubId }}{{ if $former }}{{ $css = "former" }}{{ end -}}
+{{- $country := index $cfg.countries $person.nationality -}}
+{{- $to := $now.to | plainify | strings.TrimSpace -}}
+<div class="content-margin">
+<article>
+<section>
+<h1>{{ $person.name }}</h1>
+
+<div class="club-lead">
+<div class="infobox infobox--{{ $css }}">
+<h4>{{ $person.name }}</h4>
+{{- if $former }}
+<p class="player-former">Former player</p>
+{{- else }}
+<img src="{{ $club.logo | relURL }}" width="110" alt="{{ $club.name }}">
+{{- end }}
+<table class="infobox-rows">
+<tr><th>{{ if $former }}Last club{{ else }}Club{{ end }}</th><td><a href="{{ $club.page | relURL }}">{{ $club.name }}</a></td></tr>
+{{- if $gone }}<tr><th>Left for</th><td>{{ $to }}</td></tr>{{ end }}
+{{- if $lent }}<tr><th>On loan at</th><td>{{ $to }}</td></tr>{{ end }}
+<tr><th>Position</th><td>{{ $person.position }}</td></tr>
+<tr><th>Nationality</th><td><span class="player-flag"><img src="{{ printf "/images/flags/%s.svg" $person.nationality | relURL }}" width="18" alt="{{ with $country }}{{ else }}{{ $person.nationality | upper }}{{ end }}">{{ with $country }} {{ .name }}{{ end }}</span></td></tr>
+</table>
+</div>
+
+<div class="club-lead-intro">
+<p><strong>{{ $person.name }}</strong> is a {{ with $country }}{{ .adjective }} {{ end }}{{ index $cfg.positions $person.position | default "player" }} {{ if $former }}whose last La Ligue club was{{ else }}for{{ end }} <a href="{{ $club.page | relURL }}">{{ $club.name }}</a>{{ if $lent }}, on loan at {{ $to }}{{ end }}.</p>
+<p>{{ $person.name }} {{ if $former }}never made an appearance in La Ligue{{ if $gone }}, and joined {{ $to }} in {{ replaceRE ` \d+,` "" $now.date }} {{ if eq $now.fee "Free" }}on a free transfer{{ else }}for {{ $now.fee }}{{ end }}{{ end }}{{ else }}has yet to make an appearance in La Ligue{{ end }}.</p>
+</div>
+</div>
+{{ partial "players/transfers.html" (dict "moves" $moves "css" $css) }}
+</section>
+</article>
+</div>

@@ -1,0 +1,31 @@
+{{/*
+  The same as the theme's content.html, plus one thing: player names link to the player's page
+  (players/link-names.html), on every page of the wiki.
+*/}}
+{{ $ctx := .ctx }}
+{{ $content := .content }}
+{{ $club := index (findRE `^/clubs/[^/]+/` ($ctx.Params.url | default "")) 0 | default "" }}
+{{ $content = partial "players/link-names.html" (dict "content" $content "club" $club) }}
+{{ $store := .store | default $ctx.Store }}
+{{ $enable_line_no := ($store.Get "params").syntax_highlight.prism.enable_line_no | default true }}
+
+<article {{ if $enable_line_no }}class="line-numbers"{{ end }}>
+    {{ $content := $content | replaceRE "<table(.*?)>" "<table$1 class=\"mc-table\">" }}
+    {{ if eq ($store.Get "params").syntax_highlight.lib "prism.js" }}
+        {{ $content = $content | replaceRE "<pre>" "<pre class=\"language-text\">" }}
+        {{ $content = $content | replaceRE "<pre([^>]*)class=\"([^>]*)\"([^>]*)>" "<pre$1 class=\"mc-prism hide $2\" $3>" }}
+    {{ end }}
+
+    {{ $chunks := split $content "<!-- end-chunk -->" }}
+    {{ range $chunks }}
+        {{ $section_content := "" }}
+        {{ if (gt (len (findRE `<!-- begin-chunk.+?-->` .)) 0) }}
+            {{ $anchor := replaceRE `(?s).+data-anchor="(.+?)".+` "$1" . }}
+            {{ $chunk := replaceRE `(?s)<!-- begin-chunk.+?-->(.+?)(?:<!-- end-chunk -->|$)` "$1" . }}
+            {{ $section_content = printf "<section id=\"%s\">%s</section>" $anchor $chunk }}
+        {{ else if (gt (len .) 0) }}
+            {{ $section_content = printf "<section>%s</section>" . }}
+        {{ end }}
+        {{ $section_content | safeHTML }}
+    {{ end }}
+</article>

@@ -1,0 +1,71 @@
+{{/*
+  Coach page (/coaches/<name>/), made by content/coaches/_content.gotmpl from the "Head coach" tables of the
+  club pages and data/coaches.yaml. The look is the same as the player pages.
+*/}}
+{{ define "content" }}
+{{- $person := index (partialCached "coaches/people.html" "all" "all") .Params.coach -}}
+{{- $last := index $person.tenures 0 -}}
+{{- $club := partialCached "collection/club.html" $last.club $last.club -}}
+{{- $css := cond $last.now (cond (eq $last.club "kichi-sibi-gatineau") "kichi-sibi" $last.club) "former" -}}
+{{- $country := index site.Data.player_pages.countries ($person.nationality | default "-") -}}
+{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
+{{- $born := false }}{{ with index site.Data.coaches.born $person.name }}{{ $born = time . }}{{ end -}}
+{{- $honours := partial "coaches/honours.html" $person.tenures -}}
+{{- $first := index (last 1 $person.tenures) 0 -}}
+{{- $years := substr $first.start 0 4 -}}
+{{- if ne $years (substr $last.end 0 4) }}{{ $years = printf "%s–%s" $years (substr $last.end 0 4) }}{{ end -}}
+<div class="content-margin">
+<article>
+<section>
+<h1>{{ $person.name }}</h1>
+
+<div class="club-lead">
+<div class="infobox infobox--{{ $css }}">
+<h4>{{ $person.name }}</h4>
+{{- if $last.now }}
+<img src="{{ $club.logo | relURL }}" width="110" alt="{{ $club.name }}">
+{{- else }}
+<p class="player-former">Former coach</p>
+{{- end }}
+<table class="infobox-rows">
+{{- if $last.now }}
+<tr><th>Club</th><td><a href="{{ $club.page | relURL }}">{{ $club.name }}</a></td></tr>
+<tr><th>Role</th><td>Head coach</td></tr>
+<tr><th>Since</th><td>{{ $last.from }}</td></tr>
+{{- else }}
+<tr><th>Last club</th><td><a href="{{ $club.page | relURL }}">{{ $club.name }}</a></td></tr>
+<tr><th>In La Ligue</th><td>{{ $years }}</td></tr>
+{{- end }}
+{{- with $born }}
+{{- $age := sub (int $latest) .Year }}{{ if gt (int .Month) 10 }}{{ $age = sub $age 1 }}{{ end }}
+<tr><th>Born</th><td>{{ .Format "January 2, 2006" }}</td></tr>
+<tr><th>Age</th><td>{{ $age }}</td></tr>
+{{- end }}
+{{- with $person.nationality }}
+<tr><th>Nationality</th><td><span class="player-flag"><img src="{{ printf "/images/flags/%s.svg" . | relURL }}" width="18" alt="{{ with $country }}{{ else }}{{ . | upper }}{{ end }}">{{ with $country }} {{ .name }}{{ end }}</span></td></tr>
+{{- end }}
+</table>
+</div>
+
+<div class="club-lead-intro">
+{{- $month := `^(\w+) \d+, ` }}
+<p><strong>{{ $person.name }}</strong> is a{{ with $country }} {{ .adjective }}{{ end }} coach{{ if $last.now }}, in charge of <a href="{{ $club.page | relURL }}">{{ $club.name }}</a> since {{ replaceRE $month "$1 " $last.from }}{{ else }} who was last in charge of <a href="{{ $club.page | relURL }}">{{ $club.name }}</a>, from {{ replaceRE $month "$1 " $last.from }} to {{ replaceRE $month "$1 " $last.until }}{{ end }}.</p>
+{{- $before := slice }}{{ range collections.Reverse (after 1 $person.tenures) }}{{ $before = $before | append (partialCached "collection/club.html" .club .club).name }}{{ end }}
+{{- $g := 0 }}{{ $w := 0 }}{{ $d := 0 }}{{ $l := 0 }}{{ range $person.tenures }}{{ $g = add $g .g }}{{ $w = add $w .w }}{{ $d = add $d .d }}{{ $l = add $l .l }}{{ end }}
+<p>{{ with $before }}Previously the head coach of {{ delimit (uniq .) ", " " and " }}, {{ end }}{{ $person.name }} {{ if $last.now }}has led{{ else }}led{{ end }} {{ if $before }}La Ligue clubs{{ else }}the club{{ end }} in {{ $g }} {{ cond (eq $g 1) "game" "games" }}, with {{ $w }} {{ cond (eq $w 1) "win" "wins" }}, {{ $d }} {{ cond (eq $d 1) "draw" "draws" }} and {{ $l }} {{ cond (eq $l 1) "loss" "losses" }}.</p>
+</div>
+{{- if $honours }}
+<div class="player-honours">
+<h2 id="honours">Honours</h2>
+<ul class="trophies">
+{{- partial "players/trophies.html" (dict "honours" $honours) }}
+</ul>
+</div>
+{{- end }}
+</div>
+
+{{ partial "coaches/record.html" (dict "tenures" $person.tenures "css" $css) }}
+</section>
+</article>
+</div>
+{{ end }}

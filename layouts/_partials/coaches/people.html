@@ -1,0 +1,50 @@
+{{/*
+  Coach pages: every head coach. Context ignored (use with partialCached). Returns a dict: name ->
+  name, slug, url, nationality, played (on their player page), tenures (latest first).
+  A tenure: club (club ID), from, until (dates as written, until is "Present" for the current coach), start, end
+  (2023-06-17, to sort and compare), now, g, w, d, l.
+  Reads the files directly, because content/coaches/_content.gotmpl runs before the pages exist.
+*/}}
+{{- $cfg := site.Data.coaches -}}
+{{- $months := dict "January" "01" "February" "02" "March" "03" "April" "04" "May" "05" "June" "06" "July" "07" "August" "08" "September" "09" "October" "10" "November" "11" "December" "12" -}}
+{{- $clubs := dict }}{{ range $id, $c := site.Data.collection_clubs }}{{ $clubs = merge $clubs (dict $c.page $id) }}{{ end -}}
+{{- $list := slice -}}
+{{- range os.ReadDir "content/clubs" -}}
+  {{- if and (not .IsDir) (ne .Name "_index.md") -}}
+    {{- $raw := os.ReadFile (printf "content/clubs/%s" .Name) -}}
+    {{- $url := printf "/clubs/%s/" (strings.TrimSuffix ".md" .Name) -}}
+    {{- with index (findRESubmatch `(?m)^url:\s*"?(/clubs/[^/]+/)` $raw) 0 }}{{ $url = index . 1 }}{{ end -}}
+    {{- $id := index $clubs $url -}}
+    {{- $table := index (findRE `(?s)<table class="[^"]*coach-record-table.*?</table>` $raw) 0 | default "" -}}
+    {{- range findRE `(?s)<tr>\s*<td.*?</tr>` $table -}}
+      {{- $flag := index (findRESubmatch `flags/([\w-]+)\.svg` .) 0 -}}
+      {{- $cells := slice }}{{ range findRE `(?s)<td.*?</td>` . }}{{ $cells = $cells | append (. | plainify | htmlUnescape | strings.TrimSpace) }}{{ end -}}
+      {{- $dates := split (index $cells 2) " - " -}}
+      {{- if or (lt (len $cells) 7) (ne (len $dates) 2) -}}
+        {{- errorf "Coach pages: can't read the row of %q on %s" (index $cells 0) $url -}}
+      {{- else -}}
+        {{- $list = $list | append (dict "name" (index $cells 0) "club" $id "nationality" (cond (ne $flag nil) (index ($flag | default (slice "" "")) 1) "")
+          "from" (index $dates 0) "until" (index $dates 1)
+          "g" (int (index $cells 3)) "w" (int (index $cells 4)) "d" (int (index $cells 5)) "l" (int (index $cells 6))) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $people := dict -}}
+{{- range $list -}}
+  {{- $sort := slice -}}
+  {{- range slice .from .until -}}
+    {{- $key := "9999" -}}
+    {{- with index (findRESubmatch `^(\w+) (\d+), (\d{4})$` .) 0 }}{{ $key = printf "%s-%s-%02d" (index . 3) (index $months (index . 1)) (int (index . 2 | strings.TrimLeft "0")) }}{{ end -}}
+    {{- $sort = $sort | append $key -}}
+  {{- end -}}
+  {{- $tenure := merge . (dict "start" (index $sort 0) "end" (index $sort 1) "now" (eq .until "Present")) -}}
+  {{- $old := index $people .name | default (dict "tenures" slice "nationality" "") -}}
+  {{- $slug := partial "players/slug.html" .name -}}
+  {{- $people = merge $people (dict .name (dict
+    "name" .name "slug" $slug "url" (printf "/coaches/%s/" $slug) "played" (in $cfg.also_played .name)
+    "nationality" (.nationality | default $old.nationality)
+    "tenures" (sort ($old.tenures | append $tenure) "start" "desc"))) -}}
+{{- end -}}
+{{- return $people -}}

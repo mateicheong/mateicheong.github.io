@@ -6,6 +6,9 @@
     5 cards a pack. New visitors start with 10 packs.
   - Points: every pack opened gives points, and duplicates turn into points automatically.
     Points buy any missing card (click an empty slot).
+  - Clicking a slot opens the card: the card itself when it is owned, or its empty slot with the price.
+    Every card has its own address, e.g. /collection/locomotive/2024/#locomotive-2024-7 (the card ID),
+    which opens it straight away. Player pages link to their cards this way.
 
   Saved data (localStorage, this browser only):
     { v: 1, owned: ["locomotive-2024", ...], points: 0, packs: 10, nextAt: null | ms timestamp }
@@ -124,11 +127,21 @@
     $all(".cc-slot[data-card]").forEach(function (slot) {
       var has = !!owned[slot.dataset.card];
       slot.classList.toggle("is-owned", has);
-      var empty = slot.querySelector(".cc-slot__empty");
-      if (empty) {
-        if (has) { empty.removeAttribute("tabindex"); empty.removeAttribute("role"); }
-        else { empty.setAttribute("tabindex", "0"); empty.setAttribute("role", "button"); }
-      }
+      // The side that shows (the empty slot or the card) is a button that opens the card.
+      var name = slot.querySelector(".cc-card__name").textContent;
+      [[".cc-slot__empty", !has, name + ", missing card"], [".cc-slot__card", has, name]].forEach(function (side) {
+        var el = slot.querySelector(side[0]);
+        if (side[1]) {
+          el.setAttribute("tabindex", "0");
+          el.setAttribute("role", "button");
+          el.setAttribute("aria-label", side[2]);
+          el.removeAttribute("aria-hidden");
+        } else {
+          el.removeAttribute("tabindex");
+          el.removeAttribute("role");
+          el.setAttribute("aria-hidden", "true");
+        }
+      });
     });
 
     function count(list) {
@@ -248,7 +261,7 @@
   function closeDialog() { stopReveal(); if (dialog.open) dialog.close(); }
 
   if (dialog) {
-    dialog.addEventListener("close", function () { stopReveal(); showPoints(); }); // also with Esc
+    dialog.addEventListener("close", function () { stopReveal(); showPoints(); cardClosed(); }); // also with Esc
     dialog.addEventListener("click", function (e) {
       if (e.target === dialog || e.target.closest("[data-cc-close]")) closeDialog();
       if (e.target.closest(".cc-reveal")) flipAll(); // a click skips the animation
@@ -337,7 +350,7 @@
           : '<span class="cc-tag">Duplicate +' + DUPLICATE_POINTS[r.card.r] + "</span>";
         return '<div class="cc-reveal__item' + (r.isNew ? "" : " is-duplicate") + '">' + flipCardHTML(r.card, i) +
           '<div class="cc-reveal__meta">' + tag +
-          '<a class="cc-reveal__code" href="' + esc(r.card.u) + '"><img class="cc-code-dot" src="' + esc(dotSrc(r.card.r)) +
+          '<a class="cc-reveal__code" href="' + esc(r.card.u + "#" + r.card.i) + '"><img class="cc-code-dot" src="' + esc(dotSrc(r.card.r)) +
           '" alt="' + esc(r.card.r.charAt(0).toUpperCase() + r.card.r.slice(1)) + '" width="7" height="8">' + esc(r.card.c) + "</a></div></div>";
       }).join("");
 
@@ -466,43 +479,76 @@
     holdToasts();
   }
 
-  /* ---------- Buying a missing card ---------- */
+  /* ---------- The opened card (owned, or missing with its price) ---------- */
+
+  var openedId = null; // the card that is open
 
   function slotInfo(id) {
-    var slot = document.querySelector('.cc-slot[data-card="' + id + '"]');
+    var slot = $all(".cc-slot[data-card]").filter(function (el) { return el.dataset.card === id; })[0];
     if (!slot) return null;
     var card = slot.querySelector(".cc-card");
-    var rarity = RARITY_ORDER.filter(function (r) { return card.classList.contains("cc-card--" + r); })[0];
-    var name = slot.querySelector(".cc-slot__name");
     return {
       slot: slot,
-      rarity: rarity,
+      card: card,
+      rarity: RARITY_ORDER.filter(function (r) { return card.classList.contains("cc-card--" + r); })[0],
       code: slot.querySelector(".cc-slot__label").textContent,
-      name: name ? name.textContent : "",
-      type: slot.querySelector(".cc-slot__type").textContent
+      name: card.querySelector(".cc-card__name").textContent,
+      page: slot.dataset.page,
+      pageLabel: slot.dataset.pageLabel
     };
   }
 
-  function askToBuy(id) {
+  // justBought: the card is dealt face down and turns over, like in a pack.
+  function openCard(id, justBought) {
     var info = slotInfo(id);
-    if (!info || ownedSet()[id]) return;
+    if (!info) return;
+    var owned = !!ownedSet()[id];
     var cost = BUY_COST[info.rarity];
     var canBuy = state.points >= cost;
+    var face;
+    if (justBought) {
+      face = flipCardHTML({ h: info.card.outerHTML }, 0);
+    } else if (owned) {
+      face = '<div class="cc-fit">' + info.card.outerHTML + "</div>";
+    } else {
+      face = '<div class="cc-open__missing">' +
+        // Club and kit slots only say "Club" or "Home kit".
+        (info.slot.querySelector(".cc-slot__name") ? "" : '<span class="cc-slot__name">' + esc(info.name) + "</span>") +
+        info.slot.querySelector(".cc-slot__empty").innerHTML +
+        '<p class="cc-open__cost">' + cost + " points</p>" +
+        '<p class="cc-open__balance">You have ' + state.points.toLocaleString("en-CA") + "." +
+          (canBuy ? "" : "<br>Open packs to earn " + (cost - state.points).toLocaleString("en-CA") + " more.") + "</p></div>";
+    }
     openDialog(
-      '<h2 class="cc-dialog__title" id="cc-dialog-title">Buy this card?</h2>' +
-      '<div class="cc-buy">' +
-        '<p class="cc-buy__code">' + esc(info.code) + "</p>" +
-        (info.name ? '<p class="cc-buy__name">' + esc(info.name) + "</p>" : "") +
-        '<p class="cc-buy__type">' + esc(info.type) + " · " + title(info.rarity) + "</p>" +
-        '<p class="cc-buy__cost">' + cost + " points</p>" +
-        '<p class="cc-buy__balance">You have ' + state.points.toLocaleString("en-CA") + " points" +
-          (canBuy ? "" : ". Open packs to earn " + (cost - state.points) + " more.") + "</p>" +
-      "</div>" +
-      '<div class="cc-dialog__actions">' +
-        '<button type="button" class="cc-btn cc-btn--primary" data-cc-buy="' + esc(id) + '"' + (canBuy ? "" : " disabled") + ">Buy for " + cost + " points</button>" +
-        '<button type="button" class="cc-btn" data-cc-close>Cancel</button>' +
-      "</div>"
+      '<h2 class="cc-visually-hidden" id="cc-dialog-title">' + esc(info.name) + (owned ? "" : ", missing card") + "</h2>" +
+      '<div class="cc-open">' + face +
+        '<p class="cc-open__code"><img class="cc-code-dot" src="' + esc(dotSrc(info.rarity)) + '" alt="" width="7" height="8">' +
+          esc(info.code) + " · " + title(info.rarity) + "</p>" +
+        '<div class="cc-dialog__actions">' +
+          (owned ? "" : '<button type="button" class="cc-btn cc-btn--primary cc-open__buy" data-cc-buy="' + esc(id) + '"' + (canBuy ? "" : " disabled") + ">Buy for " + cost + " points</button>") +
+          (info.page ? '<a class="cc-btn" href="' + esc(info.page) + '">' + esc(info.pageLabel) + "</a>" : "") +
+          '<button type="button" class="cc-btn" data-cc-close>Close</button>' +
+        "</div></div>"
     );
+    openedId = id;
+    // The address of the open card, without adding a step to the Back button.
+    history.replaceState(null, "", "#" + id);
+    if (justBought) {
+      playReveal();
+      dialogBody.querySelector("[data-cc-close]").focus();
+    }
+  }
+
+  function cardClosed() {
+    if (toastRegion && toastRegion.parentNode === dialog) {
+      toastRegion.classList.add("is-moved"); // no second entrance
+      document.body.appendChild(toastRegion);
+    }
+    if (!openedId) return;
+    var info = slotInfo(openedId);
+    openedId = null;
+    history.replaceState(null, "", location.pathname + location.search);
+    if (info) info.slot.querySelector('[role="button"]').focus({ preventScroll: true });
   }
 
   function buyCard(id) {
@@ -514,22 +560,38 @@
     state.owned.push(id);
     save();
     render();
-    closeDialog();
+    openCard(id, true);
+    // Only what is inside an open dialog can be seen and clicked: the toasts go along until it closes.
+    toastRegion.classList.remove("is-moved");
+    dialog.appendChild(toastRegion);
     showToast(
-      info.slot.querySelector(".cc-card__name").textContent + " added to your collection",
+      info.name + " added to your collection",
       "−" + cost + " points · " + state.points.toLocaleString("en-CA") + " left"
     );
   }
 
+  function clickedCard(target) {
+    var side = target.closest && target.closest('.cc-slot [role="button"]');
+    return side && side.closest(".cc-slot").dataset.card;
+  }
   document.addEventListener("click", function (e) {
-    var empty = e.target.closest(".cc-slot:not(.is-owned) .cc-slot__empty");
-    if (empty) askToBuy(empty.closest(".cc-slot").dataset.card);
+    var id = clickedCard(e.target);
+    if (id) openCard(id);
   });
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Enter" && e.key !== " ") return;
-    var empty = e.target.closest && e.target.closest(".cc-slot:not(.is-owned) .cc-slot__empty");
-    if (empty) { e.preventDefault(); askToBuy(empty.closest(".cc-slot").dataset.card); }
+    var id = clickedCard(e.target);
+    if (id) { e.preventDefault(); openCard(id); }
   });
+
+  // Opens the card in the address, with its slot in view behind it.
+  function openFromAddress() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var info = id && slotInfo(id);
+    if (!info) return;
+    info.slot.scrollIntoView({ block: "center" });
+    openCard(id);
+  }
 
   /* ---------- Pack bar buttons ---------- */
 
@@ -560,6 +622,10 @@
     if (page) new ResizeObserver(fitCards).observe(page);
   }
   window.addEventListener("resize", fitCards);
+  if (dialog) {
+    window.addEventListener("hashchange", openFromAddress);
+    openFromAddress();
+  }
 
   window.CC = { STORAGE_KEY: STORAGE_KEY, state: function () { return state; }, render: render };
 })();

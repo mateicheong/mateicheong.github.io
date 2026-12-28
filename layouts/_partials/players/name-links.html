@@ -1,0 +1,35 @@
+{{/*
+  Player and coach pages: the link for every name. Context ignored (use with partialCached). Returns a dict:
+    any     name -> link, for names only one player has, and for coaches
+    names   those names, longest first, so a name inside a longer one is not linked by mistake
+    shared  "<club address>|<name>" -> link, for names two players, or a player and a coach, share: only on pages of the clubs they played for
+    coaches name -> link, for the "Head coach" rows and tables
+*/}}
+{{- $any := dict }}{{ $shared := dict }}{{ $names := slice -}}
+{{- range partialCached "players/people.html" "all" "all" -}}
+  {{- $name := .name -}}
+  {{- $link := printf `<a class="player-link" href="%s">%s</a>` (printf "/players/%s/" .slug | relURL) $name -}}
+  {{- if .onlyOne -}}
+    {{- $any = merge $any (dict $name $link) -}}
+    {{- $names = $names | append (dict "name" $name "length" (strings.RuneCount $name)) -}}
+    {{- /* In running text, D'Amicis is written with a curly apostrophe. */ -}}
+    {{- if in $name "'" -}}
+      {{- $curly := replace $name "'" "&rsquo;" -}}
+      {{- $any = merge $any (dict $curly (replace $link $name $curly)) }}{{ $names = $names | append (dict "name" $curly "length" (strings.RuneCount $curly)) -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $clubs := .clubs | default slice }}{{ range .entries }}{{ $clubs = $clubs | append .club }}{{ end -}}
+    {{- range $clubs }}{{ $shared = merge $shared (dict (printf "%s|%s" (index site.Data.collection_clubs .).page $name) $link) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $coaches := dict -}}
+{{- range partialCached "coaches/people.html" "all" "all" -}}
+  {{- if .played -}}
+    {{- $coaches = merge $coaches (dict .name (index $any .name)) -}}
+  {{- else -}}
+    {{- $link := printf `<a class="player-link" href="%s">%s</a>` (.url | relURL) .name -}}
+    {{- $coaches = merge $coaches (dict .name $link) -}}
+    {{- $any = merge $any (dict .name $link) }}{{ $names = $names | append (dict "name" .name "length" (strings.RuneCount .name)) -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "coaches" $coaches "any" $any "shared" $shared "names" (sort $names "length" "desc") -}}

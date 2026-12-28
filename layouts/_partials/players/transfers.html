@@ -1,0 +1,29 @@
+{{/*
+  Player pages: the Transfers table. Context: dict "moves" (from players/moves.html, newest first) "css" (squad-table colour).
+  Loans are shown like on Transfermarkt: a "Loan transfer" row when they start and an "End of loan" row, back to the
+  first club, when they end. No end row while the loan is still on, or when the player moved again before the end date.
+*/}}
+{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
+{{- $rows := slice }}{{ $newer := "" -}}
+{{- range .moves -}}
+  {{- $rows = $rows | append (dict "order" (printf "%s 1" .sort) "date" .date "from" .from "to" .to "fee" .fee) -}}
+  {{- if .loan -}}
+    {{- $over := lt (int (substr .untilSort 0 4)) $latest -}}
+    {{- if $newer }}{{ $over = ge $newer .untilSort }}{{ end -}}
+    {{- if $over }}{{ $rows = $rows | append (dict "order" (printf "%s 0" .untilSort) "date" .until "from" .to "to" .from "fee" "End of loan") }}{{ end -}}
+  {{- end -}}
+  {{- $newer = .sort -}}
+{{- end -}}
+{{- with sort $rows "order" "desc" }}
+<h2 id="transfers" class="player-stats-title">Transfers</h2>
+<div class="squad-grid year-by-year-table">
+<table class="squad-table squad-table--{{ $.css }} player-table">
+<thead><tr><th>Date</th><th>From</th><th>To</th><th>Fee</th></tr></thead>
+<tbody>
+{{- range . }}
+<tr><td>{{ .date }}</td><td>{{ .from | safeHTML }}</td><td>{{ .to | safeHTML }}</td><td>{{ .fee }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+</div>
+{{- end }}

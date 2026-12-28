@@ -20,6 +20,8 @@
 {{- with $s.concacaf }}{{ $stats = $stats | append (dict "label" "CONCACAF Champions Cup" "value" .) }}{{ end -}}
 
 {{- return dict
+  "page" (printf "%s%v/" $club.page .year)
+  "pageLabel" "Season page"
   "id" (printf "%s-%s" .club .year)
   "type" "season"
   "typeLabel" "Team season"

@@ -6,7 +6,7 @@
 {{ define "content" }}
 {{ partial "collection/assets.html" . }}
 {{ partial "collection/toolbar.html" . }}
-{{- $cc := partial "collection/club-cards.html" .Params.club -}}
+{{- $cc := partialCached "collection/club-cards.html" .Params.club .Params.club -}}
 {{- $club := $cc.club -}}
 {{- $year := .Params.year -}}
 {{- $season := dict -}}

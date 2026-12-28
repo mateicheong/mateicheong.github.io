@@ -1,0 +1,280 @@
+{{/*
+  Player page (/players/<name>/), made by content/players/_content.gotmpl.
+  Everything comes from data/players/*.yaml (stats), data/seasons.yaml (honours) and the
+  transfer tables of the club season pages.
+*/}}
+{{ define "content" }}
+{{- $person := index (partialCached "players/people.html" "all" "all") .Params.player -}}
+{{- if not $person.entries -}}
+{{ partial "players/short.html" . }}
+{{- else -}}
+{{- $moveList := partialCached "players/moves.html" "all" "all" -}}
+{{- $cfg := site.Data.player_pages -}}
+{{- $dash := "—" -}}
+
+{{- /* Transfers: the same move is on both clubs' pages, keep it once. */ -}}
+{{- $moves := slice }}{{ $seen := slice -}}
+{{- /* From every club's pages, also the ones whose squad the player was never in. Players who share their
+       name with someone: only the clubs they played for. */ -}}
+{{- $moveClubs := slice -}}
+{{- if $person.onlyOne }}{{ range $id, $_ := site.Data.collection_clubs }}{{ $moveClubs = $moveClubs | append $id }}{{ end -}}
+{{- else }}{{ range $person.entries }}{{ $moveClubs = $moveClubs | append .club }}{{ end }}{{ end -}}
+{{- range $moveClubs -}}
+  {{- range index $moveList (printf "%s|%s" . $person.name) -}}
+    {{- if not (in $seen .same) }}{{ $moves = $moves | append . }}{{ $seen = $seen | append .same }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $moves }}{{ $moves = sort $moves "sort" "desc" }}{{ end -}}
+
+{{- /* One row per season and club, oldest first. Two clubs in one year: the one joined later comes second. */ -}}
+{{- $rows := slice -}}
+{{- range $person.entries -}}
+  {{- $id := .club -}}
+  {{- range .player.seasons -}}
+    {{- $year := string .year -}}
+    {{- $pos := index (dict "DM" "CDM" "AM" "CAM") .position | default .position -}}
+    {{- $joined := "0000" -}}
+    {{- range $moves }}{{ if and (eq .toId $id) (hasPrefix .sort $year) (not .loan) }}{{ $joined = .sort }}{{ end }}{{ end -}}
+    {{- $rows = $rows | append (dict "order" (printf "%s %s" $year $joined) "year" $year "clubId" $id "pos" $pos "s" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- $rows = sort $rows "order" -}}
+{{- $last := index (last 1 $rows) 0 -}}
+{{- $club := partialCached "collection/club.html" $last.clubId $last.clubId -}}
+{{- $css := cond (eq $last.clubId "kichi-sibi-gatineau") "kichi-sibi" $last.clubId -}}
+{{- $keeper := eq $last.pos "GK" -}}
+
+{{- /* Former player: not in a squad of the latest season on the wiki, or sold since to a club outside the league,
+       or to one in the league without ever being in its squad.
+       $exit is the move away from the last club, when there is one on the season pages. */ -}}
+{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
+{{- $latest = int $latest -}}
+{{- $exit := false -}}
+{{- range first 1 (where $moves "loan" false) }}{{ if and (ne .toId $last.clubId) (ge (substr .sort 0 4) $last.year) }}{{ $exit = . }}{{ end }}{{ end -}}
+{{- /* Lent to a club outside the league until the latest season or later: still a player of the club that
+       lent them, even without being in its latest squad. */ -}}
+{{- $lent := false -}}
+{{- with $moves }}{{ with index . 0 }}{{ if and .loan .fromId (not .toId) (ge (int (substr .untilSort 0 4)) $latest) }}{{ $lent = . }}{{ end }}{{ end }}{{ end -}}
+{{- $former := or $exit (lt (int $last.year) $latest) -}}
+{{- if $lent }}{{ $former = false -}}
+  {{- $club = partialCached "collection/club.html" $lent.fromId $lent.fromId -}}
+  {{- $css = cond (eq $lent.fromId "kichi-sibi-gatineau") "kichi-sibi" $lent.fromId -}}
+{{- end -}}
+{{- /* Not in the latest squad: "was in the squad", and no number. */ -}}
+{{- $past := or $former (lt (int $last.year) $latest) -}}
+{{- /* On loan from a club outside the league, that season: the parent club. */ -}}
+{{- $parent := "" -}}
+{{- range $moves }}{{ if and .loan (eq .toId $last.clubId) (hasPrefix .sort $last.year) }}{{ $parent = .from | plainify | strings.TrimSpace }}{{ end }}{{ end -}}
+{{- if $former }}{{ $parent = "" }}{{ end -}}
+{{- /* Former players get a neutral grey page instead of the club's colours. */ -}}
+{{- if $former }}{{ $css = "former" }}{{ end -}}
+{{- $firstYear := (index $rows 0).year -}}
+{{- $years := cond (eq $firstYear $last.year) $firstYear (printf "%s–%s" $firstYear $last.year) -}}
+
+{{- $born := time $person.born -}}
+{{- $age := sub $latest $born.Year }}{{ if gt (int $born.Month) 10 }}{{ $age = sub $age 1 }}{{ end -}}
+{{- $country := index $cfg.countries $person.nationality -}}
+{{- $positions := slice -}}
+{{- range (collections.Reverse $rows) }}{{ if not (in $positions .pos) }}{{ $positions = $positions | append .pos }}{{ end }}{{ end -}}
+
+{{- /* Totals */ -}}
+{{- $apps := 0 }}{{ $goals := 0 }}{{ $assists := 0 }}{{ $sheets := 0 -}}
+{{- range $rows -}}
+  {{- $apps = add $apps (int (.s.apps | default 0)) }}{{ $goals = add $goals (int (.s.goals | default 0)) -}}
+  {{- $assists = add $assists (int (.s.assists | default 0)) }}{{ $sheets = add $sheets (int (.s.clean_sheets | default 0)) -}}
+{{- end -}}
+
+{{- /* Honours: titles won with the club the player finished that season with, after playing at least once. */ -}}
+{{- $honours := slice -}}
+{{- range $i, $r := $rows -}}
+  {{- $next := index $rows (add $i 1) -}}
+  {{- $prev := cond (gt $i 0) (index $rows (sub $i 1)) nil -}}
+  {{- $season := index (index site.Data.seasons .clubId) .year -}}
+  {{- $c := partialCached "collection/club.html" .clubId .clubId -}}
+  {{- if gt (int (.s.apps | default 0)) 0 -}}
+    {{- $sold := false }}{{ range $moves }}{{ if and (not .toId) (not .loan) (hasPrefix .sort $r.year) }}{{ $sold = true }}{{ end }}{{ end -}}
+    {{- if not (or $sold (and $next (eq $next.year .year))) -}}
+      {{- if eq $season.league 1 }}{{ $honours = $honours | append (dict "title" "La Ligue" "url" (printf "/seasons/%s/" .year) "year" .year "club" $c) }}{{ end -}}
+      {{- if eq $season.cup "Won" }}{{ $honours = $honours | append (dict "title" "Coupe du Québec" "url" (printf "/competitions/coupe_du_québec/%s/" .year) "year" .year "club" $c) }}{{ end -}}
+    {{- end -}}
+    {{- if and (eq $season.supercoupe "Won") (hasSuffix .order "0000") }}{{ $honours = $honours | append (dict "title" "La Supercoupe" "url" "/competitions/la-supercoupe/" "year" .year "club" $c) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Players who became a head coach (also_played in data/coaches.yaml). $charge: the club they coach now. */ -}}
+{{- $tenures := slice }}{{ $coachHonours := slice }}{{ $charge := false -}}
+{{- with index (partialCached "coaches/people.html" "all" "all") $person.name -}}
+  {{- if and .played $person.onlyOne -}}
+    {{- $tenures = .tenures }}{{ $coachHonours = partial "coaches/honours.html" .tenures -}}
+    {{- with index .tenures 0 }}{{ if and .now $former -}}
+      {{- $charge = partialCached "collection/club.html" .club .club -}}
+      {{- $css = cond (eq .club "kichi-sibi-gatineau") "kichi-sibi" .club -}}
+    {{- end }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+
+<div class="content-margin">
+<article>
+<section>
+<h1>{{ $person.name }}</h1>
+
+<div class="club-lead">
+<div class="infobox infobox--{{ $css }}">
+<h4>{{ $person.name }}</h4>
+{{- if $charge }}
+<img src="{{ $charge.logo | relURL }}" width="110" alt="{{ $charge.name }}">
+{{- else if $former }}
+<p class="player-former">Former player</p>
+{{- else }}
+<img src="{{ $club.logo | relURL }}" width="110" alt="{{ $club.name }}">
+{{- end }}
+<table class="infobox-rows">
+{{- with $charge }}
+<tr><th>Club</th><td><a href="{{ .page | relURL }}">{{ .name }}</a></td></tr>
+<tr><th>Role</th><td>Head coach</td></tr>
+{{- end }}
+{{- if not $former }}
+<tr><th>Club</th><td><a href="{{ $club.page | relURL }}">{{ $club.name }}</a></td></tr>
+{{- with $parent }}<tr><th>On loan from</th><td>{{ . }}</td></tr>{{ end }}
+{{- with $lent }}<tr><th>On loan at</th><td>{{ .to | plainify | strings.TrimSpace }}</td></tr>{{ end }}
+{{- end }}{{- if $former }}
+<tr><th>Last club{{ if $charge }} as a player{{ end }}</th><td><a href="{{ $club.page | relURL }}">{{ $club.name }}</a></td></tr>
+<tr><th>{{ if $tenures }}Played in La Ligue{{ else }}In La Ligue{{ end }}</th><td>{{ $years }}</td></tr>
+{{- with $exit }}<tr><th>Left for</th><td>{{ .to | plainify | strings.TrimSpace }}</td></tr>{{ end }}
+{{- else if not $past }}{{ with $last.s.number }}<tr><th>Number</th><td>{{ . }}</td></tr>{{ end }}{{ end }}
+<tr><th>{{ cond (gt (len $positions) 1) "Positions" "Position" }}</th><td>{{ delimit $positions ", " }}</td></tr>
+<tr><th>Born</th><td>{{ $born.Format "January 2, 2006" }}</td></tr>
+<tr><th>Age</th><td>{{ $age }}</td></tr>
+<tr><th>Nationality</th><td><span class="player-flag"><img src="{{ printf "/images/flags/%s.svg" $person.nationality | relURL }}" width="18" alt="{{ with $country }}{{ else }}{{ $person.nationality | upper }}{{ end }}">{{ with $country }} {{ .name }}{{ end }}</span></td></tr>
+</table>
+</div>
+
+<div class="club-lead-intro">
+<p><strong>{{ $person.name }}</strong> (born {{ $born.Format "January 2, 2006" }}) is a {{ with $country }}{{ .adjective }} {{ end }}{{ if $charge }}former {{ end }}{{ index $cfg.positions $last.pos | default "player" }} {{ if $former }}{{ if $apps }}who last played in La Ligue for{{ else }}whose last La Ligue club was{{ end }}{{ else }}for{{ end }} <a href="{{ $club.page | relURL }}">{{ $club.name }}</a>{{ with $parent }}, on loan from {{ . }}{{ end }}{{ with $lent }}, on loan at {{ .to | plainify | strings.TrimSpace }}{{ end }}.</p>
+{{- /* "The 27-year-old has made 151 appearances since 2023, with 62 goals and 18 assists, for ..." */ -}}
+{{- $clubNames := slice }}{{ range $rows }}{{ $n := (partialCached "collection/club.html" .clubId .clubId).name }}{{ if not (in $clubNames $n) }}{{ $clubNames = $clubNames | append $n }}{{ end }}{{ end -}}
+{{- $did := slice -}}
+{{- if $keeper -}}
+  {{- if $sheets }}{{ $did = $did | append (printf "%d clean %s" $sheets (cond (eq $sheets 1) "sheet" "sheets")) }}{{ end -}}
+{{- else -}}
+  {{- if $goals }}{{ $did = $did | append (printf "%d %s" $goals (cond (eq $goals 1) "goal" "goals")) }}{{ end -}}
+  {{- if $assists }}{{ $did = $did | append (printf "%d %s" $assists (cond (eq $assists 1) "assist" "assists")) }}{{ end -}}
+{{- end }}
+{{- if not $apps }}
+<p>{{ $person.name }} {{ if $past }}was{{ else }}has been{{ end }} in the {{ delimit $clubNames ", " " and " }} squad {{ if eq $firstYear $last.year }}in {{ $firstYear }}{{ else if $past }}between {{ $firstYear }} and {{ $last.year }}{{ else }}since {{ $firstYear }}{{ end }}, without making an appearance{{ if not $former }} yet{{ end }}.</p>
+{{- else if $former }}
+<p>{{ $person.name }} made {{ $apps }} {{ cond (eq $apps 1) "appearance" "appearances" }} {{ if eq $firstYear $last.year }}in {{ $firstYear }}{{ else }}between {{ $firstYear }} and {{ $last.year }}{{ end }}{{ with $did }}, with {{ delimit . " and " }},{{ end }} for {{ delimit $clubNames ", " " and " }}{{ with $exit }}, before joining {{ .to | plainify | strings.TrimSpace }} in {{ replaceRE ` \d+,` "" .date }} {{ if eq .fee "Free" }}on a free transfer{{ else }}for {{ .fee }}{{ end }}{{ end }}.</p>
+{{- else }}
+<p>The {{ $age }}-year-old has made {{ $apps }} {{ cond (eq $apps 1) "appearance" "appearances" }} {{ if eq (index $rows 0).year $last.year }}in {{ else }}since {{ end }}{{ (index $rows 0).year }}{{ with $did }}, with {{ delimit . " and " }},{{ end }} for {{ delimit $clubNames ", " " and " }}.</p>
+{{- end }}
+{{- with $tenures }}
+{{- $coached := slice }}{{ range collections.Reverse . }}{{ if not .now }}{{ $coached = $coached | append (partialCached "collection/club.html" .club .club).name }}{{ end }}{{ end }}
+<p>{{ if $charge }}Now a coach, {{ $person.name }} has been in charge of <a href="{{ $charge.page | relURL }}">{{ $charge.name }}</a> since {{ replaceRE `^(\w+) \d+, ` "$1 " (index . 0).from }}{{ with $coached }}, after coaching {{ delimit (uniq .) ", " " and " }}{{ end }}{{ else }}{{ $person.name }} later became a coach, leading {{ delimit (uniq $coached) ", " " and " }}{{ end }}.</p>
+{{- end }}
+{{- with $person.bio }}
+<p>{{ . | markdownify }}</p>
+{{- end }}
+</div>
+{{- /* Individual awards, from the season pages. */ -}}
+{{- $awards := slice -}}
+{{- range partialCached "players/awards.html" "all" "all" -}}
+  {{- $award := . -}}
+  {{- if eq .name $person.name -}}
+    {{- $row := false -}}
+    {{- range $rows -}}
+      {{- $c := partialCached "collection/club.html" .clubId .clubId -}}
+      {{- if and (eq .year $award.year) (or (not $award.club) (eq $award.club $c.name)) }}{{ $row = $c }}{{ end -}}
+    {{- end -}}
+    {{- with $row }}{{ $awards = $awards | append (merge $award (dict "url" (printf "/seasons/%s/" $award.year) "team" .)) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if or $honours $awards $coachHonours }}
+<div class="player-honours">
+<h2 id="honours">Honours</h2>
+<ul class="trophies">
+{{- partial "players/trophies.html" (dict "honours" $honours) }}
+{{- partial "players/trophies.html" (dict "honours" $coachHonours "note" " as head coach") }}
+{{- range $title := slice "Top goalscorer" "Top assists" "Best goalkeeper" "Team of the season" }}
+{{- with where $awards "title" $title }}
+<li class="trophy trophy--award">
+<span class="trophy__medal"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg></span>
+<span class="trophy__text">
+<span class="trophy__title">La Ligue {{ lower $title }}</span>
+<span class="trophy__years">{{ range . }}<a class="trophy__year" href="{{ .url | relURL }}" title="{{ .year }} with {{ .team.name }}{{ if .value }}, {{ .value }} {{ .unit }}{{ end }}"><img src="{{ .team.logo | relURL }}" alt="{{ .team.name }}" width="20" height="20">{{ .year }}{{ if .value }} ({{ .value }} {{ .unit }}){{ end }}</a>{{ end }}</span>
+</span>
+</li>
+{{- end }}
+{{- end }}
+</ul>
+</div>
+{{- end }}
+</div>
+
+{{ with $tenures }}{{ partial "coaches/record.html" (dict "tenures" . "css" $css) }}{{ end }}
+<h2 id="career-statistics" class="player-stats-title">Career statistics</h2>
+<p>La Ligue clubs only, all competitions.</p>
+<div class="squad-grid year-by-year-table">
+<table class="squad-table squad-table--{{ $css }} player-table player-table--stats" id="player-stats">
+<thead><tr><th>Season</th><th>Club</th><th>Pos.</th><th>Apps</th>{{ if $keeper }}<th>Clean sheets</th>{{ else }}<th>Goals</th><th>Assists</th>{{ end }}<th>Card</th></tr></thead>
+<tbody>
+{{- /* Latest season first. data-sort keeps two clubs of the same year in the right order. */}}
+{{- range $i, $_ := (collections.Reverse $rows) }}
+{{- $c := partialCached "collection/club.html" .clubId .clubId }}
+{{- $rarity := index (partialCached "collection/squad-rarity.html" (dict "club" .clubId "year" .year) .clubId .year) (string .s.card) }}
+<tr><td data-sort="{{ .year }}.{{ sub 99 $i }}"><a href="{{ printf "%s%s/" $c.page .year | relURL }}">{{ .year }}</a></td><td><span class="player-club"><img src="{{ $c.logo | relURL }}" alt="" width="20" height="20"><a href="{{ $c.page | relURL }}">{{ $c.name }}</a></span></td><td>{{ .pos }}</td><td>{{ .s.apps }}</td>
+{{- if $keeper }}<td>{{ if eq .s.clean_sheets nil }}{{ $dash }}{{ else }}{{ .s.clean_sheets }}{{ end }}</td>
+{{- else }}<td>{{ if eq .s.goals nil }}{{ $dash }}{{ else }}{{ .s.goals }}{{ end }}</td><td>{{ if eq .s.assists nil }}{{ $dash }}{{ else }}{{ .s.assists }}{{ end }}</td>{{ end -}}
+<td data-sort="{{ index (dict "common" 1 "rare" 2 "epic" 3 "legendary" 4) $rarity }}"><a class="player-card-link" href="{{ printf "collection/%s/%s/#%s-%s-%d" .clubId .year .clubId .year (int .s.card) | relURL }}"><img src="{{ printf "/images/collection/rarity-dot-%s.svg" $rarity | relURL }}" alt="" width="7" height="8">{{ $rarity | title }}</a></td></tr>
+{{- end }}
+</tbody>
+<tfoot><tr><th scope="row">Total</th><td colspan="2"></td><td>{{ $apps }}</td>{{ if $keeper }}<td>{{ $sheets }}</td>{{ else }}<td>{{ $goals }}</td><td>{{ $assists }}</td>{{ end }}<td></td></tr></tfoot>
+</table>
+</div>
+<script>
+  /* Click a heading of the career statistics to sort. Numbers start with the highest; "—" always goes last. */
+  (function () {
+    var table = document.getElementById("player-stats");
+    var tbody = table.tBodies[0];
+    var headers = Array.from(table.tHead.rows[0].cells);
+
+    function value(row, index) {
+      var cell = row.cells[index];
+      var text = cell.dataset.sort || cell.textContent.trim();
+      if (text === "—") return null;
+      return isNaN(text) ? text : Number(text);
+    }
+
+    headers.forEach(function (header, index) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "player-sort";
+      button.textContent = header.textContent;
+      header.textContent = "";
+      header.appendChild(button);
+
+      button.addEventListener("click", function () {
+        var rows = Array.from(tbody.rows);
+        var now = header.getAttribute("aria-sort");
+        var isText = rows.some(function (row) { return typeof value(row, index) === "string"; });
+        var up = now ? now === "descending" : isText;
+        rows.sort(function (a, b) {
+          var x = value(a, index), y = value(b, index);
+          if (x === null || y === null) return (x === null) - (y === null);
+          var order = isText ? String(x).localeCompare(String(y), "fr") : x - y;
+          return up ? order : -order;
+        });
+        rows.forEach(function (row) { tbody.appendChild(row); });
+        headers.forEach(function (other) { other.removeAttribute("aria-sort"); });
+        header.setAttribute("aria-sort", up ? "ascending" : "descending");
+      });
+    });
+    headers[0].setAttribute("aria-sort", "descending");
+  })();
+</script>
+
+{{ partial "players/transfers.html" (dict "moves" $moves "css" $css) }}
+</section>
+</article>
+</div>
+{{- end }}
+{{ end }}

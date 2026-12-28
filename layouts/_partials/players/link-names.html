@@ -1,0 +1,56 @@
+{{/*
+  Player and coach pages: links the names on a page (tables, info boxes and running text) to /players/<name>/ or /coaches/<name>/,
+  so no links are written by hand in the content files. Only full names; text that is already a link is left alone.
+  Context: dict "content" (the page's HTML) "club" (address of the club, e.g. /clubs/laval_nord/, or "").
+  Returns the HTML.
+*/}}
+{{- $content := string .content -}}
+{{- $club := .club -}}
+{{- $links := partialCached "players/name-links.html" "all" "all" -}}
+{{- $done := dict -}}
+{{- /* Head coaches: the row in the info box and the table on the club page. */ -}}
+{{- range findRE `(?s)<th>Head [Cc]oach</th>\s*<td>.*?</td>|<table class="[^"]*coach-record-table.*?</table>` $content -}}
+  {{- $new := . -}}
+  {{- range $name, $link := $links.coaches }}{{ if in $new $name }}{{ $new = replace $new $name $link }}{{ end }}{{ end -}}
+  {{- $content = replace $content . $new -}}
+{{- end -}}
+{{- /* A name alone in a cell or on a line of it, with or without a flag, or followed by a number: "Lucas Ozimec (17 goals)". */ -}}
+{{- range findRESubmatch `((?:<td[^>]*>|<br>|width="18"(?: alt="")?>)\s*)(\p{L}[^<>()\n]*[^<>()\s])(\s*(?:</td>|<br>|<td>|\(\d))` $content -}}
+  {{- $link := index $links.shared (printf "%s|%s" $club (index . 2)) | default (index $links.any (index . 2)) -}}
+  {{- if and $link (not (index $done (index . 0))) -}}
+    {{- $done = merge $done (dict (index . 0) true) -}}
+    {{- $content = replace $content (index . 0) (print (index . 1) $link (index . 3)) -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Several names in one cell: "Roberto Castelnuovo & Andrew Mason (6)". */ -}}
+{{- range findRE `<td>[^<]+(?:, | & | &amp; )[^<]+ \(\d[^<]*\)</td>` $content -}}
+  {{- $cell := . }}{{ $new := . -}}
+  {{- range $name, $link := $links.any }}{{ if in $cell $name }}{{ $new = replace $new $name $link }}{{ end }}{{ end -}}
+  {{- $content = replace $content $cell $new -}}
+{{- end -}}
+{{- /* Running text. Also lines right after a paragraph that have no tag of their own.
+       Existing links and tags are set aside first, so nothing inside them changes. */ -}}
+{{- $here := slice }}{{ range $links.names }}{{ if in $content .name }}{{ $here = $here | append .name }}{{ end }}{{ end -}}
+{{- range $shared, $_ := $links.shared -}}
+  {{- $parts := split $shared "|" -}}
+  {{- if and (eq (index $parts 0) $club) (in $content (index $parts 1)) }}{{ $here = $here | append (index $parts 1) }}{{ end -}}
+{{- end -}}
+{{- range findRE `(?s)<(?:p|li|blockquote|figcaption)(?: [^>]*)?>.*?</(?:p|li|blockquote|figcaption)>(?:\r?\n[^<\s][^\n]*)*` $content | uniq -}}
+  {{- $text := . }}{{ $aside := slice -}}
+  {{- $any := false }}{{ range $here }}{{ if in $text . }}{{ $any = true }}{{ end }}{{ end -}}
+  {{- if $any -}}
+    {{- $new := $text -}}
+    {{- range findRE `(?s)<a .*?</a>|<[^>]+>` $text | uniq -}}
+      {{- $new = replace $new . (printf "⟦%d⟧" (len $aside)) }}{{ $aside = $aside | append . -}}
+    {{- end -}}
+    {{- range $name := $here -}}
+      {{- if in $new $name -}}
+        {{- $link := index $links.shared (printf "%s|%s" $club $name) | default (index $links.any $name) | replaceRE ` class="player-link"` "" -}}
+        {{- $new = replaceRE (printf `(^|[^\p{L}-])%s($|[^\p{L}-])` $name) (printf "${1}⟦%d⟧${2}" (len $aside)) $new }}{{ $aside = $aside | append $link -}}
+      {{- end -}}
+    {{- end -}}
+    {{- range $i, $was := $aside }}{{ $new = replace $new (printf "⟦%d⟧" $i) $was }}{{ end -}}
+    {{- $content = replace $content $text $new -}}
+  {{- end -}}
+{{- end -}}
+{{- return (safeHTML $content) -}}

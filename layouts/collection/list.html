@@ -8,7 +8,7 @@
 
 {{- with .Params.club }}
 {{- /* ---------- Club page ---------- */ -}}
-{{- $cc := partial "collection/club-cards.html" . -}}
+{{- $cc := partialCached "collection/club-cards.html" . . -}}
 {{- $club := $cc.club -}}
 <div class="cc-page" style="--club-colour: {{ $club.colour | safeCSS }}">
   <p class="cc-back"><a href="{{ "collection/" | relURL }}">← Collection</a></p>
@@ -50,7 +50,7 @@
 {{- else }}
 {{- /* ---------- Collection home ---------- */ -}}
 {{- $clubs := slice -}}
-{{- range $id, $_ := site.Data.collection_clubs }}{{ $clubs = $clubs | append (partial "collection/club-cards.html" $id) }}{{ end -}}
+{{- range $id, $_ := site.Data.collection_clubs }}{{ $clubs = $clubs | append (partialCached "collection/club-cards.html" $id $id) }}{{ end -}}
 {{- $all := slice }}{{ range $clubs }}{{ $all = $all | append .ids }}{{ end -}}
 <div class="cc-page">
   <h1 class="cc-title">Collection</h1>

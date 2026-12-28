@@ -1,0 +1,17 @@
+{{/* Player and coach pages: the tiles for titles won with a club. Context: dict "honours" "note" (" as head coach"). */}}
+{{- $honours := .honours }}{{ $note := .note | default "" -}}
+{{- $trophies := slice
+  (dict "title" "La Ligue" "css" "la-ligue" "logo" "la_ligue.png")
+  (dict "title" "Coupe du Québec" "css" "coupe" "logo" "coupe_du_québec.png")
+  (dict "title" "La Supercoupe" "css" "supercoupe" "logo" "la_supercoupe.png") }}
+{{- range $t := $trophies }}
+{{- with where $honours "title" $t.title }}
+<li class="trophy trophy--{{ $t.css }}">
+<span class="trophy__medal"><img src="{{ printf "/images/competitions/%s" $t.logo | relURL }}" alt="" width="52" height="52"></span>
+<span class="trophy__text">
+<span class="trophy__title">{{ $t.title }} {{ cond (eq $t.title "La Ligue") "champion" "winner" }}{{ $note }}</span>
+<span class="trophy__years">{{ range . }}<a class="trophy__year" href="{{ .url | relURL }}" title="{{ .year }} with {{ .club.name }}"><img src="{{ .club.logo | relURL }}" alt="{{ .club.name }}" width="20" height="20">{{ .year }}</a>{{ end }}</span>
+</span>
+</li>
+{{- end }}
+{{- end -}}

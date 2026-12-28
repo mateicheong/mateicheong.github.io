@@ -112,7 +112,7 @@ Liam Lucas, who became head coach in June 2024, led the club to 6th in <a href="
 <tbody>
 <tr><td>Elliot Lees</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 18, 2026 - Present</td><td>37</td><td>17</td><td>11</td><td>9</td><td>45%</td></tr>
 <tr><td>Liam Lucas</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 11, 2024 - December 31, 2025</td><td>58</td><td>27</td><td>10</td><td>21</td><td>46%</td></tr>
-<tr><td>Marcel Villaume</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>July 17, 2023 - May 18, 2024</td><td>15</td><td>1</td><td>7</td><td>17</td><td>4%</td></tr>
+<tr><td>Marcel Villaume</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>July 17, 2023 - May 18, 2024</td><td>25</td><td>1</td><td>7</td><td>17</td><td>4%</td></tr>
 <tr><td>Antonin Mace</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 6, 2023 - June 17, 2023</td><td>16</td><td>3</td><td>7</td><td>6</td><td>18%</td></tr>
 </tbody>
 </table>

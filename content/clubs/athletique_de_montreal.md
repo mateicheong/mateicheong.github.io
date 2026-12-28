@@ -118,7 +118,7 @@ On May 27, 2023, after a hugely disappointing start, Segura was sacked following
 </thead>
 <tbody>
 <tr><td>John Haddow</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 29, 2023 - October 26, 2026</td><td>133</td><td>53</td><td>28</td><td>52</td><td>39%</td></tr>
-<tr><td>Pierre-Alexandre Segura</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - May 27, 2023</td><td>13</td><td>3</td><td>3</td><td>8</td><td>23%</td></tr>
+<tr><td>Pierre-Alexandre Segura</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - May 27, 2023</td><td>13</td><td>3</td><td>3</td><td>7</td><td>23%</td></tr>
 </tbody>
 </table>
 </div>

@@ -1,0 +1,11 @@
+# Coach pages (/coaches/<name>/). The pages are made by themselves from the "Head coach" table of each club page
+# (tenure and record). Caretakers are not counted: they are not in those tables and get no page. Everything here is only for what those tables don't say.
+
+# Players of La Ligue who became a head coach: their coaching record goes on their player page, and there is no
+# separate coach page. A coach who isn't in this list is a different person from a player with the same name.
+#   also_played: ["Dorian Giroud"]
+also_played: []
+
+# Birth dates, to show the age. Optional.
+#   born: { "Andy Cook": 1975-04-12 }
+born: {}

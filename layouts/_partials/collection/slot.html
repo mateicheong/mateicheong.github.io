@@ -3,9 +3,10 @@
   adds .is-owned). Context: a card dict. Empty slots show the player's name (player cards) and the
   card type, e.g. "CLUB", "HOME KIT", "2024 TEAM SEASON", "PLAYER". The card code (e.g. LOC2024-15)
   is written under the slot, after a dot in the card's rarity colour.
+  Clicking a slot opens the card (collection.js); data-page is the wiki page linked from there.
 */}}
 {{- $c := . -}}
-<div class="cc-slot" data-card="{{ $c.id }}">
+<div class="cc-slot" data-card="{{ $c.id }}"{{ with $c.page }} data-page="{{ . | relURL }}" data-page-label="{{ $c.pageLabel }}"{{ end }}>
   <div class="cc-slot__frame">
     <div class="cc-slot__empty" aria-hidden="true">
       {{- with $c.slotName }}<span class="cc-slot__name">{{ . }}</span>{{ end }}

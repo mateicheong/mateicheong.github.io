@@ -1,0 +1,6 @@
+{{/* A name as a page address: "Jérémy Deschamps" -> "jeremy-deschamps". Context: the name. */}}
+{{- $slug := . -}}
+{{- range slice (slice "[áàâäã]" "a") (slice "[éèêë]" "e") (slice "[íìîï]" "i") (slice "[óòôöø]" "o") (slice "[úùûü]" "u") (slice "[ćčç]" "c") (slice "[šś]" "s") (slice "[žźż]" "z") (slice "ñ" "n") (slice "ł" "l") (slice "đ" "d") (slice "[^a-z0-9]+" "-") -}}
+  {{- $slug = replaceRE (index . 0) (index . 1) (lower $slug) -}}
+{{- end -}}
+{{- return $slug -}}

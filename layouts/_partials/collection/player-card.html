@@ -34,7 +34,13 @@
   {{- $stats = $stats | append (dict "label" "Goals" "value" $goals) | append (dict "label" "Assists" "value" $assists) -}}
 {{- end -}}
 
+{{- /* The player's page, when there is one (data/player_pages.yaml). */ -}}
+{{- $urls := partialCached "players/urls.html" "all" "all" -}}
+{{- $page := index $urls (printf "%s|%s|%s" .club $p.id (time $p.born | time.Format "2006-01-02")) | default "" -}}
+
 {{- return dict
+  "page" $page
+  "pageLabel" "Player page"
   "id" (printf "%s-%s-%d" $club.id $year (int $s.card))
   "type" "player"
   "typeLabel" "Player"

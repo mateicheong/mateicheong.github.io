@@ -1,0 +1,59 @@
+{{/*
+  Player pages: every transfer and loan written on the club season pages. Context ignored (use with partialCached).
+  Returns a dict: "<club ID>|<player name>" -> list of moves: sort (yyyy-mm-dd), date, from, to, fee, and
+  toId and fromId (club IDs, for clubs of the league). Loans also have until and untilSort (the end date). Read from the In, Out, Loans In and Loans Out tables, so the
+  season pages stay the only place to fill in.
+*/}}
+{{- $clubs := dict -}}
+{{- range $id, $c := site.Data.collection_clubs }}{{ $clubs = merge $clubs (dict $c.page $id) }}{{ end -}}
+{{- /* The club pages also answer to other addresses (/clubs/zenith/ for /clubs/zénith/), and some tables use those. */ -}}
+{{- range where site.RegularPages "Section" "clubs" -}}
+  {{- $id := index $clubs (.Params.url | default "") -}}
+  {{- if $id }}{{ range .Aliases }}{{ $clubs = merge $clubs (dict (printf "/%s/" (strings.Trim . "/")) $id) }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $moves := dict -}}
+{{- $months := dict "January" "01" "February" "02" "March" "03" "April" "04" "May" "05" "June" "06" "July" "07" "August" "08" "September" "09" "October" "10" "November" "11" "December" "12" -}}
+{{- range where site.RegularPages "Section" "clubs" -}}
+  {{- $raw := .RawContent -}}
+  {{- $parts := index (findRESubmatch `^(/clubs/[^/]+/)\d{4}/?$` (.Params.url | default "")) 0 -}}
+  {{- if $parts -}}
+    {{- $id := index $clubs (index $parts 1) -}}
+    {{- $club := partialCached "collection/club.html" $id $id -}}
+    {{- $here := printf `<img src="/images/flags/ca.svg" width="18" alt=""> <a href="%s">%s</a>` $club.page $club.name -}}
+    {{- range findRESubmatch `(?s)\n#### (In|Out|Loans In|Loans Out)[ \t]*\r?\n(.*?)</table>` $raw -}}
+      {{- $kind := index . 1 -}}
+      {{- range findRESubmatch `(?s)<tr>\s*<td>([A-Z][a-z]+ \d{1,2}, \d{4})</td>\s*<td>[^<]*</td>\s*<td>(?:<img[^>]*>\s*)*([^<]+)</td>\s*<td>(.*?)</td>\s*<td>([^<]*)</td>` (index . 2) -}}
+        {{- $other := index . 3 -}}
+        {{- $d := index (findRESubmatch `([A-Z][a-z]+) 0?(\d+)` (index . 1)) 0 -}}
+        {{- $otherId := "" -}}
+        {{- with index (findRESubmatch `href="([^"]+)"` $other) 0 }}{{ $otherId = index $clubs (index . 1) | default "" }}{{ end -}}
+        {{- $in := in (slice "In" "Loans In") $kind -}}
+        {{- $loan := in (slice "Loans In" "Loans Out") $kind -}}
+        {{- /* Loans: the last column is the end date. "End of season" is December 31 of that year. */ -}}
+        {{- $until := "" }}{{ $untilSort := "" -}}
+        {{- if $loan -}}
+          {{- $until = strings.TrimSpace (index . 4) -}}
+          {{- if not (findRE `^[A-Z][a-z]+ \d{1,2}, \d{4}$` $until) }}{{ $until = printf "December 31, %s" (substr (index . 1) -4) }}{{ end -}}
+          {{- $u := index (findRESubmatch `([A-Z][a-z]+) (\d+)` $until) 0 -}}
+          {{- $untilSort = printf "%s-%s-%02d" (substr $until -4) (index $months (index $u 1)) (int (strings.TrimLeft "0" (index $u 2))) -}}
+        {{- end -}}
+        {{- $key := printf "%s|%s" $id (strings.TrimSpace (index . 2)) -}}
+        {{- $move := dict
+          "sort" (printf "%s-%s-%02d" (substr (index . 1) -4) (index $months (index $d 1)) (int (index $d 2)))
+          "date" (index . 1)
+          "from" (cond $in $other $here)
+          "to" (cond $in $here $other)
+          "toId" (cond $in $id $otherId)
+          "fromId" (cond $in $otherId $id)
+          "loan" $loan
+          "fee" (cond $loan "Loan transfer" (index . 4))
+          "until" $until
+          "untilSort" $untilSort
+          "same" (printf "%s|%s|%v" (substr (index . 1) -4) (cond $in $id ($otherId | default (plainify $other | strings.TrimSpace))) $loan)
+        -}}
+        {{- $moves = merge $moves (dict $key (index $moves $key | default slice | append $move)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $moves -}}

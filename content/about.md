@@ -36,5 +36,5 @@ description: "What La Ligue is, and how it is made."
 <p>You can follow each club season by season, starting with the first one in <a href="/seasons/2023/">2023</a>. There is also a <a href="/collection/">Collection</a>, where you can open packs and collect cards of the clubs and their players. I like opening packs.</p>
 <p>The wiki grows with every new season, and I don't know when I'll stop. My goal is to add a new season once in a while, with no correlation with the real world's year. Enjoy!</p>
 <p class="about-letter__sign"><span class="about-tip" tabindex="0" aria-describedby="about-email">Matei<span class="about-tip__box" id="about-email" role="tooltip">matei.cheong@gmail.com</span></span></p>
-<p class="about-letter__note">La Ligue is a work of fiction. It isn't affiliated with any real league, club or player. Except when FM decides to include real-life players who slipped through when I created the database :(</p>
+<p class="about-letter__note">La Ligue is a work of fiction. It isn't affiliated with any real league, club or player. Sometimes FM includes real-life players who slipped through when I created the database :(</p>
 </div>

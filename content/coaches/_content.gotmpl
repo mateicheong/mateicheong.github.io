@@ -1,0 +1,7 @@
+{{/* Makes one page per head coach (/coaches/<name>/) from the "Head coach" tables of the club pages, so no page
+     files are written by hand. Coaches who also played in La Ligue are on their player page instead. */}}
+{{- range partial "coaches/people.html" "all" -}}
+  {{- if not .played -}}
+    {{- $.AddPage (dict "path" .slug "kind" "page" "title" .name "params" (dict "coach" .name)) -}}
+  {{- end -}}
+{{- end -}}

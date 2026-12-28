@@ -1,0 +1,4 @@
+{{/* Makes one page per player (/players/<name>/) from the data files, so no page files are written by hand. */}}
+{{- range partial "players/people.html" "all" -}}
+  {{- $.AddPage (dict "path" .slug "kind" "page" "title" .name "params" (dict "player" .slug)) -}}
+{{- end -}}

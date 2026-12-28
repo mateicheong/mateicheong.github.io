@@ -1,0 +1,40 @@
+{{/*
+  Player pages: the individual awards written on the season pages (/seasons/<year>/). Context ignored
+  (use with partialCached). Returns a list of dicts: year, name, title, value (number, or "" for the
+  Team of the season), unit, club (club name, only for the Team of the season).
+  Read from the "Top goalscorer" and "Best goalkeeper" rows, the first place(s) of the
+  "Top assists" table and the "Team of the season" table.
+*/}}
+{{- $awards := slice -}}
+{{- range where site.RegularPages "Section" "seasons" -}}
+  {{- $raw := .RawContent -}}
+  {{- $year := index (findRE `\d{4}` (.Params.url | default "")) 0 -}}
+  {{- if $year -}}
+    {{- range slice (slice "Top goalscorer" "goals") (slice "Best goalkeeper" "clean sheets") -}}
+      {{- $title := index . 0 }}{{ $unit := index . 1 -}}
+      {{- with index (findRESubmatch (printf `<th>%s</th><td>(.*?) \((\d+) %s\)</td>` $title $unit) $raw) 0 -}}
+        {{- $value := index . 2 -}}
+        {{- range split (index . 1) " & " }}{{ $awards = $awards | append (dict "year" $year "name" (strings.TrimSpace .) "title" $title "value" $value "unit" $unit "club" "") }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- with index (findRE `(?s)\n#### Top assists.*?</table>` $raw) 0 -}}
+      {{- $best := 0 -}}
+      {{- range findRESubmatch `(?s)<tr>(.*?)</tr>` . -}}
+        {{- $cells := findRESubmatch `(?s)<td[^>]*>(.*?)</td>` (index . 1) -}}
+        {{- if ge (len $cells) 3 -}}
+          {{- $value := int (index (index (last 1 $cells) 0) 1 | plainify | strings.TrimSpace) -}}
+          {{- $best = math.Max $best $value -}}
+          {{- if eq (int $best) $value -}}
+            {{- $names := slice }}{{ range $cells }}{{ if in (index . 1) "/images/flags/" }}{{ $names = $names | append (index . 1 | plainify | strings.TrimSpace) }}{{ end }}{{ end -}}
+            {{- with $names }}{{ $awards = $awards | append (dict "year" $year "name" (index . 0) "title" "Top assists" "value" (string $value) "unit" "assists" "club" "") }}{{ end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- with index (findRE `(?s)\n#### Team of the season.*?</table>` $raw) 0 -}}
+      {{- range findRESubmatch `<img[^>]*>\s*([^<]+?)\s*<br>\s*\(([^)]+)\)` . }}{{ $awards = $awards | append (dict "year" $year "name" (index . 1) "title" "Team of the season" "value" "" "unit" "" "club" (index . 2)) }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $awards }}{{ $awards = sort . "year" }}{{ end -}}
+{{- return $awards -}}

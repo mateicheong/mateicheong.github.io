@@ -1,0 +1,29 @@
+{{/*
+  Player pages: players who are in a transfer table of a club season page but in no squad, so they have
+  no entry in data/players/*.yaml. Context ignored. Returns a list of dicts: name, nationality,
+  position, clubs (club IDs of the pages they are on).
+  Reads the files directly, because content/players/_content.gotmpl runs before the pages exist.
+*/}}
+{{- $known := slice }}{{ range site.Data.players }}{{ range . }}{{ $known = $known | append .name }}{{ end }}{{ end -}}
+{{- $clubs := dict }}{{ range $id, $c := site.Data.collection_clubs }}{{ $clubs = merge $clubs (dict $c.page $id) }}{{ end -}}
+{{- $found := dict -}}
+{{- range $dir := os.ReadDir "content/clubs" -}}
+  {{- if .IsDir -}}
+    {{- range os.ReadDir (printf "content/clubs/%s" .Name) -}}
+      {{- if findRE `^\d{4}\.md$` .Name -}}
+        {{- $raw := os.ReadFile (printf "content/clubs/%s/%s" $dir.Name .Name) -}}
+        {{- $url := index (findRESubmatch `(?m)^url:\s*"?(/clubs/[^/]+/)` $raw) 0 -}}
+        {{- $id := "" }}{{ with $url }}{{ $id = index $clubs (index . 1) }}{{ end -}}
+        {{- range findRESubmatch `<tr>\s*<td>[A-Z][a-z]+ \d{1,2}, \d{4}</td>\s*<td>([^<]*)</td>\s*<td><img src="/images/flags/([\w-]+)\.svg"[^>]*>\s*([^<]+)</td>` $raw -}}
+          {{- $name := strings.TrimSpace (index . 3) -}}
+          {{- if not (in $known $name) -}}
+            {{- $old := index $found $name | default (dict "clubs" slice) -}}
+            {{- $found = merge $found (dict $name (dict "name" $name "position" (index . 1) "nationality" (index . 2) "clubs" ($old.clubs | append $id | uniq))) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $list := slice }}{{ range $found }}{{ $list = $list | append . }}{{ end -}}
+{{- return $list -}}
