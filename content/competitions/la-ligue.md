@@ -22,9 +22,9 @@ aliases:
 <tr><th>Confederation</th><td>CONCACAF</td></tr>
 <tr><th>Number of clubs</th><td>18</td></tr>
 <tr><th>Domestic cup</th><td>Canadian Championship</td></tr>
-<tr><th>Current champions</th><td><a href="/clubs/club_du_fjord/">Club du Fjord</a> (1)</td></tr>
+<tr><th>Current champions</th><td><a href="/clubs/metaberoutin/">Métabéroutin</a> (1)</td></tr>
 <tr><th>Most championships</th><td><a href="/clubs/locomotive/">Locomotive</a> (2)</td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/seasons/2026/">2026 La Ligue</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/seasons/2027/">2027 La Ligue</a></td></tr>
 </table>
 </div>
 
@@ -135,7 +135,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
     <span>Hawkesbury United</span>
   </a></td>
       <td>Hawkesbury</td>
-      <td>Stade Robert Harley</td>
+      <td>New Robert Harley Stadium</td>
       <td>2022</td>
       <td>0</td>
     </tr>
@@ -165,7 +165,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
     <span>Lévis</span>
   </a></td>
       <td>Lévis</td>
-      <td>Stade de la Chaudière</td>
+      <td>Stade de la Traverse</td>
       <td>2022</td>
       <td>0</td>
     </tr>
@@ -187,7 +187,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
       <td>Trois-Rivières</td>
       <td>Stade Martin-Bergeron</td>
       <td>2022</td>
-      <td>0</td>
+      <td>1</td>
     </tr>
     <tr>
       <td><a href="/clubs/navigateurs_rimouski/" class="club-chip club-chip--navigateurs-rimouski">
@@ -215,7 +215,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
     <span>Rouyn-Noranda</span>
   </a></td>
       <td>Rouyn-Noranda</td>
-      <td>Place Osisko</td>
+      <td>Stade du Cuivre</td>
       <td>2022</td>
       <td>1</td>
     </tr>
@@ -225,7 +225,7 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
     <span>CF Saint-Jean</span>
   </a></td>
       <td>Saint-Jean-sur-Richelieu</td>
-      <td>Dupond Fort Stadium</td>
+      <td>Stade Dupond Fort</td>
       <td>2022</td>
       <td>0</td>
     </tr>
@@ -240,6 +240,53 @@ Eighteen clubs compete in La Ligue. Only <a href="/clubs/hawkesbury_united/">Haw
       <td>0</td>
     </tr>
   </tbody>
+</table>
+</div>
+
+## Top players by season
+
+<div class="la-ligue-clubs-table-scroll" role="region" aria-label="Top players by season">
+<table class="top-scorers-table mc-table">
+<thead>
+<tr>
+<th scope="col" class="top-scorers-table__rank">Season</th>
+<th scope="col">Top scorer</th>
+<th scope="col">Most assists</th>
+<th scope="col">Most clean sheets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="top-scorers-table__rank"><a href="/seasons/2023/">2023</a></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Umberto Di Vincenzo<br><span class="season-winner__club">Rouyn-Noranda, 16 goals</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Philippe Causse<br><span class="season-winner__club">Petite-Bourgogne, 12 assists</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Frantz Ambroise<br><span class="season-winner__club">Rouyn-Noranda, 17 clean sheets</span></div></td>
+</tr>
+<tr>
+<td class="top-scorers-table__rank"><a href="/seasons/2024/">2024</a></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Joseph Giddings<br><span class="season-winner__club">Locomotive, 19 goals</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Bradley Wright<br><span class="season-winner__club">Locomotive, 13 assists</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Gennaro D'Amicis<br><span class="season-winner__club">Locomotive, 16 clean sheets</span></div></td>
+</tr>
+<tr>
+<td class="top-scorers-table__rank"><a href="/seasons/2025/">2025</a></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/mx.svg" width="18" alt=""> Yostin Valadéz<br><span class="season-winner__club">Métabéroutin, 17 goals</span></div><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Slobodan Veselinović<br><span class="season-winner__club">Club du Fjord, 17 goals</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/jp.svg" width="18" alt=""> Sota Shimmura<br><span class="season-winner__club">Deux-Rives, 13 assists</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Alexis Huyghe<br><span class="season-winner__club">Métabéroutin, 13 clean sheets</span></div></td>
+</tr>
+<tr>
+<td class="top-scorers-table__rank"><a href="/seasons/2026/">2026</a></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Lucas Ozimec<br><span class="season-winner__club">Laval Nord, 17 goals</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Loïc Esnault<br><span class="season-winner__club">Métabéroutin, 12 assists</span></div><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Miklós Németh<br><span class="season-winner__club">Draveurs, 12 assists</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Jesús Abad<br><span class="season-winner__club">Lévis, 14 clean sheets</span></div></td>
+</tr>
+<tr>
+<td class="top-scorers-table__rank"><a href="/seasons/2027/">2027</a></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Slobodan Veselinović<br><span class="season-winner__club">Lévis, 19 goals</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Martin Marković<br><span class="season-winner__club">Locomotive, 12 assists</span></div><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Zlatko Dimitrijević<br><span class="season-winner__club">Locomotive, 12 assists</span></div></td>
+<td class="top-scorers-table__player"><div class="season-winner"><img src="/images/flags/ca.svg" width="18" alt=""> Laurent Bonenfant<br><span class="season-winner__club">Petite-Bourgogne, 12 clean sheets</span></div></td>
+</tr>
+</tbody>
 </table>
 </div>
 

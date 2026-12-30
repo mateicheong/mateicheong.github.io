@@ -49,7 +49,7 @@
   {{- $clubId := "" }}{{ $former := false }}{{ $position := .position -}}
   {{- if .entries -}}
     {{- $career := partialCached "players/career.html" . .slug -}}
-    {{- $clubId = $career.last.clubId }}{{ with $career.lent }}{{ $clubId = .fromId }}{{ end -}}
+    {{- $clubId = $career.last.clubId }}{{ with $career.pending }}{{ $clubId = .toId }}{{ end }}{{ with $career.lent }}{{ $clubId = .fromId }}{{ end -}}
     {{- $former = $career.former }}{{ $position = $career.last.pos -}}
   {{- else -}}
     {{- $status := partialCached "players/short-status.html" . .slug -}}

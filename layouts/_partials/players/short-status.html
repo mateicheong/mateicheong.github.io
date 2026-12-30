@@ -12,13 +12,12 @@
   {{- end -}}
 {{- end -}}
 {{- $moves = sort $moves "sort" "desc" -}}
-{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
-{{- $latest = string (int $latest) -}}
 
 {{- /* The newest move says where the player is: lent out, bought by a club of the league, or gone. */ -}}
 {{- $now := index $moves 0 -}}
 {{- $clubId := $now.fromId }}{{ if and (not $now.loan) $now.toId }}{{ $clubId = $now.toId }}{{ end -}}
 {{- if and $now.loan (not $now.fromId) }}{{ $clubId = $now.toId }}{{ end -}}
+{{- $latest := string (partialCached "players/club-latest.html" $clubId $clubId) -}}
 {{- $gone := and (not $now.loan) (not $now.toId) -}}
 {{- $until := cond $now.loan (substr $now.untilSort 0 4) (substr $now.sort 0 4) -}}
 {{- $former := or $gone (lt $until $latest) -}}

@@ -1,6 +1,7 @@
 {{/*
-  Short player page: a player who is only in the transfer tables, never in a squad. There is no birth
-  date and there are no statistics, so it shows the position, nationality, club and transfers.
+  Short player page: a player who is only in the transfer tables, never in a squad. There are no
+  statistics, so it shows the position, nationality, club and transfers. The birth date is optional: it
+  comes from short_born in data/player_pages.yaml.
   Context: the page.
 */}}
 {{- $person := index (partialCached "players/people.html" "all" "all") .Params.player -}}
@@ -12,6 +13,7 @@
 {{- $css := cond (eq $clubId "kichi-sibi-gatineau") "kichi-sibi" $clubId }}{{ if $former }}{{ $css = "former" }}{{ end -}}
 {{- $country := index $cfg.countries $person.nationality -}}
 {{- $to := $now.to | plainify | strings.TrimSpace -}}
+{{- $born := "" }}{{ with index (or $cfg.short_born dict) $person.slug }}{{ $born = (time .).Format "January 2, 2006" }}{{ end -}}
 <div class="content-margin">
 <article>
 <section>
@@ -29,13 +31,15 @@
 <tr><th>{{ if $former }}Last club{{ else }}Club{{ end }}</th><td><a href="{{ $club.page | relURL }}">{{ $club.name }}</a></td></tr>
 {{- if $gone }}<tr><th>Left for</th><td>{{ $to }}</td></tr>{{ end }}
 {{- if $lent }}<tr><th>On loan at</th><td>{{ $to }}</td></tr>{{ end }}
+{{- with $born }}
+<tr><th>Born</th><td>{{ . }}</td></tr>{{ end }}
 <tr><th>Position</th><td>{{ $person.position }}</td></tr>
 <tr><th>Nationality</th><td><span class="player-flag"><img src="{{ printf "/images/flags/%s.svg" $person.nationality | relURL }}" width="18" alt="{{ with $country }}{{ else }}{{ $person.nationality | upper }}{{ end }}">{{ with $country }} {{ .name }}{{ end }}</span></td></tr>
 </table>
 </div>
 
 <div class="club-lead-intro">
-<p><strong>{{ $person.name }}</strong> is a {{ with $country }}{{ .adjective }} {{ end }}{{ index $cfg.positions $person.position | default "player" }} {{ if $former }}whose last La Ligue club was{{ else }}for{{ end }} <a href="{{ $club.page | relURL }}">{{ $club.name }}</a>{{ if $lent }}, on loan at {{ $to }}{{ end }}.</p>
+<p><strong>{{ $person.name }}</strong>{{ with $born }} (born {{ . }}){{ end }} is {{ cond (gt (len (findRE `^[AEIOaeio]` (or $country.adjective (index $cfg.positions $person.position | default "player")))) 0) "an" "a" }} {{ with $country }}{{ .adjective }} {{ end }}{{ index $cfg.positions $person.position | default "player" }} {{ if $former }}whose last La Ligue club was{{ else }}for{{ end }} <a href="{{ $club.page | relURL }}">{{ $club.name }}</a>{{ if $lent }}, on loan at {{ $to }}{{ end }}.</p>
 <p>{{ $person.name }} {{ if $former }}never made an appearance in La Ligue{{ if $gone }}, and joined {{ $to }} in {{ replaceRE ` \d+,` "" $now.date }} {{ if eq $now.fee "Free" }}on a free transfer{{ else }}for {{ $now.fee }}{{ end }}{{ end }}{{ else }}has yet to make an appearance in La Ligue{{ end }}.</p>
 </div>
 </div>

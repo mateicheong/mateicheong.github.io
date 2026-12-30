@@ -18,7 +18,7 @@ url: /clubs/club_du_fjord/
 <tr><th>Stadium</th><td>Stade Saguenay</td></tr>
 <tr><th>Capacity</th><td>8,810</td></tr>
 <tr><th>Owner</th><td>Laetitia Boutin</td></tr>
-<tr><th>Head Coach</th><td>Jamie Hodge</td></tr>
+<tr><th>Head Coach</th><td>Vacant</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
 <tr><td class="infobox-kits-cell" colspan="2">
 <div class="infobox-kits">
@@ -26,7 +26,7 @@ url: /clubs/club_du_fjord/
 {{< club_kit "fjord_away.png" "Club du Fjord away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/club_du_fjord/2026/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/club_du_fjord/2027/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -53,18 +53,19 @@ The club plays home matches at Stade Saguenay with a capacity of 8,810.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mario Eckerstorfer</td></tr>
-<tr><td>6</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lewis Baldwin</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Filip Cichoń</td></tr>
+<tr><td>2</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brandon Raynor</td></tr>
+<tr><td>4</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matthew Fletcher</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mario Eckerstorfer</td></tr>
+<tr><td>6</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jussi Helin</td></tr>
 <tr><td>7</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kevin Hartman</td></tr>
 <tr><td>8</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brad Bisgrove</td></tr>
 <tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joseph Giddings</td></tr>
-<tr><td>12</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marc Lefevre</td></tr>
-<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Bruno Parente</td></tr>
+<tr><td>10</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ivica Beganovic</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Russell Diallo</td></tr>
+<tr><td>12</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Lewis Baldwin</td></tr>
+<tr><td>13</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Francesco Cardini</td></tr>
 <tr><td>14</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Richard Crossley</td></tr>
-<tr><td>18</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Slobodan Veselinović</td></tr>
-<tr><td>30</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gregory Breuil</td></tr>
-<tr><td>31</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jussi Helin</td></tr>
-<tr><td>32</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Pablo Lucchini</td></tr>
 </tbody>
 </table>
 
@@ -73,18 +74,18 @@ The club plays home matches at Stade Saguenay with a capacity of 8,810.
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>33</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mark Warren</td></tr>
-<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>John Smith</td></tr>
-<tr><td>35</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Teddy Imbert</td></tr>
-<tr><td>36</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fraser McArthur</td></tr>
-<tr><td>37</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ali Bonnefoy</td></tr>
-<tr><td>38</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fabien Etcheberry</td></tr>
-<tr><td>39</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Braulio Adriano</td></tr>
-<tr><td>40</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Dejan Dmitrović</td></tr>
-<tr><td>41</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gennaro Sonzogni</td></tr>
-<tr><td>42</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Hugo Aubert</td></tr>
-<tr><td>43</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Francesco Cardini</td></tr>
-<tr><td>45</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>João Pedro</td></tr>
+<tr><td>15</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Italo Curnis</td></tr>
+<tr><td>30</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>John Smith</td></tr>
+<tr><td>31</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tony Casanova</td></tr>
+<tr><td>32</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fraser McArthur</td></tr>
+<tr><td>33</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Gennaro Sonzogni</td></tr>
+<tr><td>34</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Morgan Graham</td></tr>
+<tr><td>35</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Larry Summers</td></tr>
+<tr><td>36</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Hugo Aubert</td></tr>
+<tr><td>37</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Zhang Zilong</td></tr>
+<tr><td>38</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Xie Hao</td></tr>
+<tr><td>39</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nikola Jokić</td></tr>
+<tr><td>40</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fabrizio Boscarino</td></tr>
 </tbody>
 </table>
 </div>
@@ -109,7 +110,7 @@ The club plays home matches at Stade Saguenay with a capacity of 8,810.
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Jamie Hodge</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 10, 2026 - Present</td><td>38</td><td>28</td><td>2</td><td>8</td><td>73%</td></tr>
+<tr><td>Jamie Hodge</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 10, 2026 - October 25, 2027</td><td>75</td><td>43</td><td>11</td><td>21</td><td>57%</td></tr>
 <tr><td>Louis Worthington</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 15, 2025 - December 23, 2025</td><td>37</td><td>20</td><td>10</td><td>7</td><td>54%</td></tr>
 <tr><td>Mark Davis</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 26, 2023 - December 31, 2024</td><td>56</td><td>17</td><td>21</td><td>18</td><td>30%</td></tr>
 <tr><td>Angel Kotar</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - June 3, 2023</td><td>13</td><td>2</td><td>5</td><td>6</td><td>15%</td></tr>
@@ -185,6 +186,11 @@ The club plays home matches at Stade Saguenay with a capacity of 8,810.
   <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>26</td><td>2</td><td>6</td><td>60</td><td>22</td><td>+38</td><td>80</td><td class="final-position--winner">1st</td><td>R1</td><td>—</td><td>QF</td>
   <td>—</td><td>8,709</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Joseph Giddings</td><td>12</td>
 </tr>
+<tr>
+  <td><a href="/clubs/club_du_fjord/2027/">2027</a></td>
+  <td><a href="/seasons/2027/">LLQ</a></td><td>34</td><td>15</td><td>9</td><td>10</td><td>42</td><td>33</td><td>+9</td><td>54</td><td>8th</td><td>R1</td><td>R-U</td><td>R1</td>
+  <td>—</td><td>8,730</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Russell Diallo</td><td>11</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -194,4 +200,5 @@ The club plays home matches at Stade Saguenay with a capacity of 8,810.
 2024,4
 2025,2
 2026,1
+2027,8
 {{< /club_position_chart >}}

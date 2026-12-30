@@ -27,6 +27,7 @@
     - { year: 2023, card: 2, number: 2, apps: 17, position: CB, goals: 0, assists: 0 }
     - { year: 2024, card: 3, number: 2, apps: 24, position: CB, goals: 0, assists: 0 }
     - { year: 2026, card: 11, number: 39, apps: 1, position: CB, goals: 0, assists: 0 }
+    - { year: 2027, card: 10, number: 32, apps: 2, position: CB, goals: 0, assists: 0 }
 
 - id: bill-morelli
   name: "Bill Morelli"
@@ -56,6 +57,7 @@
     - { year: 2024, card: 6, number: 12, apps: 33, position: LB, goals: 0, assists: 6 }
     - { year: 2025, card: 6, number: 13, apps: 34, position: LB, goals: 0, assists: 2 }
     - { year: 2026, card: 6, number: 3, apps: 33, position: LB, goals: 0, assists: 0 }
+    - { year: 2027, card: 5, number: 3, apps: 28, position: LB, goals: 1, assists: 7 }
 
 - id: joshua-gould
   name: "Joshua Gould"
@@ -67,14 +69,15 @@
 
 - id: rajee-salmon
   name: "Rajee Salmon"
-  nationality: ca
+  nationality: jm
   born: 2003-07-24
   origin: "academy"
   seasons:
-    - { year: 2023, card: 7, number: 33, apps: 31, position: CB, goals: 0, assists: 2 }
-    - { year: 2024, card: 5, number: 5, apps: 32, position: CB, goals: 1, assists: 1 }
-    - { year: 2025, card: 5, number: 5, apps: 32, position: CB, goals: 2, assists: 1 }
+    - { year: 2023, card: 7, number: 33, apps: 31, position: CB, goals: 0, assists: 2, nationality: ca }
+    - { year: 2024, card: 5, number: 5, apps: 32, position: CB, goals: 1, assists: 1, nationality: ca }
+    - { year: 2025, card: 5, number: 5, apps: 32, position: CB, goals: 2, assists: 1, nationality: ca }
     - { year: 2026, card: 8, number: 5, apps: 28, position: CB, nationality: jm, goals: 0, assists: 1 }
+    - { year: 2027, card: 7, number: 5, apps: 32, position: CB, goals: 1, assists: 0 }
 
 - id: jose-juan-medina
   name: "José Juan Medina"
@@ -103,6 +106,7 @@
     - { year: 2024, card: 9, number: 6, apps: 29, position: CAM, goals: 3, assists: 2 }
     - { year: 2025, card: 10, number: 6, apps: 29, position: CAM, goals: 1, assists: 7 }
     - { year: 2026, card: 17, number: 6, apps: 31, position: CAM, goals: 5, assists: 6 }
+    - { year: 2027, card: 14, number: 6, apps: 17, position: CAM, goals: 0, assists: 0 }
 
 - id: louis-antoine-sauvage
   name: "Louis-Antoine Sauvage"
@@ -114,6 +118,7 @@
     - { year: 2024, card: 10, number: 8, apps: 31, position: CDM, goals: 3, assists: 6 }
     - { year: 2025, card: 11, number: 8, apps: 31, position: CDM, goals: 0, assists: 6 }
     - { year: 2026, card: 18, number: 8, apps: 28, position: CDM, goals: 1, assists: 11 }
+    - { year: 2027, card: 15, number: 8, apps: 33, position: CDM, goals: 2, assists: 7 }
 
 - id: steve-mcmahon
   name: "Steve McMahon"
@@ -152,6 +157,7 @@
     - { year: 2024, card: 21, number: 36, apps: 19, position: RW, goals: 1, assists: 0 }
     - { year: 2025, card: 21, number: 36, apps: 16, position: RW, goals: 2, assists: 0 }
     - { year: 2026, card: 31, number: 38, apps: 2, position: RW, goals: 0, assists: 0 }
+    - { year: 2027, card: 21, number: 38, apps: 1, position: RM, goals: 0, assists: 0 }
 
 - id: fabio-isidor
   name: "Fabio Isidor"
@@ -180,6 +186,7 @@
     - { year: 2024, card: 1, number: 1, apps: 5, position: GK, clean_sheets: 1 }
     - { year: 2025, card: 1, number: 1, apps: 7, position: GK, clean_sheets: 2 }
     - { year: 2026, card: 4, number: , apps: 1, position: GK, clean_sheets: 0 }
+    - { year: 2027, card: 3, number: , apps: 1, position: GK, clean_sheets: 0 }
 
 - id: ross-wells
   name: "Ross Wells"
@@ -190,6 +197,7 @@
     - { year: 2024, card: 4, number: 4, apps: 30, position: CB, goals: 0, assists: 2 }
     - { year: 2025, card: 4, number: 4, apps: 23, position: CB, goals: 1, assists: 0 }
     - { year: 2026, card: 7, number: 4, apps: 24, position: CB, goals: 0, assists: 1 }
+    - { year: 2027, card: 6, number: 4, apps: 31, position: CB, goals: 0, assists: 1 }
 
 - id: chris-burke
   name: "Chris Burke"
@@ -209,6 +217,7 @@
     - { year: 2024, card: 12, number: 31, apps: 20, position: LM, goals: 1, assists: 0 }
     - { year: 2025, card: 14, number: 33, apps: 16, position: LM, goals: 0, assists: 0 }
     - { year: 2026, card: 21, number: 33, apps: 21, position: LM, goals: 0, assists: 1 }
+    - { year: 2027, card: 20, number: 36, apps: 4, position: LM, goals: 1, assists: 0 }
 
 - id: alan-jackson
   name: "Alan Jackson"
@@ -219,6 +228,7 @@
     - { year: 2024, card: 13, number: 32, apps: 25, position: CDM, goals: 0, assists: 1 }
     - { year: 2025, card: 13, number: 14, apps: 33, position: CDM, goals: 4, assists: 1 }
     - { year: 2026, card: 20, number: 12, apps: 32, position: CDM, goals: 4, assists: 3 }
+    - { year: 2027, card: 17, number: 13, apps: 36, position: CDM, goals: 1, assists: 7 }
 
 - id: thibault-lefevre
   name: "Thibault Lefevre"
@@ -237,6 +247,7 @@
     - { year: 2024, card: 16, number: 7, apps: 19, position: RW, goals: 0, assists: 2 }
     - { year: 2025, card: 16, number: 7, apps: 29, position: RW, goals: 0, assists: 1 }
     - { year: 2026, card: 25, number: 7, apps: 35, position: RW, goals: 3, assists: 5 }
+    - { year: 2027, card: 24, number: 7, apps: 28, position: RW, goals: 7, assists: 0 }
 
 - id: mohamad-attye
   name: "Mohamad Attye"
@@ -247,6 +258,7 @@
     - { year: 2024, card: 18, number: 13, apps: 14, position: RW, goals: 2, assists: 3 }
     - { year: 2025, card: 17, number: 12, apps: 28, position: RW, goals: 3, assists: 11 }
     - { year: 2026, card: 27, number: 13, apps: 32, position: RW, goals: 4, assists: 5 }
+    - { year: 2027, card: 19, number: 33, apps: 33, position: RM, goals: 2, assists: 3 }
 
 - id: baptiste-berger
   name: "Baptiste Berger"
@@ -264,6 +276,7 @@
   seasons:
     - { year: 2024, card: 20, number: 34, apps: 36, position: ST, goals: 8, assists: 0 }
     - { year: 2025, card: 18, number: 32, apps: 35, position: ST, goals: 13, assists: 0 }
+    - { year: 2027, card: 27, number: 35, apps: 4, position: ST, goals: 0, assists: 0 }
 
 - id: eddy-roberton
   name: "Eddy Roberton"
@@ -282,6 +295,7 @@
   seasons:
     - { year: 2025, card: 7, number: 22, apps: 8, position: RB, goals: 0, assists: 0 }
     - { year: 2026, card: 14, number: , apps: 2, position: RB, goals: 0, assists: 1 }
+    - { year: 2027, card: 13, number: , apps: 2, position: RB, goals: 0, assists: 1 }
 
 - id: riccardo-lippiello
   name: "Riccardo Lippiello"
@@ -299,6 +313,7 @@
   seasons:
     - { year: 2025, card: 9, number: , apps: 9, position: RB, goals: 0, assists: 0 }
     - { year: 2026, card: 9, number: 35, apps: 24, position: RB, goals: 1, assists: 0 }
+    - { year: 2027, card: 12, number: 37, apps: 2, position: RB, goals: 0, assists: 0 }
 
 - id: benjamin-kuiper
   name: "Benjamin Kuiper"
@@ -308,6 +323,7 @@
   seasons:
     - { year: 2025, card: 12, number: 11, apps: 27, position: LM, goals: 4, assists: 4 }
     - { year: 2026, card: 19, number: 11, apps: 31, position: LM, goals: 6, assists: 3 }
+    - { year: 2027, card: 16, number: 11, apps: 33, position: LM, goals: 4, assists: 2 }
 
 - id: mattia-fina
   name: "Mattia Fina"
@@ -317,6 +333,7 @@
   seasons:
     - { year: 2025, card: 19, number: 34, apps: 35, position: ST, goals: 12, assists: 0 }
     - { year: 2026, card: 30, number: 32, apps: 29, position: ST, goals: 13, assists: 0 }
+    - { year: 2027, card: 31, number: , apps: 2, position: ST, goals: 0, assists: 0 }
 
 - id: freddie-williams
   name: "Freddie Williams"
@@ -325,6 +342,7 @@
   origin: "Northern Virginia FC"
   seasons:
     - { year: 2026, card: 1, number: 16, apps: 14, position: GK, clean_sheets: 4 }
+    - { year: 2027, card: 2, number: 16, apps: 29, position: GK, clean_sheets: 7 }
 
 - id: raymond-ramos
   name: "Raymond Ramos"
@@ -333,6 +351,7 @@
   origin: "Inter Toronto"
   seasons:
     - { year: 2026, card: 3, number: , apps: 2, position: GK, clean_sheets: 1 }
+    - { year: 2027, card: 1, number: 1, apps: 9, position: GK, clean_sheets: 2 }
 
 - id: tom-weeks
   name: "Tom Weeks"
@@ -341,6 +360,7 @@
   origin: "Atlético Ottawa"
   seasons:
     - { year: 2026, card: 5, number: 2, apps: 26, position: RB, goals: 2, assists: 4 }
+    - { year: 2027, card: 4, number: 2, apps: 25, position: RB, goals: 1, assists: 2 }
 
 - id: diogo-costa
   name: "Diogo Costa"
@@ -349,6 +369,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 10, number: 36, apps: 21, position: CB, goals: 0, assists: 1 }
+    - { year: 2027, card: 11, number: 34, apps: 24, position: CB, goals: 1, assists: 0 }
 
 - id: ben-jones
   name: "Ben Jones"
@@ -381,6 +402,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 23, number: 41, apps: 3, position: CDM, goals: 0, assists: 0 }
+    - { year: 2027, card: 23, number: , apps: 3, position: CDM, goals: 0, assists: 0 }
 
 - id: emmanuel-pernin
   name: "Emmanuel Pernin"
@@ -397,6 +419,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 26, number: 9, apps: 19, position: ST, goals: 2, assists: 0 }
+    - { year: 2027, card: 29, number: , apps: 3, position: ST, goals: 0, assists: 0 }
 
 - id: andrew-mason
   name: "Andrew Mason"
@@ -405,6 +428,7 @@
   origin: "Athlétique de Montréal"
   seasons:
     - { year: 2026, card: 28, number: 18, apps: 27, position: ST, goals: 11, assists: 2 }
+    - { year: 2027, card: 26, number: 18, apps: 37, position: ST, goals: 5, assists: 2 }
 
 - id: robin-floch
   name: "Robin Floch"
@@ -413,3 +437,52 @@
   origin: "Halifax Wanderers FC"
   seasons:
     - { year: 2026, card: 29, number: 31, apps: 10, position: RW, goals: 1, assists: 0 }
+    - { year: 2027, card: 30, number: , apps: 2, position: RW, goals: 0, assists: 0 }
+
+- id: ali-bonnefoy
+  name: "Ali Bonnefoy"
+  nationality: ca
+  born: 2008-05-08
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2027, card: 8, number: 12, apps: 28, position: RB, goals: 0, assists: 1 }
+
+- id: george-bostock
+  name: "George Bostock"
+  nationality: ca
+  born: 1999-03-13
+  origin: "CS Châteauguay"
+  seasons:
+    - { year: 2027, card: 9, number: 31, apps: 31, position: LB, goals: 0, assists: 1 }
+
+- id: noah-guegan
+  name: "Noah Guegan"
+  nationality: ca
+  born: 2008-05-28
+  origin: "Bastions"
+  seasons:
+    - { year: 2027, card: 18, number: 14, apps: 26, position: CAM, goals: 6, assists: 2 }
+
+- id: jordan-alvarez
+  name: "Jordan Alvarez"
+  nationality: ca
+  born: 2004-02-14
+  origin: "PTM B"
+  seasons:
+    - { year: 2027, card: 22, number: 40, apps: 18, position: CM, goals: 2, assists: 0 }
+
+- id: jesse-jones
+  name: "Jesse Jones"
+  nationality: ca
+  born: 2007-02-01
+  origin: "Valour FC"
+  seasons:
+    - { year: 2027, card: 25, number: 10, apps: 33, position: ST, goals: 10, assists: 1 }
+
+- id: xu-yanming
+  name: "Xu Yanming"
+  nationality: ca
+  born: 2010-03-13
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 28, number: , apps: 3, position: ST, goals: 0, assists: 0 }

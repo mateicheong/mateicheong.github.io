@@ -2,7 +2,8 @@
   Player pages: a player's transfers and seasons, and whether they still play in La Ligue. Used by the player page and
   the search. Context: one entry of players/people.html, with entries. Returns a dict:
     moves   transfers, latest first        rows    one per season and club, oldest first       last    the last row
-    latest  latest season on the wiki      exit    the move away from the last club, or false
+    latest  latest season of their club      exit    the move away from the last club, or false
+    pending the move to a club of the league whose squad of that season isn't on the wiki yet, or false
     lent    the current loan to a club outside the league, or false                            former  true or false
 */}}
 {{- $person := . -}}
@@ -36,17 +37,23 @@
 {{- $rows = sort $rows "order" -}}
 {{- $last := index (last 1 $rows) 0 -}}
 
-{{- /* Former player: not in a squad of the latest season on the wiki, or sold since to a club outside the league,
+{{- /* Former player: not in the squad of their last club's latest season, or sold since to a club outside the league,
        or to one in the league without ever being in its squad.
        $exit is the move away from the last club, when there is one on the season pages. */ -}}
-{{- $latest := 0 }}{{ range site.Data.seasons }}{{ range $y, $_ := . }}{{ $latest = math.Max $latest (int $y) }}{{ end }}{{ end -}}
-{{- $latest = int $latest -}}
+{{- $latest := partialCached "players/club-latest.html" $last.clubId $last.clubId -}}
 {{- $exit := false -}}
 {{- range first 1 (where $moves "loan" false) }}{{ if and (ne .toId $last.clubId) (ge (substr .sort 0 4) $last.year) }}{{ $exit = . }}{{ end }}{{ end -}}
+{{- /* Joined a club of the league whose squad of that season isn't on the wiki yet: not former, already at the new club. */ -}}
+{{- $pending := false -}}
+{{- with $exit }}{{ if .toId -}}
+  {{- $there := partialCached "players/club-latest.html" .toId .toId -}}
+  {{- if lt $there (int (substr .sort 0 4)) }}{{ $pending = . }}{{ $latest = int (math.Max $there (int $last.year)) }}{{ end -}}
+{{- end }}{{ end -}}
+{{- if $pending }}{{ $exit = false }}{{ end -}}
 {{- /* Lent to a club outside the league until the latest season or later: still a player of the club that
        lent them, even without being in its latest squad. */ -}}
 {{- $lent := false -}}
-{{- with $moves }}{{ with index . 0 }}{{ if and .loan .fromId (not .toId) (ge (int (substr .untilSort 0 4)) $latest) }}{{ $lent = . }}{{ end }}{{ end }}{{ end -}}
-{{- $former := or $exit (lt (int $last.year) $latest) -}}
+{{- with $moves }}{{ with index . 0 }}{{ if and .loan .fromId (not .toId) (ge (int (substr .untilSort 0 4)) (partialCached "players/club-latest.html" .fromId .fromId)) }}{{ $lent = . }}{{ end }}{{ end }}{{ end -}}
+{{- $former := or $exit (and (not $pending) (lt (int $last.year) $latest)) -}}
 {{- if $lent }}{{ $former = false }}{{ end -}}
-{{- return dict "moves" $moves "rows" $rows "last" $last "latest" $latest "exit" $exit "lent" $lent "former" $former -}}
+{{- return dict "moves" $moves "rows" $rows "last" $last "latest" $latest "exit" $exit "pending" $pending "lent" $lent "former" $former -}}

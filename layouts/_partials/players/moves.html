@@ -2,20 +2,27 @@
   Player pages: every transfer and loan written on the club season pages. Context ignored (use with partialCached).
   Returns a dict: "<club ID>|<player name>" -> list of moves: sort (yyyy-mm-dd), date, from, to, fee, and
   toId and fromId (club IDs, for clubs of the league). Loans also have until and untilSort (the end date). Read from the In, Out, Loans In and Loans Out tables, so the
-  season pages stay the only place to fill in.
+  season pages stay the only place to fill in. The files are read directly: after a change, the local server
+  sometimes left a season page out of site.RegularPages, and players only written there lost their transfers.
 */}}
 {{- $clubs := dict -}}
 {{- range $id, $c := site.Data.collection_clubs }}{{ $clubs = merge $clubs (dict $c.page $id) }}{{ end -}}
 {{- /* The club pages also answer to other addresses (/clubs/zenith/ for /clubs/zénith/), and some tables use those. */ -}}
-{{- range where site.RegularPages "Section" "clubs" -}}
-  {{- $id := index $clubs (.Params.url | default "") -}}
-  {{- if $id }}{{ range .Aliases }}{{ $clubs = merge $clubs (dict (printf "/%s/" (strings.Trim . "/")) $id) }}{{ end }}{{ end -}}
+{{- $files := slice -}}
+{{- range $one := os.ReadDir "content/clubs" -}}
+  {{- if .IsDir -}}
+    {{- range os.ReadDir (printf "content/clubs/%s" .Name) }}{{ if findRE `^\d{4}\.md$` .Name }}{{ $files = $files | append (printf "content/clubs/%s/%s" $one.Name .Name) }}{{ end }}{{ end -}}
+  {{- else if strings.HasSuffix .Name ".md" -}}
+    {{- $front := index (findRE `(?s)^---.*?\n---` (os.ReadFile (printf "content/clubs/%s" .Name))) 0 | default "" -}}
+    {{- $id := "" }}{{ with index (findRESubmatch `(?m)^url:\s*"?([^"\s]+)` $front) 0 }}{{ $id = index $clubs (index . 1) }}{{ end -}}
+    {{- if $id }}{{ range findRESubmatch `(?m)^\s+-\s*"?/?(clubs/[^"\s]+)` $front }}{{ $clubs = merge $clubs (dict (printf "/%s/" (strings.Trim (index . 1) "/")) $id) }}{{ end }}{{ end -}}
+  {{- end -}}
 {{- end -}}
 {{- $moves := dict -}}
 {{- $months := dict "January" "01" "February" "02" "March" "03" "April" "04" "May" "05" "June" "06" "July" "07" "August" "08" "September" "09" "October" "10" "November" "11" "December" "12" -}}
-{{- range where site.RegularPages "Section" "clubs" -}}
-  {{- $raw := .RawContent -}}
-  {{- $parts := index (findRESubmatch `^(/clubs/[^/]+/)\d{4}/?$` (.Params.url | default "")) 0 -}}
+{{- range $files -}}
+  {{- $raw := os.ReadFile . -}}
+  {{- $parts := index (findRESubmatch `(?m)^url:\s*"?(/clubs/[^/]+/)\d{4}/?"?\s*$` $raw) 0 -}}
   {{- if $parts -}}
     {{- $id := index $clubs (index $parts 1) -}}
     {{- $club := partialCached "collection/club.html" $id $id -}}

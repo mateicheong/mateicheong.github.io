@@ -28,7 +28,7 @@ aliases:
 {{< club_kit "kichisibi_away.png" "Kichi Sibi away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/kichi_sibi_gatineau/2026/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/kichi_sibi_gatineau/2027/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -55,17 +55,19 @@ The club plays home matches at Stade de la Cité in Gatineau. Situated in the se
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joe Dowell</td></tr>
-<tr><td>4</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tommy Ede</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Steve Hulme</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/fi.svg" width="18"> FIN</td><td>Pekka Leino</td></tr>
+<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mark Warren</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Steve Hulme</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamed Ajith Kumara</td></tr>
 <tr><td>6</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Abraham Sannoh</td></tr>
-<tr><td>7</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Valentino Vigorito</td></tr>
+<tr><td>7</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Darren Freeman</td></tr>
 <tr><td>8</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Wilfried Dumas</td></tr>
 <tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joshua Mendes</td></tr>
-<tr><td>11</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Liam Rennicks</td></tr>
+<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Connor Burke</td></tr>
+<tr><td>11</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Emanuel Alhassan</td></tr>
 <tr><td>12</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Hubert Kowalski</td></tr>
-<tr><td>13</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tony Casanova</td></tr>
-<tr><td>15</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Leonid Lapin</td></tr>
+<tr><td>13</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Owen Tisserand</td></tr>
+<tr><td>14</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Piotr Letniowski</td></tr>
 </tbody>
 </table>
 
@@ -74,17 +76,18 @@ The club plays home matches at Stade de la Cité in Gatineau. Situated in the se
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>16</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Darren Freeman</td></tr>
-<tr><td>30</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nicholas Santos</td></tr>
+<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Derek Cooke</td></tr>
 <tr><td>31</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Léo Enderlin</td></tr>
-<tr><td>32</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Luka Avdić</td></tr>
-<tr><td>33</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nate Brown</td></tr>
-<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mohamed Ajith Kumara</td></tr>
-<tr><td>35</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brian Soto</td></tr>
-<tr><td>36</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nélson Correia</td></tr>
-<tr><td>37</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Owen Tisserand</td></tr>
-<tr><td>39</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Chris Hall-Phillips</td></tr>
-<tr><td>41</td><td>LB</td><td><img src="/images/flags/jm.svg" width="18"> JAM</td><td>Wesley Calvert</td></tr>
+<tr><td>32</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Philippe Causse</td></tr>
+<tr><td>33</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Thierry Garrigues</td></tr>
+<tr><td>34</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nélson Correia</td></tr>
+<tr><td>35</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Nicholas Santos</td></tr>
+<tr><td>36</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Valentino Vigorito</td></tr>
+<tr><td>37</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Luka Avdić</td></tr>
+<tr><td>38</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jonal Mendez</td></tr>
+<tr><td>39</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brian Soto</td></tr>
+<tr><td>41</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Fabrice Blachon</td></tr>
+<tr><td>42</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rúben Santiago</td></tr>
 </tbody>
 </table>
 </div>
@@ -111,7 +114,7 @@ The club plays home matches at Stade de la Cité in Gatineau. Situated in the se
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Andy Cook</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 1, 2026 - Present</td><td>22</td><td>10</td><td>3</td><td>9</td><td>45%</td></tr>
+<tr><td>Andy Cook</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 1, 2026 - Present</td><td>57</td><td>27</td><td>9</td><td>21</td><td>47%</td></tr>
 <tr><td>Jake Dunn</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - May 15, 2026</td><td>126</td><td>53</td><td>38</td><td>35</td><td>42%</td></tr>
 </tbody>
 </table>
@@ -168,6 +171,11 @@ The club plays home matches at Stade de la Cité in Gatineau. Situated in the se
   <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>15</td><td>9</td><td>10</td><td>40</td><td>34</td><td>+6</td><td>54</td><td>8th</td><td>R1</td><td>—</td><td>R1</td>
   <td>—</td><td>10,784</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Fabio Isidor</td><td>10</td>
 </tr>
+<tr>
+  <td><a href="/clubs/kichi_sibi_gatineau/2027/">2027</a></td>
+  <td><a href="/seasons/2027/">LLQ</a></td><td>34</td><td>17</td><td>6</td><td>11</td><td>45</td><td>37</td><td>+8</td><td>57</td><td>5th</td><td>R1</td><td>—</td><td>—</td>
+  <td>—</td><td>10,876</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Emanuel Alhassan</td><td>14</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -177,4 +185,5 @@ The club plays home matches at Stade de la Cité in Gatineau. Situated in the se
 2024,12
 2025,4
 2026,8
+2027,5
 {{< /club_position_chart >}}

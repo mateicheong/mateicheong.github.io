@@ -1,0 +1,3 @@
+{{- /* Club link with its logo and colours, as on the home page. Context: the dict from collection/club.html. Styles: .club-chip in custom.css. */ -}}
+<a href="{{ .page | relURL }}" class="club-chip club-chip--{{ cond (eq .id "kichi-sibi-gatineau") "kichi-sibi" .id }}"><img src="{{ .logo | relURL }}" alt=""><span>{{ .name }}</span></a>
+{{- /* */ -}}

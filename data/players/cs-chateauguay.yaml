@@ -125,6 +125,7 @@
     - { year: 2024, card: 16, number: 14, apps: 32, position: CAM, goals: 7, assists: 4 }
     - { year: 2025, card: 15, number: 14, apps: 30, position: CAM, goals: 2, assists: 3 }
     - { year: 2026, card: 15, number: 14, apps: 28, position: CAM, goals: 4, assists: 5 }
+    - { year: 2027, card: 16, number: 14, apps: 31, position: CAM, goals: 2, assists: 4 }
 
 - id: henri-ardouin
   name: "Henri Ardouin"
@@ -198,6 +199,7 @@
   seasons:
     - { year: 2024, card: 4, number: 4, apps: 24, position: CB, goals: 2, assists: 0 }
     - { year: 2025, card: 8, number: 43, apps: 24, position: CB, goals: 1, assists: 3 }
+    - { year: 2027, card: 13, number: , apps: 1, position: CB, goals: 0, assists: 0 }
 
 - id: keke-aznar
   name: "Keke Aznar"
@@ -217,6 +219,7 @@
     - { year: 2024, card: 8, number: 36, apps: 12, position: CB, goals: 0, assists: 0 }
     - { year: 2025, card: 7, number: 41, apps: 32, position: CB, goals: 2, assists: 1 }
     - { year: 2026, card: 8, number: 35, apps: 30, position: CB, goals: 2, assists: 1 }
+    - { year: 2027, card: 5, number: 4, apps: 30, position: CB, goals: 2, assists: 0 }
 
 - id: alain-zimmermann
   name: "Alain Zimmermann"
@@ -286,6 +289,7 @@
   seasons:
     - { year: 2025, card: 1, number: 1, apps: 35, position: GK, clean_sheets: 2 }
     - { year: 2026, card: 1, number: 1, apps: 6, position: GK, clean_sheets: 0 }
+    - { year: 2027, card: 2, number: 13, apps: 6, position: GK, clean_sheets: 1 }
 
 - id: david-amsalem
   name: "David Amsalem"
@@ -295,6 +299,7 @@
   seasons:
     - { year: 2025, card: 2, number: 2, apps: 31, position: RB, goals: 3, assists: 2 }
     - { year: 2026, card: 6, number: 12, apps: 23, position: RB, goals: 1, assists: 2 }
+    - { year: 2027, card: 8, number: 32, apps: 20, position: RB, goals: 1, assists: 2 }
 
 - id: george-bostock
   name: "George Bostock"
@@ -313,6 +318,7 @@
   seasons:
     - { year: 2025, card: 6, number: 36, apps: 14, position: CB, goals: 0, assists: 0 }
     - { year: 2026, card: 10, number: 40, apps: 1, position: CB, goals: 0, assists: 0 }
+    - { year: 2027, card: 11, number: , apps: 2, position: CB, goals: 0, assists: 0 }
 
 - id: wang-jianyu
   name: "Wang Jianyu"
@@ -322,6 +328,7 @@
   seasons:
     - { year: 2025, card: 9, number: , apps: 0, position: RB, goals: 0, assists: 0 }
     - { year: 2026, card: 3, number: 2, apps: 28, position: RB, goals: 1, assists: 0 }
+    - { year: 2027, card: 3, number: 2, apps: 31, position: RB, goals: 3, assists: 1 }
 
 - id: david-jakubov
   name: "David Jakubov"
@@ -339,6 +346,7 @@
   seasons:
     - { year: 2025, card: 14, number: 10, apps: 36, position: CDM, goals: 1, assists: 0 }
     - { year: 2026, card: 13, number: 7, apps: 31, position: CDM, goals: 0, assists: 1 }
+    - { year: 2027, card: 18, number: 37, apps: 3, position: CDM, goals: 0, assists: 0 }
 
 - id: erik-rushton
   name: "Erik Rushton"
@@ -348,6 +356,7 @@
   seasons:
     - { year: 2025, card: 16, number: 30, apps: 6, position: RM, goals: 1, assists: 1 }
     - { year: 2026, card: 18, number: 36, apps: 14, position: RM, goals: 0, assists: 1 }
+    - { year: 2027, card: 20, number: 39, apps: 0, position: RM, goals: 0, assists: 0 }
 
 - id: dino-dervisevic
   name: "Dino Dervišević"
@@ -373,6 +382,7 @@
   origin: "academy"
   seasons:
     - { year: 2025, card: 19, number: 9, apps: 30, position: ST, goals: 0, assists: 0 }
+    - { year: 2027, card: 28, number: 41, apps: 1, position: ST, goals: 0, assists: 0 }
 
 - id: jean-max-basquiat
   name: "Jean-Max Basquiat"
@@ -382,6 +392,7 @@
   seasons:
     - { year: 2025, card: 21, number: 31, apps: 36, position: ST, goals: 6, assists: 3 }
     - { year: 2026, card: 22, number: 9, apps: 32, position: ST, goals: 6, assists: 0 }
+    - { year: 2027, card: 29, number: , apps: 22, position: ST, goals: 4, assists: 0 }
 
 - id: lucas-basset
   name: "Lucas Basset"
@@ -391,6 +402,7 @@
   seasons:
     - { year: 2025, card: 22, number: , apps: 0, position: ST, goals: 0, assists: 0 }
     - { year: 2026, card: 25, number: 34, apps: 30, position: ST, goals: 7, assists: 1 }
+    - { year: 2027, card: 27, number: 34, apps: 3, position: ST, goals: 0, assists: 0 }
 
 - id: joseph-adams
   name: "Joseph Adams"
@@ -399,6 +411,7 @@
   origin: "AS Drummond"
   seasons:
     - { year: 2026, card: 2, number: 13, apps: 29, position: GK, clean_sheets: 5 }
+    - { year: 2027, card: 1, number: 1, apps: 30, position: GK, clean_sheets: 5 }
 
 - id: damian-mazur
   name: "Damian Mazur"
@@ -407,6 +420,7 @@
   origin: "Locomotive"
   seasons:
     - { year: 2026, card: 5, number: 5, apps: 18, position: CB, goals: 0, assists: 1 }
+    - { year: 2027, card: 7, number: 31, apps: 18, position: CB, goals: 0, assists: 1 }
 
 - id: gavin-ayres
   name: "Gavin Ayres"
@@ -415,6 +429,7 @@
   origin: "Weston FC"
   seasons:
     - { year: 2026, card: 9, number: 37, apps: 12, position: CB, goals: 0, assists: 0 }
+    - { year: 2027, card: 9, number: 36, apps: 31, position: CB, goals: 0, assists: 0 }
 
 - id: nuno-garcia
   name: "Nuno Garcia"
@@ -439,6 +454,7 @@
   origin: "Lévis"
   seasons:
     - { year: 2026, card: 21, number: 8, apps: 30, position: RW, goals: 1, assists: 5 }
+    - { year: 2027, card: 21, number: 7, apps: 7, position: RW, goals: 0, assists: 1 }
 
 - id: steve-mcmahon
   name: "Steve McMahon"
@@ -447,6 +463,7 @@
   origin: "Navigateurs"
   seasons:
     - { year: 2026, card: 24, number: 32, apps: 29, position: RW, goals: 2, assists: 2 }
+    - { year: 2027, card: 26, number: 33, apps: 1, position: RW, goals: 0, assists: 0 }
 
 - id: carlos-ramirez
   name: "Carlos Ramírez"
@@ -463,3 +480,99 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 27, number: , apps: 1, position: ST, goals: 0, assists: 0 }
+
+- id: dejan-dmitrovic
+  name: "Dejan Dmitrović"
+  nationality: ca
+  born: 2007-05-18
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2027, card: 4, number: 3, apps: 32, position: LB, goals: 0, assists: 4 }
+
+- id: craig-mountford
+  name: "Craig Mountford"
+  nationality: ca
+  born: 2007-08-01
+  origin: "Ocean City"
+  seasons:
+    - { year: 2027, card: 6, number: 30, apps: 11, position: CB, goals: 0, assists: 0 }
+
+- id: gustavo-santacruz
+  name: "Gustavo Santacruz"
+  nationality: ca
+  born: 2007-05-20
+  origin: "Inter Toronto"
+  seasons:
+    - { year: 2027, card: 10, number: 40, apps: 26, position: LB, goals: 0, assists: 0 }
+
+- id: maxime-latte
+  name: "Maxime Latte"
+  nationality: ca
+  born: 2010-01-11
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 12, number: , apps: 2, position: CB, goals: 0, assists: 0 }
+
+- id: camille-masson
+  name: "Camille Masson"
+  nationality: ca
+  born: 2007-02-02
+  origin: "Vitória de Sernache"
+  seasons:
+    - { year: 2027, card: 14, number: 6, apps: 35, position: RM, goals: 4, assists: 9 }
+
+- id: florent-lefebvre
+  name: "Florent Lefebvre"
+  nationality: fr
+  born: 2005-02-05
+  origin: "Halifax Wanderers FC"
+  seasons:
+    - { year: 2027, card: 15, number: 8, apps: 35, position: CM, goals: 1, assists: 2 }
+
+- id: carmelo-segura
+  name: "Carmelo Segura"
+  nationality: nl
+  born: 1999-10-16
+  origin: "Petite-Bourgogne"
+  seasons:
+    - { year: 2027, card: 17, number: 35, apps: 12, position: LM, goals: 0, assists: 2 }
+
+- id: david-starkey
+  name: "David Starkey"
+  nationality: ca
+  born: 2001-03-30
+  origin: "Deux-Rives"
+  seasons:
+    - { year: 2027, card: 19, number: 38, apps: 34, position: CM, goals: 2, assists: 4 }
+
+- id: nick-woods
+  name: "Nick Woods"
+  nationality: ca
+  born: 2007-01-03
+  origin: "Kichi Sibi"
+  seasons:
+    - { year: 2027, card: 22, number: 9, apps: 36, position: ST, goals: 6, assists: 0 }
+
+- id: yoann-reyes
+  name: "Yoann Reyes"
+  nationality: ca
+  born: 2007-05-21
+  origin: "Deux-Rives"
+  seasons:
+    - { year: 2027, card: 23, number: 10, apps: 19, position: ST, goals: 2, assists: 0 }
+
+- id: tyler-harding
+  name: "Tyler Harding"
+  nationality: ca
+  born: 2007-07-08
+  origin: "Lévis"
+  seasons:
+    - { year: 2027, card: 24, number: 11, apps: 34, position: ST, goals: 10, assists: 0 }
+
+- id: sebastian-cygan
+  name: "Sebastian Cygan"
+  nationality: pl
+  born: 2001-02-13
+  origin: "Cavalry FC"
+  seasons:
+    - { year: 2027, card: 25, number: 12, apps: 27, position: LW, goals: 3, assists: 3 }

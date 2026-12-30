@@ -29,7 +29,7 @@ clubs:
     colour: "#2D58A7"
     city: Rimouski
     stadium: Stade Ernest-Lepage
-    capacity: "5,870"
+    capacity: "11,000"
     lat: 48.4490
     lng: -68.5230
 
@@ -39,7 +39,7 @@ clubs:
     colour: "#6767BA"
     city: Vaudreuil-Dorion
     stadium: Jardins Dorion
-    capacity: "5,460"
+    capacity: "12,100"
     lat: 45.4000
     lng: -74.0330
 
@@ -48,8 +48,8 @@ clubs:
     logo: hawkesbury_united.png
     colour: "#FCE5CF"
     city: Hawkesbury, Ontario
-    stadium: Robert Harley Stadium
-    capacity: "3,380"
+    stadium: New Robert Harley Stadium
+    capacity: "11,000"
     lat: 45.6076
     lng: -74.6052
 
@@ -68,8 +68,8 @@ clubs:
     logo: rouyn_noranda.png
     colour: "#F93529"
     city: Rouyn-Noranda
-    stadium: Place Osisko
-    capacity: "5,340"
+    stadium: Stade du Cuivre
+    capacity: "11,598"
     lat: 48.2366
     lng: -79.0231
 
@@ -98,8 +98,8 @@ clubs:
     logo: levis.png
     colour: "#76CCD2"
     city: Lévis
-    stadium: Stade de la Chaudière
-    capacity: "8,430"
+    stadium: Stade de la Traverse
+    capacity: "14,685"
     lat: 46.8033
     lng: -71.1779
 
@@ -108,8 +108,8 @@ clubs:
     logo: zenith.png
     colour: "#F7E4B1"
     city: Lac-Mégantic
-    stadium: Stade Fernand-Grenier
-    capacity: "2,940"
+    stadium: Stade Zénith
+    capacity: "11,000"
     lat: 45.5770
     lng: -70.8830
 
@@ -148,8 +148,8 @@ clubs:
     logo: asdrummond.png
     colour: "#FFC400"
     city: Drummondville
-    stadium: Stade Marchand
-    capacity: "6,960"
+    stadium: Stade AS Drummond
+    capacity: "12,450"
     lat: 45.8833
     lng: -72.4833
 
@@ -169,7 +169,7 @@ clubs:
     colour: "#C8B060"
     city: Châteauguay
     stadium: Stade du Lac Saint-Louis
-    capacity: "5,920"
+    capacity: "11,400"
     lat: 45.3800
     lng: -73.7500
 

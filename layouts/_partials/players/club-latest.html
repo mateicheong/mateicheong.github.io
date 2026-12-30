@@ -1,0 +1,8 @@
+{{/*
+  Player pages: the latest season of one club in data/seasons.yaml, as a number. Context: club ID.
+  Per club, because a new season is added one club at a time: the players of a club that isn't there yet
+  must not be shown as former players.
+*/}}
+{{- $latest := 0 -}}
+{{- range $year, $_ := index site.Data.seasons . }}{{ $latest = math.Max $latest (int $year) }}{{ end -}}
+{{- return int $latest -}}

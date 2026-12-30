@@ -73,6 +73,7 @@
     - { year: 2023, card: 7, number: 37, apps: 33, position: CB, goals: 6, assists: 2 }
     - { year: 2024, card: 6, number: 36, apps: 32, position: CB, goals: 1, assists: 1 }
     - { year: 2025, card: 8, number: 34, apps: 31, position: CB, goals: 2, assists: 0 }
+    - { year: 2027, card: 6, number: 32, apps: 24, position: CB, goals: 1, assists: 2 }
 
 - id: marc-lefevre
   name: "Marc Lefevre"
@@ -138,6 +139,7 @@
     - { year: 2024, card: 11, number: 33, apps: 36, position: RM, goals: 4, assists: 2 }
     - { year: 2025, card: 23, number: 13, apps: 37, position: RW, goals: 4, assists: 6 }
     - { year: 2026, card: 26, number: 31, apps: 40, position: RW, goals: 1, assists: 0 }
+    - { year: 2027, card: 16, number: 31, apps: 30, position: RM, goals: 4, assists: 1 }
 
 - id: bruno-almeida
   name: "Bruno Almeida"
@@ -228,6 +230,7 @@
     - { year: 2024, card: 3, number: 3, apps: 33, position: LB, goals: 0, assists: 0 }
     - { year: 2025, card: 4, number: 3, apps: 45, position: LB, goals: 1, assists: 0 }
     - { year: 2026, card: 4, number: 3, apps: 41, position: LB, goals: 0, assists: 2 }
+    - { year: 2027, card: 4, number: 3, apps: 34, position: LB, goals: 0, assists: 5 }
 
 - id: lenny-renaud
   name: "Lenny Renaud"
@@ -281,6 +284,7 @@
   seasons:
     - { year: 2024, card: 19, number: 40, apps: 7, position: ST, goals: 0, assists: 1 }
     - { year: 2026, card: 27, number: 32, apps: 17, position: ST, goals: 4, assists: 0 }
+    - { year: 2027, card: 19, number: 9, apps: 14, position: ST, goals: 3, assists: 0 }
 
 - id: richie-bradbury
   name: "Richie Bradbury"
@@ -339,6 +343,7 @@
   seasons:
     - { year: 2025, card: 17, number: 39, apps: 18, position: CAM, goals: 1, assists: 0 }
     - { year: 2026, card: 18, number: 33, apps: 9, position: CAM, goals: 0, assists: 3 }
+    - { year: 2027, card: 15, number: 30, apps: 33, position: CAM, goals: 2, assists: 3 }
 
 - id: hasan-ali-mohammed
   name: "Hasan Ali Mohammed"
@@ -372,6 +377,7 @@
   origin: "Halifax Wanderers FC"
   seasons:
     - { year: 2026, card: 1, number: 1, apps: 1, position: GK, clean_sheets: 0 }
+    - { year: 2027, card: 1, number: 1, apps: 19, position: GK, clean_sheets: 5 }
 
 - id: brandon-raynor
   name: "Brandon Raynor"
@@ -388,6 +394,7 @@
   origin: "Miami City"
   seasons:
     - { year: 2026, card: 5, number: 4, apps: 14, position: CB, goals: 0, assists: 0 }
+    - { year: 2027, card: 5, number: 12, apps: 26, position: CB, goals: 0, assists: 1 }
 
 - id: ray-fernandes
   name: "Ray Fernandes"
@@ -412,6 +419,7 @@
   origin: "Fort Wayne FC"
   seasons:
     - { year: 2026, card: 9, number: 38, apps: 3, position: RB, goals: 0, assists: 0 }
+    - { year: 2027, card: 10, number: , apps: 2, position: RB, goals: 1, assists: 0 }
 
 - id: morgan-graham
   name: "Morgan Graham"
@@ -428,6 +436,7 @@
   origin: "Lansing City"
   seasons:
     - { year: 2026, card: 11, number: 41, apps: 4, position: CB, goals: 0, assists: 0 }
+    - { year: 2027, card: 9, number: , apps: 12, position: CB, goals: 1, assists: 0 }
 
 - id: ronnie-gill
   name: "Ronnie Gill"
@@ -452,6 +461,7 @@
   origin: "Zénith"
   seasons:
     - { year: 2026, card: 15, number: 6, apps: 40, position: CAM, goals: 6, assists: 11 }
+    - { year: 2027, card: 12, number: 6, apps: 33, position: CAM, goals: 1, assists: 12 }
 
 - id: keanan-kempf
   name: "Keanan Kempf"
@@ -468,6 +478,7 @@
   origin: "Petite-Bourgogne"
   seasons:
     - { year: 2026, card: 17, number: 10, apps: 38, position: CM, goals: 2, assists: 9 }
+    - { year: 2027, card: 14, number: 10, apps: 35, position: CM, goals: 2, assists: 12 }
 
 - id: romain-aubert
   name: "Romain Aubert"
@@ -476,6 +487,7 @@
   origin: "AS Drummond"
   seasons:
     - { year: 2026, card: 19, number: 35, apps: 28, position: RM, goals: 3, assists: 2 }
+    - { year: 2027, card: 18, number: 35, apps: 27, position: RM, goals: 3, assists: 3 }
 
 - id: calum-miles
   name: "Calum Miles"
@@ -500,6 +512,7 @@
   origin: "Vancouver Whitecaps 2"
   seasons:
     - { year: 2026, card: 25, number: 11, apps: 40, position: ST, goals: 15, assists: 1 }
+    - { year: 2027, card: 20, number: 11, apps: 30, position: ST, goals: 10, assists: 3 }
 
 - id: paul-kay
   name: "Paul Kay"
@@ -524,3 +537,75 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 30, number: , apps: 2, position: ST, goals: 0, assists: 0 }
+
+- id: jimmy-groeneweg
+  name: "Jimmy Groeneweg"
+  nationality: ca
+  born: 2006-09-24
+  origin: "Shrewsbury"
+  seasons:
+    - { year: 2027, card: 2, number: 16, apps: 16, position: GK, clean_sheets: 4 }
+
+- id: domenico-teti
+  name: "Domenico Teti"
+  nationality: be
+  born: 2002-09-09
+  origin: "Cavalry FC"
+  seasons:
+    - { year: 2027, card: 3, number: 2, apps: 27, position: RB, goals: 4, assists: 2 }
+
+- id: mustapha-strasser
+  name: "Mustapha Strasser"
+  nationality: ca
+  born: 2010-07-12
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 7, number: 34, apps: 11, position: CB, goals: 0, assists: 0 }
+
+- id: xavier-caron
+  name: "Xavier Caron"
+  nationality: ca
+  born: 2010-10-28
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 8, number: 40, apps: 1, position: CB, goals: 0, assists: 0 }
+
+- id: gregory-breuil
+  name: "Gregory Breuil"
+  nationality: ca
+  born: 2007-10-04
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2027, card: 11, number: 4, apps: 33, position: CDM, goals: 3, assists: 2 }
+
+- id: diego-comas
+  name: "Diego Comas"
+  nationality: ca
+  born: 2007-11-20
+  origin: "Draveurs"
+  seasons:
+    - { year: 2027, card: 13, number: 7, apps: 26, position: CAM, goals: 3, assists: 3 }
+
+- id: daniel-thompson
+  name: "Daniel Thompson"
+  nationality: ca
+  born: 2007-08-02
+  origin: "Woodbridge Strikers"
+  seasons:
+    - { year: 2027, card: 17, number: 33, apps: 5, position: RM, goals: 1, assists: 0 }
+
+- id: aubelin-joseph
+  name: "Aubelin Joseph"
+  nationality: ht
+  born: 2007-05-25
+  origin: "Petite-Bourgogne"
+  seasons:
+    - { year: 2027, card: 21, number: 18, apps: 28, position: ST, goals: 11, assists: 2 }
+
+- id: juan-ignacio-fernandez
+  name: "Juan Ignacio Fernández"
+  nationality: ar
+  born: 2002-11-21
+  origin: "Atlético Ottawa"
+  seasons:
+    - { year: 2027, card: 22, number: 37, apps: 30, position: LW, goals: 4, assists: 1 }

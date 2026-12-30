@@ -12,88 +12,106 @@ as-drummond:
   2024: { league: 8, matches: 38, cup: "Semi Final", canadian_championship: null }
   2025: { league: 8, matches: 36, cup: "Second Round", canadian_championship: null }
   2026: { league: 2, matches: 36, cup: "Second Round", canadian_championship: null }
+  2027: { league: 2, matches: 44, cup: "Runner-Up", canadian_championship: "Semi Final" }
 athletique-de-montreal:
   2023: { league: 14, matches: 40, cup: "Semi Final", canadian_championship: "Quarter Final" }
   2024: { league: 3, matches: 37, cup: "Quarter Final", canadian_championship: null }
   2025: { league: 7, matches: 36, cup: "First Round", canadian_championship: "First Round" }
   2026: { league: 13, matches: 37, cup: "Quarter Final", canadian_championship: null }
+  2027: { league: 14, matches: 36, cup: "Second Round", canadian_championship: null }
 bastions-de-quebec:
   2023: { league: 6, matches: 40, cup: "Quarter Final", canadian_championship: "Quarter Final" }
   2024: { league: 13, matches: 35, cup: "First Round", canadian_championship: null }
   2025: { league: 18, matches: 36, cup: "Second Round", canadian_championship: null }
   2026: { league: 18, matches: 35, cup: "First Round", canadian_championship: null }
+  2027: { league: 17, matches: 35, cup: "First Round", canadian_championship: null }
 cf-saint-jean:
   2023: { league: 8, matches: 35, cup: "First Round", canadian_championship: null }
   2024: { league: 11, matches: 37, cup: "Quarter Final", canadian_championship: null }
   2025: { league: 11, matches: 35, cup: "First Round", canadian_championship: null }
   2026: { league: 14, matches: 36, cup: "Second Round", canadian_championship: null }
+  2027: { league: 10, matches: 35, cup: "First Round", canadian_championship: null }
 club-du-fjord:
   2023: { league: 16, matches: 37, cup: "Quarter Final", canadian_championship: null }
   2024: { league: 4, matches: 36, cup: "Second Round", canadian_championship: null }
   2025: { league: 2, matches: 37, cup: "Second Round", canadian_championship: "First Round" }
   2026: { league: 1, matches: 38, cup: "First Round", canadian_championship: "Quarter Final" }
+  2027: { league: 8, matches: 37, cup: "First Round", canadian_championship: "First Round", supercoupe: "Runner-Up" }
 cs-chateauguay:
   2023: { league: 10, matches: 35, cup: "First Round", canadian_championship: null }
   2024: { league: 14, matches: 36, cup: "Second Round", canadian_championship: null }
   2025: { league: 17, matches: 37, cup: "Quarter Final", canadian_championship: null }
   2026: { league: 12, matches: 35, cup: "First Round", canadian_championship: null }
+  2027: { league: 15, matches: 37, cup: "Quarter Final", canadian_championship: null }
 deux-rives:
   2023: { league: 5, matches: 36, cup: "Second Round", canadian_championship: null }
   2024: { league: 17, matches: 40, cup: "Quarter Final", canadian_championship: "Quarter Final" }
   2025: { league: 13, matches: 35, cup: "First Round", canadian_championship: null }
   2026: { league: 16, matches: 36, cup: "Second Round", canadian_championship: null }
+  2027: { league: 18, matches: 35, cup: "First Round", canadian_championship: null }
 draveurs-sherbrooke:
   2023: { league: 7, matches: 35, cup: "First Round", canadian_championship: null }
   2024: { league: 5, matches: 36, cup: "Second Round", canadian_championship: null }
   2025: { league: 9, matches: 39, cup: "Quarter Final", canadian_championship: "Quarter Final" }
   2026: { league: 4, matches: 36, cup: "Quarter Final", canadian_championship: null }
+  2027: { league: 13, matches: 37, cup: "Quarter Final", canadian_championship: "First Round" }
 hawkesbury-united:
   2023: { league: 18, matches: 36, cup: "Second Round", canadian_championship: null }
   2024: { league: 16, matches: 35, cup: "First Round", canadian_championship: null }
   2025: { league: 16, matches: 36, cup: "Second Round", canadian_championship: null }
   2026: { league: 15, matches: 39, cup: "Runner-Up", canadian_championship: null }
+  2027: { league: 12, matches: 36, cup: "Second Round", canadian_championship: null }
 kichi-sibi-gatineau:
   2023: { league: 3, matches: 40, cup: "First Round", canadian_championship: "Semi Final" }
   2024: { league: 12, matches: 41, cup: "Second Round", canadian_championship: "Semi Final" }
   2025: { league: 4, matches: 35, cup: "First Round", canadian_championship: null }
   2026: { league: 8, matches: 36, cup: "First Round", canadian_championship: "First Round" }
+  2027: { league: 5, matches: 35, cup: "First Round", canadian_championship: null }
 laval-nord:
   2023: { league: 15, matches: 39, cup: "Second Round", canadian_championship: "Quarter Final" }
   2024: { league: 15, matches: 38, cup: "Semi Final", canadian_championship: null }
   2025: { league: 12, matches: 39, cup: "Runner-Up", canadian_championship: null }
   2026: { league: 7, matches: 36, cup: "Second Round", canadian_championship: null }
+  2027: { league: 7, matches: 38, cup: "Semi Final", canadian_championship: null }
 levis:
   2023: { league: 11, matches: 37, cup: "Quarter Final", canadian_championship: null }
   2024: { league: 18, matches: 35, cup: "First Round", canadian_championship: null }
   2025: { league: 10, matches: 39, cup: "Won", canadian_championship: null }
   2026: { league: 6, matches: 38, cup: "First Round", canadian_championship: null, supercoupe: "Runner-Up", concacaf: "First Round" }
+  2027: { league: 4, matches: 38, cup: "Semi Final", canadian_championship: null }
 locomotive:
   2023: { league: 4, matches: 39, cup: "Runner-Up", canadian_championship: null }
   2024: { league: 1, matches: 40, cup: "Won", canadian_championship: "First Round" }
   2025: { league: 1, matches: 47, cup: "Semi Final", canadian_championship: "Semi Final", supercoupe: "Won", concacaf: "Second Round" }
   2026: { league: 10, matches: 43, cup: "Semi Final", canadian_championship: "Semi Final", supercoupe: "Won" }
+  2027: { league: 6, matches: 35, cup: "Second Round", canadian_championship: null }
 metaberoutin:
   2023: { league: 13, matches: 35, cup: "First Round", canadian_championship: null }
   2024: { league: 2, matches: 37, cup: "Quarter Final", canadian_championship: null }
   2025: { league: 3, matches: 37, cup: "First Round", canadian_championship: "First Round", supercoupe: "Runner-Up" }
   2026: { league: 3, matches: 39, cup: "Semi Final", canadian_championship: "First Round" }
+  2027: { league: 1, matches: 41, cup: "Second Round", canadian_championship: "Semi Final" }
 navigateurs-rimouski:
   2023: { league: 17, matches: 35, cup: "First Round", canadian_championship: null }
   2024: { league: 9, matches: 36, cup: "Second Round", canadian_championship: null }
   2025: { league: 6, matches: 37, cup: "Quarter Final", canadian_championship: null }
   2026: { league: 5, matches: 37, cup: "Quarter Final", canadian_championship: null }
+  2027: { league: 11, matches: 38, cup: "First Round", canadian_championship: "Quarter Final" }
 petite-bourgogne:
   2023: { league: 2, matches: 39, cup: "Won", canadian_championship: "First Round" }
   2024: { league: 6, matches: 41, cup: "Runner-Up", canadian_championship: "First Round", concacaf: "First Round" }
   2025: { league: 14, matches: 36, cup: "Second Round", canadian_championship: null }
   2026: { league: 11, matches: 35, cup: "First Round", canadian_championship: null }
+  2027: { league: 3, matches: 36, cup: "Second Round", canadian_championship: null }
 rouyn-noranda:
   2023: { league: 1, matches: 38, cup: "Semi Final", canadian_championship: null }
   2024: { league: 10, matches: 41, cup: "Second Round", canadian_championship: "Semi Final", supercoupe: "Won" }
   2025: { league: 5, matches: 35, cup: "First Round", canadian_championship: null }
   2026: { league: 9, matches: 42, cup: "Won", canadian_championship: "Quarter Final" }
+  2027: { league: 9, matches: 42, cup: "Won", canadian_championship: null, supercoupe: "Won", concacaf: "First Round" }
 zenith:
   2023: { league: 12, matches: 35, cup: "First Round", canadian_championship: null }
   2024: { league: 7, matches: 35, cup: "First Round", canadian_championship: null }
   2025: { league: 15, matches: 35, cup: "First Round", canadian_championship: null }
   2026: { league: 17, matches: 35, cup: "First Round", canadian_championship: null }
+  2027: { league: 16, matches: 36, cup: "Second Round", canadian_championship: null }

@@ -17,6 +17,7 @@
     - { year: 2024, card: 2, number: 30, apps: 3, position: GK, clean_sheets: 1 }
     - { year: 2025, card: 1, number: 30, apps: 34, position: GK, clean_sheets: 13 }
     - { year: 2026, card: 1, number: 1, apps: 33, position: GK, clean_sheets: 11 }
+    - { year: 2027, card: 1, number: 1, apps: 37, position: GK, clean_sheets: 8 }
 
 - id: joseph-adams
   name: "Joseph Adams"
@@ -44,6 +45,7 @@
     - { year: 2024, card: 4, number: 33, apps: 34, position: LB, goals: 1, assists: 1 }
     - { year: 2025, card: 6, number: 35, apps: 18, position: LB, goals: 0, assists: 5 }
     - { year: 2026, card: 7, number: 36, apps: 21, position: LB, goals: 0, assists: 3 }
+    - { year: 2027, card: 8, number: 35, apps: 28, position: LB, goals: 0, assists: 0 }
 
 - id: christian-maistrello
   name: "Christian Maistrello"
@@ -145,6 +147,7 @@
     - { year: 2024, card: 18, number: 11, apps: 32, position: RW, goals: 4, assists: 11 }
     - { year: 2025, card: 19, number: 7, apps: 26, position: RW, goals: 2, assists: 8 }
     - { year: 2026, card: 33, number: 34, apps: 29, position: RW, goals: 0, assists: 12 }
+    - { year: 2027, card: 19, number: 33, apps: 35, position: RM, goals: 0, assists: 5 }
 
 - id: kyle-angell
   name: "Kyle Angell"
@@ -202,6 +205,7 @@
   seasons:
     - { year: 2023, card: 21, number: , apps: 15, position: CAM, goals: 2, assists: 4 }
     - { year: 2026, card: 16, number: 10, apps: 7, position: CAM, goals: 2, assists: 1 }
+    - { year: 2027, card: 16, number: 10, apps: 9, position: CAM, goals: 5, assists: 1 }
 
 - id: matheo-beretti
   name: "Matheo Beretti"
@@ -323,6 +327,7 @@
     - { year: 2024, card: 22, number: 44, apps: 5, position: RW, goals: 0, assists: 2 }
     - { year: 2025, card: 25, number: 41, apps: 11, position: RW, goals: 2, assists: 1 }
     - { year: 2026, card: 32, number: 33, apps: 31, position: RW, goals: 5, assists: 4 }
+    - { year: 2027, card: 14, number: 7, apps: 34, position: RM, goals: 3, assists: 9 }
 
 - id: samuel-ansah
   name: "Samuel Ansah"
@@ -357,6 +362,7 @@
   seasons:
     - { year: 2025, card: 5, number: 13, apps: 14, position: CB, goals: 3, assists: 0 }
     - { year: 2026, card: 4, number: 4, apps: 25, position: CB, goals: 2, assists: 0 }
+    - { year: 2027, card: 5, number: 4, apps: 39, position: CB, goals: 2, assists: 0 }
 
 - id: tony-turkalj
   name: "Toni Turkalj"
@@ -375,6 +381,7 @@
   seasons:
     - { year: 2025, card: 12, number: 12, apps: 16, position: CDM, goals: 0, assists: 0 }
     - { year: 2026, card: 17, number: 14, apps: 33, position: CDM, goals: 2, assists: 5 }
+    - { year: 2027, card: 13, number: 6, apps: 36, position: CDM, goals: 1, assists: 5 }
 
 - id: ivica-beganovic
   name: "Ivica Beganovic"
@@ -434,6 +441,7 @@
   origin: "Pacific FC"
   seasons:
     - { year: 2026, card: 2, number: 13, apps: 8, position: GK, clean_sheets: 1 }
+    - { year: 2027, card: 2, number: 13, apps: 4, position: GK, clean_sheets: 2 }
 
 - id: nicolas-dubuc
   name: "Nicolas Dubuc"
@@ -442,6 +450,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2026, card: 3, number: 3, apps: 13, position: LB, goals: 0, assists: 1 }
+    - { year: 2027, card: 4, number: 3, apps: 36, position: LB, goals: 0, assists: 3 }
 
 - id: jon-lacey
   name: "Jon Lacey"
@@ -450,6 +459,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2026, card: 5, number: 6, apps: 30, position: CB, goals: 0, assists: 1 }
+    - { year: 2027, card: 6, number: 5, apps: 33, position: CB, goals: 2, assists: 5 }
 
 - id: alessandro-bosch
   name: "Alessandro Bosch"
@@ -458,6 +468,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2026, card: 6, number: 32, apps: 31, position: RB, goals: 0, assists: 2 }
+    - { year: 2027, card: 7, number: 34, apps: 3, position: RB, goals: 0, assists: 0 }
 
 - id: neville-hook
   name: "Neville Hook"
@@ -466,6 +477,7 @@
   origin: "Reading United"
   seasons:
     - { year: 2026, card: 8, number: 37, apps: 7, position: CB, goals: 1, assists: 0 }
+    - { year: 2027, card: 12, number: , apps: 1, position: CB, goals: 0, assists: 0 }
 
 - id: szymon-wosz
   name: "Szymon Wosz"
@@ -474,6 +486,7 @@
   origin: "Oly Town FC"
   seasons:
     - { year: 2026, card: 9, number: 40, apps: 7, position: CB, goals: 1, assists: 1 }
+    - { year: 2027, card: 11, number: , apps: 6, position: CB, goals: 0, assists: 1 }
 
 - id: mark-goss
   name: "Mark Goss"
@@ -490,6 +503,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 11, number: , apps: 4, position: CB, goals: 0, assists: 0 }
+    - { year: 2027, card: 10, number: 42, apps: 2, position: CB, goals: 0, assists: 0 }
 
 - id: jayden-dobson
   name: "Jayden Dobson"
@@ -506,6 +520,7 @@
   origin: "Locomotive"
   seasons:
     - { year: 2026, card: 15, number: 7, apps: 15, position: CDM, goals: 1, assists: 1 }
+    - { year: 2027, card: 24, number: , apps: 22, position: CDM, goals: 1, assists: 0 }
 
 - id: charles-manyozo
   name: "Charles Manyozo"
@@ -514,6 +529,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 19, number: 35, apps: 18, position: CM, goals: 0, assists: 1 }
+    - { year: 2027, card: 21, number: 37, apps: 11, position: CM, goals: 1, assists: 2 }
 
 - id: gregg-gunn
   name: "Gregg Gunn"
@@ -522,6 +538,7 @@
   origin: "Heidenheim"
   seasons:
     - { year: 2026, card: 21, number: 42, apps: 11, position: CAM, goals: 0, assists: 2 }
+    - { year: 2027, card: 18, number: 32, apps: 36, position: CAM, goals: 4, assists: 9 }
 
 - id: fabio-kinnear
   name: "Fabio Kinnear"
@@ -530,6 +547,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 23, number: , apps: 3, position: CM, goals: 0, assists: 0 }
+    - { year: 2027, card: 22, number: 40, apps: 2, position: CM, goals: 1, assists: 0 }
 
 - id: luis-vargas
   name: "Luis Vargas"
@@ -546,3 +564,84 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2026, card: 29, number: 11, apps: 33, position: ST, goals: 15, assists: 4 }
+    - { year: 2027, card: 27, number: 12, apps: 39, position: ST, goals: 16, assists: 2 }
+
+- id: marc-lefevre
+  name: "Marc Lefevre"
+  nationality: ca
+  born: 2002-02-21
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2027, card: 3, number: 2, apps: 35, position: RB, goals: 3, assists: 5 }
+
+- id: luigi-pozzi
+  name: "Luigi Pozzi"
+  nationality: ca
+  born: 2010-01-08
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 9, number: 39, apps: 1, position: CB, goals: 0, assists: 0 }
+
+- id: shi-zhiyong
+  name: "Shi Zhiyong"
+  nationality: ca
+  born: 2007-06-22
+  origin: "Deux-Rives"
+  seasons:
+    - { year: 2027, card: 15, number: 8, apps: 14, position: CM, goals: 1, assists: 2 }
+
+- id: wilfried-charron
+  name: "Wilfried Charron"
+  nationality: ca
+  born: 2007-12-18
+  origin: "Long Island"
+  seasons:
+    - { year: 2027, card: 17, number: 30, apps: 31, position: LM, goals: 3, assists: 3 }
+
+- id: manfred-ahrens
+  name: "Manfred Ahrens"
+  nationality: ca
+  born: 2008-02-04
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 20, number: 36, apps: 5, position: RM, goals: 0, assists: 0 }
+
+- id: christopher-vieira
+  name: "Christopher Vieira"
+  nationality: ca
+  born: 2010-05-01
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 23, number: 44, apps: 4, position: RM, goals: 0, assists: 1 }
+
+- id: teddy-imbert
+  name: "Teddy Imbert"
+  nationality: ca
+  born: 2007-01-13
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2027, card: 25, number: 9, apps: 38, position: ST, goals: 10, assists: 1 }
+
+- id: mattia-fina
+  name: "Mattia Fina"
+  nationality: ca
+  born: 2007-08-22
+  origin: "Navigateurs"
+  seasons:
+    - { year: 2027, card: 26, number: 11, apps: 32, position: ST, goals: 12, assists: 2 }
+
+- id: stephane-durand
+  name: "Stéphane Durand"
+  nationality: ca
+  born: 2007-01-26
+  origin: "Corpus Christi FC"
+  seasons:
+    - { year: 2027, card: 28, number: 31, apps: 32, position: ST, goals: 5, assists: 0 }
+
+- id: brian-matthews
+  name: "Brian Matthews"
+  nationality: ca
+  born: 2010-02-11
+  origin: "academy"
+  seasons:
+    - { year: 2027, card: 29, number: 41, apps: 1, position: LW, goals: 0, assists: 0 }

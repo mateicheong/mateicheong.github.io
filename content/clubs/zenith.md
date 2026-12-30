@@ -20,9 +20,9 @@ aliases:
 <tr><th>Stadium</th><td>Stade Zénith</td></tr>
 <tr><th>Capacity</th><td>11,000</td></tr>
 <tr><th>Owner</th><td>Volodymyr Tremblay</td></tr>
-<tr><th>Head Coach</th><td>Lanre McDonagh</td></tr>
+<tr><th>Head Coach</th><td>Ola Thacker-Thompson</td></tr>
 <tr><th>League</th><td><a href="/competitions/la-ligue/">La Ligue</a></td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/zénith/2026/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/zénith/2027/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -49,18 +49,17 @@ The club plays home matches at Stade Zénith in Lac-Mégantic. During their firs
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>2</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Miloš Terzić</td></tr>
-<tr><td>3</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Morgan Breuil</td></tr>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ben Norris</td></tr>
-<tr><td>6</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Maurizio Bisconti</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jason Morrell</td></tr>
+<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joshua Gould</td></tr>
+<tr><td>3</td><td>CB</td><td><img src="/images/flags/us.svg" width="18"> USA</td><td>Adam Allen</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Chris Jones</td></tr>
+<tr><td>6</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>José Ferrer</td></tr>
 <tr><td>7</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Vyacheslav Kirillov</td></tr>
-<tr><td>8</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Léo Lamy</td></tr>
-<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Hendrik Springer</td></tr>
+<tr><td>8</td><td>CM</td><td><img src="/images/flags/us.svg" width="18"> USA</td><td>John Madison</td></tr>
+<tr><td>9</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tommaso Siciliano</td></tr>
 <tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Freddie Barton</td></tr>
-<tr><td>12</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Joshua Gould</td></tr>
-<tr><td>13</td><td>CDM</td><td><img src="/images/flags/gb-nir.svg" width="18"> NIR</td><td>Neil McConnell</td></tr>
-<tr><td>14</td><td>RW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Ryan Brossard</td></tr>
-<tr><td>18</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Sean Thorpe</td></tr>
+<tr><td>11</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Cheng Xia</td></tr>
+<tr><td>13</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roy Pusic</td></tr>
 </tbody>
 </table>
 
@@ -69,18 +68,17 @@ The club plays home matches at Stade Zénith in Lac-Mégantic. During their firs
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jason Morrell</td></tr>
-<tr><td>31</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Carlos Caldwell</td></tr>
-<tr><td>32</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roger Neal</td></tr>
-<tr><td>33</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Martijn Strijbosch-Tukker</td></tr>
-<tr><td>34</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marco Petrosino</td></tr>
-<tr><td>35</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Claude Bourquin</td></tr>
-<tr><td>36</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Armand Barthelemy</td></tr>
-<tr><td>37</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Callum Glover</td></tr>
-<tr><td>38</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Christian Maistrello</td></tr>
-<tr><td>39</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Vladimir Korolev</td></tr>
-<tr><td>40</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jody John</td></tr>
+<tr><td>14</td><td>LB</td><td><img src="/images/flags/uy.svg" width="18"> URU</td><td>Ramiro Machiavello</td></tr>
+<tr><td>15</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Guillaume Burger</td></tr>
+<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Boris Meić</td></tr>
+<tr><td>31</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Miloš Terzić</td></tr>
+<tr><td>33</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Alex Wright</td></tr>
+<tr><td>34</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Arnaud Lyonnet</td></tr>
+<tr><td>35</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Vladimir Korolev</td></tr>
+<tr><td>36</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roger Neal</td></tr>
+<tr><td>41</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jimmy Frugier</td></tr>
 <tr><td>42</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Matt Joyce</td></tr>
+<tr><td>43</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Liam Taylor</td></tr>
 </tbody>
 </table>
 </div>
@@ -92,7 +90,8 @@ The club plays home matches at Stade Zénith in Lac-Mégantic. During their firs
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-</td><td>Léo Lamy</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2027-</td><td>Guillaume Burger</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2026-2027</td><td>Léo Lamy</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2025-2026</td><td>Satoshi Omori</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023-2024</td><td>Martin Marković</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 </tbody>
@@ -107,7 +106,8 @@ The club plays home matches at Stade Zénith in Lac-Mégantic. During their firs
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
-<tr><td>Lanre McDonagh</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 23, 2026 - Present</td><td>18</td><td>2</td><td>6</td><td>10</td><td>11%</td></tr>
+<tr><td>Ola Thacker-Thompson</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 29, 2027 - Present</td><td>36</td><td>8</td><td>7</td><td>21</td><td>22%</td></tr>
+<tr><td>Lanre McDonagh</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 23, 2026 - January 18, 2027</td><td>18</td><td>2</td><td>6</td><td>10</td><td>11%</td></tr>
 <tr><td>Andy Cook</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>January 17, 2025 - June 1, 2026</td><td>48</td><td>11</td><td>10</td><td>27</td><td>22%</td></tr>
 <tr><td>Evan Acker</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 6, 2023 - December 31, 2024</td><td>70</td><td>23</td><td>22</td><td>25</td><td>32%</td></tr>
 </tbody>
@@ -165,6 +165,11 @@ The club plays home matches at Stade Zénith in Lac-Mégantic. During their firs
   <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>3</td><td>11</td><td>20</td><td>30</td><td>59</td><td>-29</td><td>20</td><td>17th</td><td>R1</td><td>—</td><td>—</td>
   <td>—</td><td>10,816</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Roger Neal</td><td>7</td>
 </tr>
+<tr>
+  <td><a href="/clubs/zénith/2027/">2027</a></td>
+  <td><a href="/seasons/2027/">LLQ</a></td><td>34</td><td>7</td><td>7</td><td>20</td><td>29</td><td>54</td><td>-25</td><td>28</td><td>16th</td><td>R2</td><td>—</td><td>—</td>
+  <td>—</td><td>10,908</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Guillaume Burger</td><td>9</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -174,4 +179,5 @@ The club plays home matches at Stade Zénith in Lac-Mégantic. During their firs
 2024,7
 2025,15
 2026,17
+2027,16
 {{< /club_position_chart >}}

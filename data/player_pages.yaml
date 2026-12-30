@@ -24,6 +24,19 @@ clubs:
   - rouyn-noranda
   - zenith
 
+# Birth dates for short pages (players who are only in the transfer tables), by page name. Optional.
+short_born:
+  antonio-de-michele: 2008-08-18
+  armando-fajardo: 2007-04-09
+  benno-muller: 2007-09-28
+  bernardo-goncalves: 2009-09-12
+  carlos-clemente: 2008-12-28
+  jasmin-cehajic: 2010-01-12
+  jean-charles-lavergne: 2007-05-30
+  martin-docherty: 2010-02-10
+  mattia-faini: 2007-03-12
+  nicolas-brun: 2007-01-30
+
 positions:
   GK: goalkeeper
   CB: centre-back
@@ -43,15 +56,21 @@ positions:
 
 # Flag code: country name and adjective. A code that isn't here only shows its flag.
 countries:
+  be: { name: "Belgium", adjective: "Belgian" }
   ca: { name: "Canada", adjective: "Canadian" }
+  ar: { name: "Argentina", adjective: "Argentine" }
+  at: { name: "Austria", adjective: "Austrian" }
   bb: { name: "Barbados", adjective: "Barbadian" }
   ch: { name: "Switzerland", adjective: "Swiss" }
   ci: { name: "Côte d'Ivoire", adjective: "Ivorian" }
   cn: { name: "China", adjective: "Chinese" }
   co: { name: "Colombia", adjective: "Colombian" }
   cz: { name: "Czechia", adjective: "Czech" }
+  de: { name: "Germany", adjective: "German" }
+  fr: { name: "France", adjective: "French" }
   gb-nir: { name: "Northern Ireland", adjective: "Northern Irish" }
   hk: { name: "Hong Kong", adjective: "Hong Kong" }
+  hr: { name: "Croatia", adjective: "Croatian" }
   ht: { name: "Haiti", adjective: "Haitian" }
   il: { name: "Israel", adjective: "Israeli" }
   it: { name: "Italy", adjective: "Italian" }
@@ -63,11 +82,16 @@ countries:
   mx: { name: "Mexico", adjective: "Mexican" }
   nl: { name: "Netherlands", adjective: "Dutch" }
   pk: { name: "Pakistan", adjective: "Pakistani" }
+  pl: { name: "Poland", adjective: "Polish" }
   pt: { name: "Portugal", adjective: "Portuguese" }
   rs: { name: "Serbia", adjective: "Serbian" }
+  fi: { name: "Finland", adjective: "Finnish" }
+  se: { name: "Sweden", adjective: "Swedish" }
   sl: { name: "Sierra Leone", adjective: "Sierra Leonean" }
   sy: { name: "Syria", adjective: "Syrian" }
   tr: { name: "Türkiye", adjective: "Turkish" }
   tt: { name: "Trinidad and Tobago", adjective: "Trinidadian" }
   ua: { name: "Ukraine", adjective: "Ukrainian" }
+  us: { name: "United States", adjective: "American" }
+  uy: { name: "Uruguay", adjective: "Uruguayan" }
   za: { name: "South Africa", adjective: "South African" }

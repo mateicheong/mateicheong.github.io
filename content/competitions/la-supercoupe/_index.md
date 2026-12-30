@@ -19,8 +19,8 @@ url: "/competitions/la-supercoupe/"
 <tr><th>Region</th><td>Québec</td></tr>
 <tr><th>Teams</th><td>2</td></tr>
 <tr><th>Related competitions</th><td><a href="/competitions/la-ligue/">La Ligue</a> & <a href="/competitions/coupe_du_québec/">Coupe du Québec</a></td></tr>
-<tr><th>Current champions</th><td><a href="/clubs/locomotive/">Locomotive</a> (2)</td></tr>
-<tr><th>Most championships</th><td><a href="/clubs/locomotive/">Locomotive</a> (2)</td></tr>
+<tr><th>Current champions</th><td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a> (2)</td></tr>
+<tr><th>Most championships</th><td><a href="/clubs/locomotive/">Locomotive</a> (2)<br><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a> (2)</td></tr>
 </table>
 </div>
 
@@ -76,6 +76,14 @@ The competition is determined by the winner of the previous La Ligue season and 
       <td><a href="/clubs/lévis/">Lévis</a></td>
       <td><img src="/images/flags/ca.svg" width="18" alt=""> Stade de la Chaudière </td>
       <td>8,430</td>
+    </tr>
+    <tr>
+      <td>2027</td>
+      <td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a></td>
+      <td>3-1</td>
+      <td><a href="/clubs/club_du_fjord/">Club du Fjord</a></td>
+      <td><img src="/images/flags/ca.svg" width="18" alt=""> Stade du Cuivre </td>
+      <td>11,598</td>
     </tr>
   </tbody>
 </table>

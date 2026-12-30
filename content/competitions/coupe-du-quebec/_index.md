@@ -20,9 +20,9 @@ aliases:
 <tr><th>Region</th><td>Québec</td></tr>
 <tr><th>Teams</th><td>30</td></tr>
 <tr><th>Qualifier for</th><td>CONCACAF Champions Cup</td></tr>
-<tr><th>Current champions</th><td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a> (1)</td></tr>
-<tr><th>Most championships</th><td>4 clubs (1)</td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/competitions/coupe_du_québec/2026/">2026 Coupe du Québec</a></td></tr>
+<tr><th>Current champions</th><td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a> (2)</td></tr>
+<tr><th>Most championships</th><td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a> (2)</td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/competitions/coupe_du_québec/2027/">2027 Coupe du Québec</a></td></tr>
 </table>
 </div>
 
@@ -106,6 +106,10 @@ The two finalists from the previous edition automatically qualify to the Second 
     </tr>
     <tr>
       <td><a href="/competitions/coupe_du_québec/2026/">2026</a></td>
+      <td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a></td>
+    </tr>
+    <tr>
+      <td><a href="/competitions/coupe_du_québec/2027/">2027</a></td>
       <td><a href="/clubs/rouyn_noranda/">Rouyn-Noranda</a></td>
     </tr>
   </tbody>

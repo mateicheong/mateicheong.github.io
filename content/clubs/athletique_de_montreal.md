@@ -30,7 +30,7 @@ aliases:
 {{< club_kit "athletiquemontreal_away.png" "Athlétique de Montréal away kit" "Away colours" >}}
 </div>
 </td></tr>
-<tr><td class="infobox-season" colspan="2"><a href="/clubs/athlétique_de_montréal/2026/">Current Season</a></td></tr>
+<tr><td class="infobox-season" colspan="2"><a href="/clubs/athlétique_de_montréal/2027/">Current Season</a></td></tr>
 </table>
 </div>
 
@@ -54,20 +54,20 @@ On May 27, 2023, after a hugely disappointing start, Segura was sacked following
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Xavier Bulle</td></tr>
-<tr><td>2</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Silvio Messina</td></tr>
+<tr><td>1</td><td>GK</td><td><img src="/images/flags/se.svg" width="18"> SWE</td><td>Fredrik Hallström</td></tr>
 <tr><td>3</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Marko Vugrinec</td></tr>
-<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jacopo Dadina</td></tr>
-<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Brandon Swinburn</td></tr>
-<tr><td>6</td><td>CM</td><td><img src="/images/flags/co.svg" width="18"> COL</td><td>Milton Sarmiento</td></tr>
-<tr><td>7</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kyle Angell</td></tr>
-<tr><td>8</td><td>CDM</td><td><img src="/images/flags/sl.svg" width="18"> SLE</td><td>Brima Kargbo</td></tr>
-<tr><td>9</td><td>ST</td><td><img src="/images/flags/za.svg" width="18"> RSA</td><td>Buhle Sithole</td></tr>
-<tr><td>10</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jorge Moreira</td></tr>
+<tr><td>4</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Anestis Diamantis</td></tr>
+<tr><td>5</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Josh Belluz</td></tr>
+<tr><td>6</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Rob Gray</td></tr>
+<tr><td>7</td><td>CM</td><td><img src="/images/flags/co.svg" width="18"> COL</td><td>Diego Mejía</td></tr>
+<tr><td>8</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tony Walcott</td></tr>
+<tr><td>9</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Louka Gil</td></tr>
+<tr><td>10</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roberto Castelnuovo</td></tr>
 <tr><td>11</td><td>LW</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Felipe Ybom</td></tr>
-<tr><td>12</td><td>CAM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Louka Gil</td></tr>
-<tr><td>13</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Roberto Castelnuovo</td></tr>
+<tr><td>12</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Kyle Angell</td></tr>
+<tr><td>13</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Neal O'Connell</td></tr>
 <tr><td>17</td><td>CDM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mathys Comte</td></tr>
+<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Titouan Masson</td></tr>
 </tbody>
 </table>
 
@@ -76,20 +76,20 @@ On May 27, 2023, after a hugely disappointing start, Segura was sacked following
 <tr><th>No.</th><th>Pos.</th><th>Nation</th><th>Player</th></tr>
 </thead>
 <tbody>
-<tr><td>30</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Goran Petrić</td></tr>
-<tr><td>31</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Titouan Masson</td></tr>
-<tr><td>32</td><td>RW</td><td><img src="/images/flags/ht.svg" width="18"> HAI</td><td>Marc Coicou</td></tr>
-<tr><td>33</td><td>RM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tjeerd Inge</td></tr>
-<tr><td>34</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jannik Bruckert</td></tr>
-<tr><td>35</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Paulo De Wilde</td></tr>
-<tr><td>36</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Francisco Domínguez</td></tr>
-<tr><td>37</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Hasan Ali Mohammed</td></tr>
-<tr><td>38</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrija Đokić</td></tr>
-<tr><td>39</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jason England</td></tr>
-<tr><td>40</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Hervé Guegan</td></tr>
-<tr><td>41</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Mikołaj Stolarski</td></tr>
-<tr><td>42</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Denys Konovalov</td></tr>
-<tr><td>43</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tayeb Belahouel</td></tr>
+<tr><td>31</td><td>LM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Frédéric Lubin</td></tr>
+<tr><td>32</td><td>ST</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jamie Gayle</td></tr>
+<tr><td>33</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Niccolò Donati</td></tr>
+<tr><td>34</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jacopo Dadina</td></tr>
+<tr><td>35</td><td>CDM</td><td><img src="/images/flags/sl.svg" width="18"> SLE</td><td>Brima Kargbo</td></tr>
+<tr><td>36</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jannik Bruckert</td></tr>
+<tr><td>37</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tayeb Belahouel</td></tr>
+<tr><td>38</td><td>LB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jorge Moreira</td></tr>
+<tr><td>39</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Francisco Domínguez</td></tr>
+<tr><td>40</td><td>GK</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Xavier Bulle</td></tr>
+<tr><td>41</td><td>CB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Andrija Đokić</td></tr>
+<tr><td>42</td><td>CM</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Tom Camy</td></tr>
+<tr><td>43</td><td>RW</td><td><img src="/images/flags/ht.svg" width="18"> HAI</td><td>Marc Coicou</td></tr>
+<tr><td>44</td><td>RB</td><td><img src="/images/flags/ca.svg" width="18"> CAN</td><td>Jason England</td></tr>
 </tbody>
 </table>
 </div>
@@ -101,7 +101,7 @@ On May 27, 2023, after a hugely disappointing start, Segura was sacked following
 <tr><th>Period</th><th>Name</th><th>Nation</th></tr>
 </thead>
 <tbody>
-<tr><td>2026</td><td>Jacopo Dadina</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
+<tr><td>2026-</td><td>Jacopo Dadina</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2025</td><td>Damien Chalut Natal</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023-2025</td><td>Yacine Zouaoui</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
 <tr><td>2023</td><td>Angelo Catanese</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Canada</td></tr>
@@ -117,6 +117,7 @@ On May 27, 2023, after a hugely disappointing start, Segura was sacked following
 <tr><th>G</th><th>W</th><th>D</th><th>L</th><th class="nowrap">Win %</th></tr>
 </thead>
 <tbody>
+<tr><td>Gilles Lepretre</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>November 29, 2026 - October 23, 2027</td><td>36</td><td>13</td><td>6</td><td>17</td><td>36%</td></tr>
 <tr><td>John Haddow</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>June 29, 2023 - October 26, 2026</td><td>133</td><td>53</td><td>28</td><td>52</td><td>39%</td></tr>
 <tr><td>Pierre-Alexandre Segura</td><td><img src="/images/flags/ca.svg" width="18" alt=""> CAN</td><td>April 7, 2023 - May 27, 2023</td><td>13</td><td>3</td><td>3</td><td>7</td><td>23%</td></tr>
 </tbody>
@@ -174,6 +175,11 @@ On May 27, 2023, after a hugely disappointing start, Segura was sacked following
   <td><a href="/seasons/2026/">LLQ</a></td><td>34</td><td>9</td><td>8</td><td>17</td><td>28</td><td>42</td><td>-14</td><td>35</td><td>13th</td><td>QF</td><td>—</td><td>—</td>
   <td>—</td><td>12,815</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Roberto Castelnuovo</td><td>8</td>
 </tr>
+<tr>
+  <td><a href="/clubs/athlétique_de_montréal/2027/">2027</a></td>
+  <td><a href="/seasons/2027/">LLQ</a></td><td>34</td><td>12</td><td>6</td><td>16</td><td>35</td><td>43</td><td>-8</td><td>42</td><td>14th</td><td>R2</td><td>—</td><td>—</td>
+  <td>—</td><td>12,647</td><td><img src="/images/flags/ca.svg" width="18" alt=""> Roberto Castelnuovo</td><td>8</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -183,4 +189,5 @@ On May 27, 2023, after a hugely disappointing start, Segura was sacked following
 2024,3
 2025,7
 2026,13
+2027,14
 {{< /club_position_chart >}}

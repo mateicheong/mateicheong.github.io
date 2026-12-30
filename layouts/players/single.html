@@ -18,16 +18,21 @@
 {{- $css := cond (eq $last.clubId "kichi-sibi-gatineau") "kichi-sibi" $last.clubId -}}
 {{- $keeper := eq $last.pos "GK" -}}
 
+{{- /* Just joined a club whose new squad isn't on the wiki yet: shown with that club, without the old number. */ -}}
+{{- with $career.pending -}}
+  {{- $club = partialCached "collection/club.html" .toId .toId -}}
+  {{- $css = cond (eq .toId "kichi-sibi-gatineau") "kichi-sibi" .toId -}}
+{{- end -}}
 {{- if $lent -}}
   {{- $club = partialCached "collection/club.html" $lent.fromId $lent.fromId -}}
   {{- $css = cond (eq $lent.fromId "kichi-sibi-gatineau") "kichi-sibi" $lent.fromId -}}
 {{- end -}}
 {{- /* Not in the latest squad: "was in the squad", and no number. */ -}}
-{{- $past := or $former (lt (int $last.year) $latest) -}}
+{{- $past := or $former $career.pending (lt (int $last.year) $latest) -}}
 {{- /* On loan from a club outside the league, that season: the parent club. */ -}}
 {{- $parent := "" -}}
 {{- range $moves }}{{ if and .loan (eq .toId $last.clubId) (hasPrefix .sort $last.year) }}{{ $parent = .from | plainify | strings.TrimSpace }}{{ end }}{{ end -}}
-{{- if $former }}{{ $parent = "" }}{{ end -}}
+{{- if or $former $career.pending }}{{ $parent = "" }}{{ end -}}
 {{- /* Former players get a neutral grey page instead of the club's colours. */ -}}
 {{- if $former }}{{ $css = "former" }}{{ end -}}
 {{- $firstYear := (index $rows 0).year -}}
@@ -112,7 +117,7 @@
 </div>
 
 <div class="club-lead-intro">
-<p><strong>{{ $person.name }}</strong> (born {{ $born.Format "January 2, 2006" }}) is a {{ with $country }}{{ .adjective }} {{ end }}{{ if $charge }}former {{ end }}{{ index $cfg.positions $last.pos | default "player" }} {{ if $former }}{{ if $apps }}who last played in La Ligue for{{ else }}whose last La Ligue club was{{ end }}{{ else }}for{{ end }} <a href="{{ $club.page | relURL }}">{{ $club.name }}</a>{{ with $parent }}, on loan from {{ . }}{{ end }}{{ with $lent }}, on loan at {{ .to | plainify | strings.TrimSpace }}{{ end }}.</p>
+<p><strong>{{ $person.name }}</strong> (born {{ $born.Format "January 2, 2006" }}) is {{ cond (gt (len (findRE `^[AEIOaeio]` (or $country.adjective (cond (ne $charge false) "former" (index $cfg.positions $last.pos | default "player"))))) 0) "an" "a" }} {{ with $country }}{{ .adjective }} {{ end }}{{ if $charge }}former {{ end }}{{ index $cfg.positions $last.pos | default "player" }} {{ if $former }}{{ if $apps }}who last played in La Ligue for{{ else }}whose last La Ligue club was{{ end }}{{ else }}for{{ end }} <a href="{{ $club.page | relURL }}">{{ $club.name }}</a>{{ with $parent }}, on loan from {{ . }}{{ end }}{{ with $lent }}, on loan at {{ .to | plainify | strings.TrimSpace }}{{ end }}.</p>
 {{- /* "The 27-year-old has made 151 appearances since 2023, with 62 goals and 18 assists, for ..." */ -}}
 {{- $clubNames := slice }}{{ range $rows }}{{ $n := (partialCached "collection/club.html" .clubId .clubId).name }}{{ if not (in $clubNames $n) }}{{ $clubNames = $clubNames | append $n }}{{ end }}{{ end -}}
 {{- $did := slice -}}
@@ -183,7 +188,7 @@
 {{- range $i, $_ := (collections.Reverse $rows) }}
 {{- $c := partialCached "collection/club.html" .clubId .clubId }}
 {{- $rarity := index (partialCached "collection/squad-rarity.html" (dict "club" .clubId "year" .year) .clubId .year) (string .s.card) }}
-<tr><td data-sort="{{ .year }}.{{ sub 99 $i }}"><a href="{{ printf "%s%s/" $c.page .year | relURL }}">{{ .year }}</a></td><td><span class="player-club"><img src="{{ $c.logo | relURL }}" alt="" width="20" height="20"><a href="{{ $c.page | relURL }}">{{ $c.name }}</a></span></td><td>{{ .pos }}</td><td>{{ .s.apps }}</td>
+<tr><td data-sort="{{ .year }}.{{ sub 99 $i }}"><a href="{{ printf "%s%s/" $c.page .year | relURL }}">{{ .year }}</a></td><td>{{ partial "club-chip.html" $c }}</td><td>{{ .pos }}</td><td>{{ .s.apps }}</td>
 {{- if $keeper }}<td>{{ if eq .s.clean_sheets nil }}{{ $dash }}{{ else }}{{ .s.clean_sheets }}{{ end }}</td>
 {{- else }}<td>{{ if eq .s.goals nil }}{{ $dash }}{{ else }}{{ .s.goals }}{{ end }}</td><td>{{ if eq .s.assists nil }}{{ $dash }}{{ else }}{{ .s.assists }}{{ end }}</td>{{ end -}}
 <td data-sort="{{ index (dict "common" 1 "rare" 2 "epic" 3 "legendary" 4) $rarity }}"><a class="player-card-link" href="{{ printf "collection/%s/%s/#%s-%s-%d" .clubId .year .clubId .year (int .s.card) | relURL }}"><img src="{{ printf "/images/collection/rarity-dot-%s.svg" $rarity | relURL }}" alt="" width="7" height="8">{{ $rarity | title }}</a></td></tr>

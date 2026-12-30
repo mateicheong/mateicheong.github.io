@@ -2827,7 +2827,6 @@ a.player-link:focus-visible {
 }
 
 .player-flag,
-.player-club,
 .player-card-link {
     display: inline-flex;
     align-items: center;
@@ -2835,21 +2834,20 @@ a.player-link:focus-visible {
 }
 
 .infobox .player-flag img,
-.player-club img,
 .player-card-link img {
     display: inline-block;
     flex: none;
     margin: 0;
 }
 
-.player-club img {
-    width: 20px;
-    height: 20px;
-    object-fit: contain;
+.player-table .club-chip {
+    vertical-align: middle;
+    white-space: nowrap;
 }
 
-.player-club {
-    white-space: nowrap;
+.player-table .club-chip img {
+    flex: none;
+    margin: 0;
 }
 
 .player-table tfoot th,
@@ -3038,4 +3036,24 @@ th[aria-sort="ascending"] .player-sort::after {
 
 th[aria-sort="descending"] .player-sort::after {
     content: " ▼";
+}
+
+/* Honours on club pages: aligned left for every club (the 4-column squad rules would centre some of them) */
+#honours + .squad-grid .squad-table :is(th, td) {
+    text-align: left;
+}
+
+/* La Ligue page: top players by season, two lines per player */
+.season-winner + .season-winner {
+    margin-top: 0.5rem;
+}
+
+/* Phones: count the flag in the column width */
+.season-winner img {
+    max-width: none;
+}
+
+.season-winner__club {
+    font-size: 0.875em;
+    opacity: 0.75;
 }

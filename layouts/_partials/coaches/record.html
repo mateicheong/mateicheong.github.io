@@ -9,7 +9,7 @@
 {{- range .tenures }}
 {{- $c := partialCached "collection/club.html" .club .club }}
 {{- $g = add $g .g }}{{ $w = add $w .w }}{{ $d = add $d .d }}{{ $l = add $l .l }}
-<tr><td><span class="player-club"><img src="{{ $c.logo | relURL }}" alt="" width="20" height="20"><a href="{{ $c.page | relURL }}">{{ $c.name }}</a></span></td><td>{{ .from }} - {{ .until }}</td><td>{{ .g }}</td><td>{{ .w }}</td><td>{{ .d }}</td><td>{{ .l }}</td><td>{{ if .g }}{{ div (mul 100 .w) .g }}%{{ else }}—{{ end }}</td></tr>
+<tr><td>{{ partial "club-chip.html" $c }}</td><td>{{ .from }} - {{ .until }}</td><td>{{ .g }}</td><td>{{ .w }}</td><td>{{ .d }}</td><td>{{ .l }}</td><td>{{ if .g }}{{ div (mul 100 .w) .g }}%{{ else }}—{{ end }}</td></tr>
 {{- end }}
 </tbody>
 {{- if gt (len .tenures) 1 }}

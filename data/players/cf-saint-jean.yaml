@@ -45,6 +45,7 @@
     - { year: 2024, card: 5, number: 35, apps: 33, position: LB, goals: 1, assists: 2 }
     - { year: 2025, card: 5, number: 34, apps: 21, position: LB, goals: 0, assists: 1 }
     - { year: 2026, card: 8, number: 33, apps: 28, position: LB, goals: 0, assists: 2 }
+    - { year: 2027, card: 9, number: 35, apps: 1, position: LB, goals: 0, assists: 0 }
 
 - id: mario-eckerstorfer
   name: "Mario Eckerstorfer"
@@ -126,6 +127,7 @@
     - { year: 2024, card: 13, number: 41, apps: 20, position: LM, goals: 1, assists: 1 }
     - { year: 2025, card: 13, number: 36, apps: 17, position: LW, goals: 2, assists: 0 }
     - { year: 2026, card: 33, number: 36, apps: 7, position: LW, goals: 0, assists: 0 }
+    - { year: 2027, card: 27, number: 38, apps: 2, position: LW, goals: 0, assists: 0 }
 
 - id: benjamin-mann
   name: "Benjamin Mann"
@@ -257,6 +259,7 @@
     - { year: 2024, card: 15, number: 6, apps: 32, position: LW, goals: 6, assists: 4 }
     - { year: 2025, card: 12, number: 8, apps: 30, position: LW, goals: 4, assists: 3 }
     - { year: 2026, card: 27, number: 6, apps: 30, position: LW, goals: 3, assists: 6 }
+    - { year: 2027, card: 21, number: 6, apps: 32, position: LW, goals: 5, assists: 5 }
 
 - id: dorian-barthelemy
   name: "Dorian Barthelemy"
@@ -275,6 +278,7 @@
   seasons:
     - { year: 2025, card: 1, number: 30, apps: 26, position: GK, clean_sheets: 5 }
     - { year: 2026, card: 2, number: 30, apps: 32, position: GK, clean_sheets: 5 }
+    - { year: 2027, card: 2, number: 30, apps: 29, position: GK, clean_sheets: 4 }
 
 - id: luigi-morbidoni
   name: "Luigi Morbidoni"
@@ -308,6 +312,7 @@
   origin: "Bastions"
   seasons:
     - { year: 2026, card: 1, number: 1, apps: 3, position: GK, clean_sheets: 0 }
+    - { year: 2027, card: 1, number: 1, apps: 3, position: GK, clean_sheets: 1 }
 
 - id: xue-bin
   name: "Xue Bin"
@@ -324,6 +329,7 @@
   origin: "Charlotte 2"
   seasons:
     - { year: 2026, card: 4, number: 2, apps: 15, position: RB, goals: 0, assists: 3 }
+    - { year: 2027, card: 3, number: 2, apps: 25, position: RB, goals: 0, assists: 7 }
 
 - id: ludovic-verlhac
   name: "Ludovic Verlhac"
@@ -332,6 +338,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 5, number: 3, apps: 22, position: LB, goals: 0, assists: 0 }
+    - { year: 2027, card: 11, number: , apps: 1, position: LB, goals: 0, assists: 0 }
 
 - id: alessandro-ghisolfi
   name: "Alessandro Ghisolfi"
@@ -356,6 +363,7 @@
   origin: "Texas United"
   seasons:
     - { year: 2026, card: 9, number: 34, apps: 15, position: CB, goals: 0, assists: 0 }
+    - { year: 2027, card: 8, number: 32, apps: 20, position: CB, goals: 1, assists: 0 }
 
 - id: paul-delorme
   name: "Paul Delorme"
@@ -380,6 +388,7 @@
   origin: "San Francisco City"
   seasons:
     - { year: 2026, card: 14, number: 8, apps: 14, position: CM, goals: 1, assists: 2 }
+    - { year: 2027, card: 12, number: 7, apps: 32, position: CM, goals: 2, assists: 5 }
 
 - id: matthew-croston-mitchell
   name: "Matthew Croston-Mitchell"
@@ -388,6 +397,7 @@
   origin: "Club du Fjord"
   seasons:
     - { year: 2026, card: 15, number: 10, apps: 32, position: CAM, goals: 3, assists: 1 }
+    - { year: 2027, card: 14, number: 10, apps: 21, position: CAM, goals: 2, assists: 1 }
 
 - id: roberto-vinciguerra
   name: "Roberto Vinciguerra"
@@ -396,6 +406,7 @@
   origin: "Tampa Bay United"
   seasons:
     - { year: 2026, card: 16, number: 12, apps: 12, position: CM, goals: 1, assists: 1 }
+    - { year: 2027, card: 13, number: 8, apps: 29, position: CM, goals: 2, assists: 2 }
 
 - id: bill-anderson
   name: "Bill Anderson"
@@ -412,6 +423,7 @@
   origin: "St. Charles FC"
   seasons:
     - { year: 2026, card: 19, number: 41, apps: 1, position: LM, goals: 0, assists: 0 }
+    - { year: 2027, card: 19, number: 42, apps: 9, position: LM, goals: 0, assists: 1 }
 
 - id: kohei-fukumori
   name: "Kohei Fukumori"
@@ -420,6 +432,7 @@
   origin: "Des Moines Menace"
   seasons:
     - { year: 2026, card: 20, number: 42, apps: 12, position: CM, goals: 0, assists: 1 }
+    - { year: 2027, card: 17, number: 34, apps: 21, position: CM, goals: 0, assists: 1 }
 
 - id: mauro-moretti
   name: "Mauro Moretti"
@@ -428,6 +441,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 24, number: , apps: 2, position: CM, goals: 0, assists: 1 }
+    - { year: 2027, card: 20, number: , apps: 2, position: CM, goals: 0, assists: 0 }
 
 - id: michael-villanueva
   name: "Michael Villanueva"
@@ -452,6 +466,7 @@
   origin: "Dinamo Minsk"
   seasons:
     - { year: 2026, card: 28, number: 9, apps: 28, position: ST, goals: 9, assists: 2 }
+    - { year: 2027, card: 25, number: 14, apps: 18, position: ST, goals: 5, assists: 0 }
 
 - id: thomas-berger
   name: "Thomas Berger"
@@ -460,6 +475,7 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 29, number: 11, apps: 5, position: ST, goals: 0, assists: 0 }
+    - { year: 2027, card: 23, number: 11, apps: 2, position: ST, goals: 0, assists: 0 }
 
 - id: fred-hampson
   name: "Fred Hampson"
@@ -468,6 +484,7 @@
   origin: "Des Moines Menace"
   seasons:
     - { year: 2026, card: 30, number: 13, apps: 11, position: ST, goals: 4, assists: 0 }
+    - { year: 2027, card: 24, number: 13, apps: 30, position: ST, goals: 13, assists: 0 }
 
 - id: mark-dawson
   name: "Mark Dawson"
@@ -484,6 +501,7 @@
   origin: "NC Fusion U23"
   seasons:
     - { year: 2026, card: 32, number: 35, apps: 12, position: RW, goals: 4, assists: 0 }
+    - { year: 2027, card: 22, number: 9, apps: 30, position: RW, goals: 9, assists: 2 }
 
 - id: akeem-goodridge
   name: "Akeem Goodridge"
@@ -492,3 +510,75 @@
   origin: "academy"
   seasons:
     - { year: 2026, card: 36, number: , apps: 1, position: ST, goals: 0, assists: 0 }
+
+- id: tommy-ede
+  name: "Tommy Ede"
+  nationality: ca
+  born: 2008-07-04
+  origin: "Kichi Sibi"
+  seasons:
+    - { year: 2027, card: 4, number: 4, apps: 28, position: LB, goals: 0, assists: 2 }
+
+- id: dino-sosic
+  name: "Dino Šošić"
+  nationality: ca
+  born: 1997-10-27
+  origin: "CF Montréal"
+  seasons:
+    - { year: 2027, card: 5, number: 5, apps: 30, position: CB, goals: 0, assists: 3 }
+
+- id: neville-hook
+  name: "Neville Hook"
+  nationality: ca
+  born: 2007-12-04
+  origin: "Métabéroutin"
+  seasons:
+    - { year: 2027, card: 6, number: 15, apps: 31, position: CB, goals: 2, assists: 0 }
+
+- id: danny-denton
+  name: "Danny Denton"
+  nationality: ca
+  born: 1998-05-11
+  origin: "Draveurs"
+  seasons:
+    - { year: 2027, card: 7, number: 31, apps: 7, position: CB, goals: 0, assists: 1 }
+
+- id: louie-morton
+  name: "Louie Morton"
+  nationality: ca
+  born: 2008-02-22
+  origin: "Florida Elite"
+  seasons:
+    - { year: 2027, card: 10, number: 37, apps: 8, position: RB, goals: 0, assists: 1 }
+
+- id: fabien-etcheberry
+  name: "Fabien Etcheberry"
+  nationality: ca
+  born: 2007-12-19
+  origin: "Club du Fjord"
+  seasons:
+    - { year: 2027, card: 15, number: 12, apps: 33, position: CDM, goals: 0, assists: 1 }
+
+- id: george-forrester
+  name: "George Forrester"
+  nationality: ca
+  born: 1996-10-06
+  origin: "Rouyn-Noranda"
+  seasons:
+    - { year: 2027, card: 16, number: 16, apps: 28, position: CAM, goals: 0, assists: 3 }
+
+- id: jordan-brown
+  name: "Jordan Brown"
+  nationality: ca
+  born: 2008-07-14
+  origin: "Park City"
+  seasons:
+    - { year: 2027, card: 18, number: 36, apps: 14, position: CDM, goals: 0, assists: 2 }
+
+- id: florian-lejeune
+  name: "Florian Lejeune"
+  nationality: ca
+  born: 2010-07-07
+  origin: "Saint-Jean"
+  seasons:
+    - { year: 2027, card: 26, number: 33, apps: 0, position: RW, goals: 0, assists: 0 }
