@@ -391,94 +391,6 @@
     );
   }
 
-  /* ---------- Toasts ----------
-     BoardUI's Toast (https://www.boardui.com/components/toast), rebuilt without React: same card, motion,
-     5 s countdown bar, and at most 3 at once. The countdown waits while the pointer or keyboard focus is on them.
-     BoardUI is MIT licensed, Copyright (c) 2026 Mertcan Dundar Esmergul (BoardUI). */
-  var TOAST_TIME = 5000, TOAST_LIMIT = 3;
-  var toasts = [], toastHover = false, toastFocus = false, toastRegion = null;
-
-  if (toolbar) {
-    toastRegion = document.createElement("div");
-    toastRegion.className = "cc-toasts";
-    toastRegion.setAttribute("role", "region");
-    toastRegion.setAttribute("aria-label", "Notifications");
-    toastRegion.setAttribute("aria-live", "polite");
-    document.body.appendChild(toastRegion);
-    toastRegion.addEventListener("pointerenter", function () { toastHover = true; holdToasts(); });
-    toastRegion.addEventListener("pointerleave", function () { toastHover = false; holdToasts(); });
-    toastRegion.addEventListener("focusin", function () { toastFocus = true; holdToasts(); });
-    toastRegion.addEventListener("focusout", function (e) {
-      if (!toastRegion.contains(e.relatedTarget)) { toastFocus = false; holdToasts(); }
-    });
-  }
-
-  function holdToasts() {
-    toasts.forEach(function (t) {
-      if (toastHover || toastFocus) stopToastTimer(t); else startToastTimer(t);
-    });
-  }
-  function startToastTimer(t) {
-    if (t.timer) return;
-    t.startedAt = Date.now();
-    t.timer = setTimeout(function () { dismissToast(t); }, t.left);
-    t.bar.play();
-  }
-  function stopToastTimer(t) {
-    if (!t.timer) return;
-    clearTimeout(t.timer);
-    t.timer = null;
-    t.left = Math.max(0, t.left - (Date.now() - t.startedAt));
-    t.bar.pause();
-  }
-
-  // Runs a change to the stack, then slides the other toasts from where they were to their new place.
-  function moveToasts(change) {
-    var before = toasts.map(function (t) { return { el: t.el, top: t.el.offsetTop + toastRegion.offsetTop }; });
-    change();
-    before.forEach(function (b) {
-      var by = b.top - (b.el.offsetTop + toastRegion.offsetTop);
-      if (by && b.el.isConnected && !b.el.classList.contains("is-leaving")) {
-        b.el.animate([{ translate: "0 " + by + "px" }, { translate: "0 0" }], { duration: 300, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" });
-      }
-    });
-  }
-
-  function dismissToast(t) {
-    var i = toasts.indexOf(t);
-    if (i < 0) return;
-    moveToasts(function () {
-      toasts.splice(i, 1);
-      stopToastTimer(t);
-      // Out of the stack at once, so the others can close the gap while it fades.
-      var top = t.el.offsetTop, height = toastRegion.offsetHeight;
-      t.el.style.bottom = height - top - t.el.offsetHeight + "px";
-      t.el.classList.add("is-leaving");
-    });
-    setTimeout(function () { t.el.remove(); }, 180);
-    // A toast removed from under the pointer or focus sends no leave event.
-    if (!toasts.length) toastHover = toastFocus = false;
-  }
-
-  function showToast(titleText, text) {
-    var el = document.createElement("div");
-    el.className = "cc-toast";
-    el.innerHTML =
-      '<span class="cc-toast__icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22ZM17.4571 9.45711L11 15.9142L6.79289 11.7071L8.20711 10.2929L11 13.0858L16.0429 8.04289L17.4571 9.45711Z"/></svg></span>' +
-      '<div class="cc-toast__content"><p class="cc-toast__title">' + esc(titleText) + '</p><p class="cc-toast__text">' + esc(text) + "</p></div>" +
-      '<button type="button" class="cc-toast__close" aria-label="Dismiss notification"><svg viewBox="0 0 10.8 10.8" width="10.8" height="10.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 2L8.8 8.8M8.8 2L2 8.8"/></svg></button>' +
-      '<span class="cc-toast__bar" aria-hidden="true"></span>';
-    toastRegion.style.setProperty("--cc-toolbar-height", toolbar.offsetHeight + "px"); // sits above the pack bar
-    var t = { el: el, left: TOAST_TIME, timer: null };
-    moveToasts(function () { toastRegion.appendChild(el); });
-    t.bar = el.querySelector(".cc-toast__bar").animate([{ transform: "scaleX(1)" }, { transform: "scaleX(0)" }], { duration: TOAST_TIME, fill: "forwards" });
-    t.bar.pause(); // holdToasts() starts it together with the timer
-    el.querySelector(".cc-toast__close").addEventListener("click", function () { dismissToast(t); });
-    toasts.push(t);
-    while (toasts.length > TOAST_LIMIT) dismissToast(toasts[0]);
-    holdToasts();
-  }
-
   /* ---------- The opened card (owned, or missing with its price) ---------- */
 
   var openedId = null; // the card that is open
@@ -540,10 +452,6 @@
   }
 
   function cardClosed() {
-    if (toastRegion && toastRegion.parentNode === dialog) {
-      toastRegion.classList.add("is-moved"); // no second entrance
-      document.body.appendChild(toastRegion);
-    }
     if (!openedId) return;
     var info = slotInfo(openedId);
     openedId = null;
@@ -561,13 +469,6 @@
     save();
     render();
     openCard(id, true);
-    // Only what is inside an open dialog can be seen and clicked: the toasts go along until it closes.
-    toastRegion.classList.remove("is-moved");
-    dialog.appendChild(toastRegion);
-    showToast(
-      info.name + " added to your collection",
-      "−" + cost + " points · " + state.points.toLocaleString("en-CA") + " left"
-    );
   }
 
   function clickedCard(target) {
